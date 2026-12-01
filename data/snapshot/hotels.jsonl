@@ -3,6 +3,7 @@
 {"check_in_time":"14:00","check_out_time":"11:00","destination_id":"budapest","id":"osm.node.3556759217","lat":47.496638,"lon":19.0579515,"name":"Florin Apart Hotel","osm_id":3556759217,"pets":false,"sources":["osm"],"stars":3}
 {"check_in_time":"14:00","check_out_time":"11:00","destination_id":"paris","id":"osm.way.81297861","lat":48.8645906,"lon":2.2778859,"name":"Hotel Villa Glamour","osm_id":81297861,"sources":["osm"],"stars":3}
 {"check_in_time":"14:00","check_out_time":"12:00","destination_id":"istanbul","id":"osm.node.14174176620","lat":41.0136552,"lon":28.976481,"name":"Marius Hotel","osm_id":14174176620,"sources":["osm"]}
+{"check_in_time":"14:00","check_out_time":"12:00","destination_id":"istanbul","id":"osm.node.1969992644","lat":40.9785685,"lon":28.8822336,"name":"Business Life Hotel & SPA Bakırköy","osm_id":1969992644,"sources":["osm"],"stars":3}
 {"check_in_time":"14:00","check_out_time":"12:00","destination_id":"istanbul","id":"osm.way.252672894","lat":41.0310424,"lon":28.9734696,"name":"Pera Palace Hotel","osm_id":252672894,"sources":["osm"]}
 {"check_in_time":"14:00","check_out_time":"12:00","destination_id":"tbilisi","id":"osm.way.1448195622","lat":41.7254016,"lon":44.799936,"name":"ტმ აპარტ ჰოტელი","osm_id":1448195622,"sources":["osm"],"stars":4}
 {"check_in_time":"14:00","check_out_time":"12:30","destination_id":"istanbul","id":"osm.node.12760514571","lat":41.0431551,"lon":28.982855,"name":"Musk Hotel","osm_id":12760514571,"sources":["osm"]}
@@ -13,6 +14,7 @@
 {"check_in_time":"15:00","check_out_time":"12:00","destination_id":"budapest","id":"osm.way.763736063","lat":47.4972994,"lon":19.0579405,"name":"Eurostars Danube Budapest","osm_id":763736063,"sources":["osm"],"stars":4}
 {"check_in_time":"15:00","check_out_time":"12:00","destination_id":"paris","id":"osm.way.1109790828","lat":48.9252407,"lon":2.3335785,"name":"All Suites Hôtel - Paris Pleyel - L'Île Saint Denis","osm_id":1109790828,"sources":["osm"],"stars":3}
 {"check_in_time":"15:00","check_out_time":"12:00","destination_id":"paris","id":"osm.way.361806048","lat":48.888547,"lon":2.2504852,"name":"Meliá Paris La Défense","osm_id":361806048,"sources":["osm"],"stars":4}
+{"check_in_time":"15:00","check_out_time":"12:00","destination_id":"tokyo","id":"osm.node.2237321678","lat":35.7362264,"lon":139.7471812,"name":"JR東日本ホテルメッツ駒込","osm_id":2237321678,"sources":["osm"]}
 {"check_in_time":"16:00","check_out_time":"11:00","destination_id":"barcelona","id":"osm.way.1160074351","lat":41.4013371,"lon":2.1564872,"name":"La Casa del Sol","osm_id":1160074351,"pets":false,"sources":["osm"],"stars":3}
 {"check_in_time":"17:00","check_out_time":"14:00","destination_id":"tokyo","id":"osm.node.7975766428","lat":35.663358,"lon":139.70186,"name":"sequence MIYASHITA PARK","osm_id":7975766428,"sources":["osm"]}
 {"check_out_time":"11:00","destination_id":"rome","id":"osm.node.4441658294","lat":41.9019817,"lon":12.4741426,"name":"Antica Dimora dell'Orso","osm_id":4441658294,"sources":["osm"]}
@@ -65,21 +67,21 @@
 {"destination_id":"almaty","id":"osm.node.7168604922","lat":43.2357459,"lon":76.9399483,"name":"Inter Continental Almaty Hotel","osm_id":7168604922,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.node.7236273837","lat":43.2549351,"lon":76.9192079,"name":"Rabat","osm_id":7236273837,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.node.8956371618","lat":43.2242106,"lon":76.9594182,"name":"MONTANA HOTEL","osm_id":8956371618,"sources":["osm"]}
-{"destination_id":"almaty","id":"osm.relation.6781790","lat":43.2027954,"lon":76.9775345,"name":"Royal Tulip Almaty","osm_id":6781790,"sources":["osm"],"stars":5}
+{"destination_id":"almaty","id":"osm.relation.6781790","lat":43.2028052,"lon":76.9775707,"name":"Royal Tulip Almaty","osm_id":6781790,"sources":["osm"],"stars":5}
 {"destination_id":"almaty","id":"osm.relation.8810352","lat":43.2250603,"lon":76.9050618,"name":"Atakent Park Hotel","osm_id":8810352,"sources":["osm"],"stars":4}
 {"destination_id":"almaty","id":"osm.way.1019998641","lat":43.2586269,"lon":76.8152955,"name":"ADD Hotel Almaty","osm_id":1019998641,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.142742536","lat":43.2711828,"lon":76.9407139,"name":"YB Garden Hotel","osm_id":142742536,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.142742545","lat":43.271895,"lon":76.9377751,"name":"Астра","osm_id":142742545,"sources":["osm"],"stars":3}
 {"destination_id":"almaty","id":"osm.way.1457825502","lat":43.2419887,"lon":76.9477955,"name":"Resident Hotel Abay","osm_id":1457825502,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.1458263120","lat":43.2269268,"lon":76.9406302,"name":"A27 Apartments","osm_id":1458263120,"sources":["osm"]}
-{"destination_id":"almaty","id":"osm.way.1463456268","lat":43.2615845,"lon":76.9574741,"name":"RENION CITY HOTEL","osm_id":1463456268,"sources":["osm"]}
+{"destination_id":"almaty","id":"osm.way.1463456268","lat":43.2615845,"lon":76.9574741,"name":"Renion city","osm_id":1463456268,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.225429215","lat":43.2371419,"lon":76.8282083,"name":"Адина","osm_id":225429215,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.225693670","lat":43.2282228,"lon":76.9338037,"name":"Hotel","osm_id":225693670,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.230506977","lat":43.2466562,"lon":76.9573223,"name":"Сәлем","osm_id":230506977,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.232423603","lat":43.2199533,"lon":76.852414,"name":"Ак-Алтын","osm_id":232423603,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.235654826","lat":43.3184078,"lon":76.916645,"name":"Нуресей","osm_id":235654826,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.240991397","lat":43.2494733,"lon":76.9346417,"name":"Rixos Almaty","osm_id":240991397,"sources":["osm"]}
-{"destination_id":"almaty","id":"osm.way.248501780","lat":43.2329746,"lon":76.9015577,"name":"Terra","osm_id":248501780,"sources":["osm"],"stars":3}
+{"destination_id":"almaty","id":"osm.way.248501780","lat":43.2329977,"lon":76.9015638,"name":"Terra","osm_id":248501780,"sources":["osm"],"stars":3}
 {"destination_id":"almaty","id":"osm.way.250299700","lat":43.1981548,"lon":76.8622735,"name":"Каргалы","osm_id":250299700,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.252584399","lat":43.2439513,"lon":76.9612814,"name":"Hotel Alma","osm_id":252584399,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.253154354","lat":43.2478357,"lon":76.8792602,"name":"Султан","osm_id":253154354,"sources":["osm"]}
@@ -97,7 +99,7 @@
 {"destination_id":"almaty","id":"osm.way.428922432","lat":43.2421458,"lon":76.9583655,"name":"Novotel, Отель","osm_id":428922432,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.437276141","lat":43.2113561,"lon":76.8822618,"name":"Роза","osm_id":437276141,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.490727029","lat":43.2342257,"lon":76.9301011,"name":"Garden Park","osm_id":490727029,"sources":["osm"]}
-{"destination_id":"almaty","id":"osm.way.50568022","lat":43.2588008,"lon":76.9456214,"name":"Voyage","osm_id":50568022,"sources":["osm"],"stars":5}
+{"destination_id":"almaty","id":"osm.way.50568022","lat":43.2588009,"lon":76.9456214,"name":"Voyage","osm_id":50568022,"sources":["osm"],"stars":5}
 {"destination_id":"almaty","id":"osm.way.50875776","lat":43.2685783,"lon":76.9249617,"name":"Дойт","osm_id":50875776,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.51008099","lat":43.2503736,"lon":76.9445815,"name":"Алматы","osm_id":51008099,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.51008145","lat":43.2516477,"lon":76.9398382,"name":"Амбассадор","osm_id":51008145,"sources":["osm"]}
@@ -111,7 +113,7 @@
 {"destination_id":"almaty","id":"osm.way.691332848","lat":43.194947,"lon":76.9065909,"name":"Hotel Kazakhfilm","osm_id":691332848,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.762871744","lat":43.3236007,"lon":76.9373645,"name":"Шугла","osm_id":762871744,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.767509069","lat":43.249192,"lon":76.9167449,"name":"Plaza Hotel Almaty","osm_id":767509069,"sources":["osm"]}
-{"destination_id":"almaty","id":"osm.way.769365185","lat":43.2136464,"lon":76.960449,"name":"Аль-Фараби отель","osm_id":769365185,"sources":["osm"]}
+{"destination_id":"almaty","id":"osm.way.769365185","lat":43.2137087,"lon":76.9605449,"name":"Аль-Фараби отель","osm_id":769365185,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.804926903","lat":43.29069,"lon":76.9920063,"name":"Достар","osm_id":804926903,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.812431004","lat":43.3147395,"lon":76.9145659,"name":"Гулистан, гостиница","osm_id":812431004,"sources":["osm"]}
 {"destination_id":"almaty","id":"osm.way.867776741","lat":43.3371609,"lon":76.9454494,"name":"Royal Park","osm_id":867776741,"sources":["osm"],"stars":4}
@@ -188,6 +190,11 @@
 {"destination_id":"antalya","id":"osm.node.14277346378","lat":36.8626196,"lon":30.6332557,"name":"BOMO suites","osm_id":14277346378,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.node.14287167135","lat":36.8641075,"lon":30.63512,"name":"Retro Star Suites","osm_id":14287167135,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.node.14287292805","lat":36.8643691,"lon":30.635545,"name":"Ale Park Hotel Apartments","osm_id":14287292805,"sources":["osm"]}
+{"destination_id":"antalya","id":"osm.node.14335735921","lat":36.8872902,"lon":30.7301577,"name":"Moon City","osm_id":14335735921,"sources":["osm"]}
+{"destination_id":"antalya","id":"osm.node.14344743001","lat":36.889898,"lon":30.695188,"name":"Old Town Point Hotel & Spa Antalya","osm_id":14344743001,"sources":["osm"]}
+{"destination_id":"antalya","id":"osm.node.14384934501","lat":36.8744927,"lon":30.6478549,"name":"Coastline Orange Hotel","osm_id":14384934501,"sources":["osm"]}
+{"destination_id":"antalya","id":"osm.node.14395347501","lat":36.8901992,"lon":30.7046151,"name":"Kaya Otel","osm_id":14395347501,"sources":["osm"]}
+{"destination_id":"antalya","id":"osm.node.14427484501","lat":36.895438,"lon":30.702813,"name":"Nezhi Suits","osm_id":14427484501,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.node.1486003008","lat":36.8817046,"lon":30.7095505,"name":"Oscar Boutique","osm_id":1486003008,"sources":["osm"],"stars":3}
 {"destination_id":"antalya","id":"osm.node.1584867163","lat":36.8513326,"lon":30.6228211,"name":"Portobello Hotel","osm_id":1584867163,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.node.1654133400","lat":36.8485398,"lon":30.770805,"name":"UpOn Hotel","osm_id":1654133400,"sources":["osm"]}
@@ -231,7 +238,6 @@
 {"destination_id":"antalya","id":"osm.node.5223207325","lat":36.8867528,"lon":30.701388,"name":"Sky kamer","osm_id":5223207325,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.node.530098775","lat":36.8828261,"lon":30.7045857,"name":"Hotel Frankfurt","osm_id":530098775,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.node.5342826320","lat":36.8512942,"lon":30.6201506,"name":"Zel Hotel","osm_id":5342826320,"sources":["osm"]}
-{"destination_id":"antalya","id":"osm.node.5369186570","lat":36.874884,"lon":30.6530949,"name":"Elit Başaran Otel Antalya","osm_id":5369186570,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.node.5369319739","lat":36.8653979,"lon":30.7277419,"name":"Barut Akra V Otel","osm_id":5369319739,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.node.5369319975","lat":36.8880616,"lon":30.7253654,"name":"Sky Business Hotel","osm_id":5369319975,"sources":["osm"],"stars":5}
 {"destination_id":"antalya","id":"osm.node.5462490032","lat":36.8817883,"lon":30.7060939,"name":"La Paloma Hotel","osm_id":5462490032,"sources":["osm"]}
@@ -275,7 +281,6 @@
 {"destination_id":"antalya","id":"osm.way.1063676742","lat":36.8848337,"lon":30.7078407,"name":"Hadrian Gate Hotel","osm_id":1063676742,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.1064391632","lat":36.8846844,"lon":30.7051691,"name":"Argos Hotel","osm_id":1064391632,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.1245479772","lat":36.9085358,"lon":30.7675051,"name":"Hampton by Hilton Antalya Airport","osm_id":1245479772,"sources":["osm"],"stars":4}
-{"destination_id":"antalya","id":"osm.way.1261920262","lat":36.8854185,"lon":30.7043288,"name":"Little Prince Boutique Hotal","osm_id":1261920262,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.1273485234","lat":36.8814953,"lon":30.7042425,"name":"Mono Hotel & Terrace","osm_id":1273485234,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.1289800070","lat":36.8744643,"lon":30.6570479,"name":"The Corner Park Hotel","osm_id":1289800070,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.1335369705","lat":36.8900208,"lon":30.6955617,"name":"Blue Marina Hotel","osm_id":1335369705,"sources":["osm"]}
@@ -291,7 +296,7 @@
 {"destination_id":"antalya","id":"osm.way.304547612","lat":36.8767628,"lon":30.707979,"name":"Ramada Plaza Antalya","osm_id":304547612,"sources":["osm"],"stars":5}
 {"destination_id":"antalya","id":"osm.way.347259719","lat":36.8663383,"lon":30.724736,"name":"Atan Park Hotel","osm_id":347259719,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.368452489","lat":36.8932589,"lon":30.7016258,"name":"Mostar Otel","osm_id":368452489,"sources":["osm"]}
-{"destination_id":"antalya","id":"osm.way.368649252","lat":36.8598638,"lon":30.6335896,"name":"Megasaray Westbeach","osm_id":368649252,"sources":["osm"]}
+{"destination_id":"antalya","id":"osm.way.368649252","lat":36.8599066,"lon":30.6335272,"name":"Megasaray Westbeach","osm_id":368649252,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.426752884","lat":36.854769,"lon":30.746391,"name":"Nasa Flora Otel","osm_id":426752884,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.426752885","lat":36.8545587,"lon":30.7466231,"name":"Selge Otel","osm_id":426752885,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.426752886","lat":36.8546744,"lon":30.7465208,"name":"La suite boutique hotel","osm_id":426752886,"sources":["osm"]}
@@ -321,6 +326,7 @@
 {"destination_id":"antalya","id":"osm.way.820888823","lat":36.8832725,"lon":30.7043649,"name":"Hotel Aspen","osm_id":820888823,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.820888826","lat":36.8835781,"lon":30.7045533,"name":"Dogan Hotel","osm_id":820888826,"sources":["osm"]}
 {"destination_id":"antalya","id":"osm.way.866579526","lat":36.9013853,"lon":30.6549419,"name":"Anelli Hotel","osm_id":866579526,"sources":["osm"]}
+{"destination_id":"antalya","id":"osm.way.955406541","lat":36.8679811,"lon":30.6317824,"name":"Rodinn Park Hotel","osm_id":955406541,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.10082593717","lat":37.9855123,"lon":23.7209488,"name":"Wyndham Grand Athens Residence & Suites","osm_id":10082593717,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.10093247245","lat":37.9780171,"lon":23.7304356,"name":"Athens Prime Hotel Classic","osm_id":10093247245,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.10098329293","lat":37.978048,"lon":23.7286191,"name":"Pure Athens prime hotels","osm_id":10098329293,"sources":["osm"]}
@@ -402,6 +408,9 @@
 {"destination_id":"athens","id":"osm.node.14204602901","lat":37.9768116,"lon":23.7225494,"name":"Altar Suites","osm_id":14204602901,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.14306943600","lat":38.0242514,"lon":23.7202013,"name":"Devotion Twins","osm_id":14306943600,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.14312671897","lat":37.9776065,"lon":23.7286377,"name":"Athens Commercial","osm_id":14312671897,"sources":["osm"]}
+{"destination_id":"athens","id":"osm.node.14331420801","lat":37.9789809,"lon":23.7223172,"name":"Morus","osm_id":14331420801,"sources":["osm"]}
+{"destination_id":"athens","id":"osm.node.14331420802","lat":37.9784168,"lon":23.7222035,"name":"Athenian Lofts","osm_id":14331420802,"sources":["osm"]}
+{"destination_id":"athens","id":"osm.node.14334672079","lat":37.9673642,"lon":23.7284259,"name":"Generation 6 Boutique Apartments","osm_id":14334672079,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.1445375802","lat":37.9936932,"lon":23.722085,"name":"Diethnes Hotel","osm_id":1445375802,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.1668113866","lat":38.0479675,"lon":23.7981851,"name":"Civitel Attik Rooms & Apartments","osm_id":1668113866,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.1814574432","lat":37.977568,"lon":23.7219308,"name":"O&B Athens Boutique Hotel","osm_id":1814574432,"sources":["osm"],"stars":4}
@@ -429,6 +438,7 @@
 {"destination_id":"athens","id":"osm.node.2748134109","lat":38.0571727,"lon":23.7321249,"name":"Ολύμπιον","osm_id":2748134109,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.2748165156","lat":38.0460778,"lon":23.7381009,"name":"Bora Bora","osm_id":2748165156,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.2778806819","lat":37.9746372,"lon":23.7311391,"name":"Central Athens Hotel","osm_id":2778806819,"sources":["osm"],"stars":3}
+{"destination_id":"athens","id":"osm.node.2786550377","lat":37.979168,"lon":23.7255231,"name":"Medley","osm_id":2786550377,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.2791293463","lat":37.9835077,"lon":23.7241026,"name":"Marina Hotel","osm_id":2791293463,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.2878494114","lat":37.9817126,"lon":23.7245319,"name":"Sparta Team Hotel","osm_id":2878494114,"sources":["osm"],"stars":1}
 {"destination_id":"athens","id":"osm.node.2878494125","lat":37.9819766,"lon":23.724622,"name":"SOHO Hotel","osm_id":2878494125,"sources":["osm"]}
@@ -524,7 +534,7 @@
 {"destination_id":"athens","id":"osm.node.7181735671","lat":37.986943,"lon":23.7275435,"name":"Tins","osm_id":7181735671,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.7181735672","lat":37.9876277,"lon":23.7277278,"name":"Art Suites Korai","osm_id":7181735672,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.7248904557","lat":37.9784074,"lon":23.7256448,"name":"Pallada Athens","osm_id":7248904557,"sources":["osm"]}
-{"destination_id":"athens","id":"osm.node.7626001182","lat":37.9856063,"lon":23.7287097,"name":"Αρτεμίσιον","osm_id":7626001182,"sources":["osm"]}
+{"destination_id":"athens","id":"osm.node.7626001182","lat":37.9855809,"lon":23.7287161,"name":"Αρτεμίσιον","osm_id":7626001182,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.7843997485","lat":37.9783436,"lon":23.7226213,"name":"Downtown lofts","osm_id":7843997485,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.7977088136","lat":37.9836154,"lon":23.7273098,"name":"Brown Acropol","osm_id":7977088136,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.8262667877","lat":37.9051363,"lon":23.7188633,"name":"URBAN VILLAS AND SUITES","osm_id":8262667877,"sources":["osm"]}
@@ -533,7 +543,7 @@
 {"destination_id":"athens","id":"osm.node.9144064305","lat":37.9798455,"lon":23.7297111,"name":"The Gem Society Boutique Hotel & Spa","osm_id":9144064305,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.9146995902","lat":37.9788051,"lon":23.7280053,"name":"Blend","osm_id":9146995902,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.9221220155","lat":37.9774713,"lon":23.7284206,"name":"Perianth Hotel","osm_id":9221220155,"sources":["osm"]}
-{"destination_id":"athens","id":"osm.node.9246794702","lat":37.9434867,"lon":23.6849089,"name":"The Convo 336","osm_id":9246794702,"sources":["osm"]}
+{"destination_id":"athens","id":"osm.node.9246794702","lat":37.9434867,"lon":23.6849089,"name":"The Convo Athens Riviera","osm_id":9246794702,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.9376468801","lat":37.9789179,"lon":23.726569,"name":"NLH Monastiraki - Neighborhood Lifestyle Hotel","osm_id":9376468801,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.node.9492898414","lat":38.002672,"lon":23.7332557,"name":"Exis","osm_id":9492898414,"sources":["osm"],"stars":2}
 {"destination_id":"athens","id":"osm.node.9620744776","lat":37.9960973,"lon":23.7342383,"name":"Victory Inn Hotel","osm_id":9620744776,"sources":["osm"]}
@@ -612,10 +622,6 @@
 {"destination_id":"athens","id":"osm.way.269118514","lat":37.9367973,"lon":23.6420574,"name":"Savoy Hotel","osm_id":269118514,"sources":["osm"],"stars":3}
 {"destination_id":"athens","id":"osm.way.269118665","lat":37.9446648,"lon":23.6482827,"name":"TWINN Downtown Piraeus","osm_id":269118665,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.way.269479915","lat":37.9473423,"lon":23.6446695,"name":"Gallery central","osm_id":269479915,"sources":["osm"]}
-{"destination_id":"athens","id":"osm.way.269479966","lat":37.9470242,"lon":23.6446811,"name":"Gallery Suites","osm_id":269479966,"sources":["osm"]}
-{"destination_id":"athens","id":"osm.way.269479973","lat":37.9470232,"lon":23.6445235,"name":"Gallery Residence","osm_id":269479973,"sources":["osm"]}
-{"destination_id":"athens","id":"osm.way.270061331","lat":37.9440932,"lon":23.6485259,"name":"Iris Lime Home","osm_id":270061331,"sources":["osm"]}
-{"destination_id":"athens","id":"osm.way.27086166","lat":37.9849204,"lon":23.7210328,"name":"Wyndham Grand","osm_id":27086166,"sources":["osm"]}
 {"destination_id":"athens","id":"osm.way.279474841","lat":37.9786808,"lon":23.7207068,"name":"Jason Inn","osm_id":279474841,"sources":["osm"],"stars":3}
 {"destination_id":"athens","id":"osm.way.359002172","lat":37.941673,"lon":23.6962922,"name":"Medousa Hotel","osm_id":359002172,"sources":["osm"],"stars":2}
 {"destination_id":"athens","id":"osm.way.461120133","lat":37.9561777,"lon":23.7152241,"name":"Athens Avenue Hotel","osm_id":461120133,"sources":["osm"],"stars":4}
@@ -723,6 +729,8 @@
 {"destination_id":"bangkok","id":"osm.node.14143646802","lat":13.7196379,"lon":100.579692,"name":"The Sacha Apart Hotel","osm_id":14143646802,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.14161159102","lat":13.7305982,"lon":100.5303236,"name":"The Rose Residence Hotel","osm_id":14161159102,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.14257181819","lat":13.7186426,"lon":100.5206578,"name":"SAM E. Hotel Bangkok Sathorn","osm_id":14257181819,"sources":["osm"]}
+{"destination_id":"bangkok","id":"osm.node.14380311786","lat":13.7208086,"lon":100.4900113,"name":"Zenniq","osm_id":14380311786,"sources":["osm"]}
+{"destination_id":"bangkok","id":"osm.node.14400736801","lat":13.7296839,"lon":100.5649152,"name":"Four Points by Sheraton Bangkok, Sukhumvit 22","osm_id":14400736801,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.1632794902","lat":13.764882,"lon":100.5027294,"name":"Swana Bangkok","osm_id":1632794902,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.1720469683","lat":13.7328957,"lon":100.5628539,"name":"Park Plaza Hotels","osm_id":1720469683,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.1720469685","lat":13.7329973,"lon":100.5626018,"name":"Oakwood Apartments Trilliant","osm_id":1720469685,"sources":["osm"]}
@@ -767,7 +775,7 @@
 {"destination_id":"bangkok","id":"osm.node.3083236050","lat":13.7291218,"lon":100.5302892,"name":"Tarntawan Place","osm_id":3083236050,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.3096836184","lat":13.7402766,"lon":100.5104172,"name":"โรงแรม บรอดเวย์","osm_id":3096836184,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.3096836188","lat":13.7380641,"lon":100.5171257,"name":"Station Hotel","osm_id":3096836188,"sources":["osm"]}
-{"destination_id":"bangkok","id":"osm.node.3096873601","lat":13.747312,"lon":100.503485,"name":"Miramar Hotel","osm_id":3096873601,"sources":["osm"]}
+{"destination_id":"bangkok","id":"osm.node.3096873601","lat":13.747312,"lon":100.503485,"name":"Lub d Bangkok Chinatown Hotel","osm_id":3096873601,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.3133292409","lat":13.7562403,"lon":100.5006133,"name":"Baan Noppawong","osm_id":3133292409,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.3146871952","lat":13.7218471,"lon":100.5170661,"name":"Tower Club at lebua","osm_id":3146871952,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.317957633","lat":13.7571598,"lon":100.5218859,"name":"Bangkok City Suite","osm_id":317957633,"sources":["osm"]}
@@ -813,6 +821,7 @@
 {"destination_id":"bangkok","id":"osm.node.3951297886","lat":13.785493,"lon":100.5709112,"name":"Ratchada 17 Place","osm_id":3951297886,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.3996669397","lat":13.7389509,"lon":100.5551222,"name":"Orchid Place","osm_id":3996669397,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.3997532757","lat":13.735205,"lon":100.5626589,"name":"White House Asoke","osm_id":3997532757,"sources":["osm"]}
+{"destination_id":"bangkok","id":"osm.node.4021629634","lat":13.7373154,"lon":100.5169643,"name":"At Hua Lamphong Hotel","osm_id":4021629634,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.4072391009","lat":13.7521394,"lon":100.5388984,"name":"First House Hotel","osm_id":4072391009,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.4087946038","lat":13.7643189,"lon":100.5010011,"name":"Blue House","osm_id":4087946038,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.4107060889","lat":13.733907,"lon":100.5649877,"name":"Retro Hotel","osm_id":4107060889,"sources":["osm"]}
@@ -863,10 +872,6 @@
 {"destination_id":"bangkok","id":"osm.node.4343864589","lat":13.7374519,"lon":100.5617699,"name":"Wellness Residence","osm_id":4343864589,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.4353924393","lat":13.7223717,"lon":100.5182758,"name":"Cocktail Hostel & Bar","osm_id":4353924393,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.4356245789","lat":13.7526317,"lon":100.5466677,"name":"Ecotel","osm_id":4356245789,"sources":["osm"]}
-{"destination_id":"bangkok","id":"osm.node.4359481492","lat":13.7324099,"lon":100.5642449,"name":"Best Western Suk Soi 20","osm_id":4359481492,"sources":["osm"]}
-{"destination_id":"bangkok","id":"osm.node.4370542690","lat":13.7860561,"lon":100.5694018,"name":"bangkok 68","osm_id":4370542690,"sources":["osm"]}
-{"destination_id":"bangkok","id":"osm.node.4397808929","lat":13.8101463,"lon":100.5096182,"name":"โรงแรมเบลล่า บี","osm_id":4397808929,"sources":["osm"]}
-{"destination_id":"bangkok","id":"osm.node.4397808933","lat":13.7730482,"lon":100.581903,"name":"All Together Suite Hotel","osm_id":4397808933,"sources":["osm"]}
 {"destination_id":"bangkok","id":"osm.node.4577295812","lat":13.7883058,"lon":100.5747725,"name":"Double DD house","osm_id":4577295812,"sources":["osm"],"stars":3}
 {"destination_id":"bangkok","id":"osm.node.4586283530","lat":13.7469672,"lon":100.528996,"name":"Hotel Ibis Bangkok Siam","osm_id":4586283530,"pets":true,"sources":["osm"],"stars":3}
 {"destination_id":"bangkok","id":"osm.node.4586836962","lat":13.7482736,"lon":100.5271764,"name":"Nine Design Place Hotel","osm_id":4586836962,"sources":["osm"],"stars":3}
@@ -917,6 +922,7 @@
 {"destination_id":"bangkok","id":"osm.way.502363070","lat":13.7196303,"lon":100.5483642,"name":"The Aim Sathorn Hotel","osm_id":502363070,"sources":["osm"],"stars":3}
 {"destination_id":"bangkok","id":"osm.way.502363071","lat":13.7193958,"lon":100.5486073,"name":"Baan Sabai Rama IV","osm_id":502363071,"sources":["osm"],"stars":3}
 {"destination_id":"bangkok","id":"osm.way.534769012","lat":13.7424191,"lon":100.5406381,"name":"Waldorf Astoria Bangkok","osm_id":534769012,"sources":["osm"],"stars":5}
+{"destination_id":"bangkok","id":"osm.way.539153431","lat":13.7369279,"lon":100.5555558,"name":"Hope Land Hotel","osm_id":539153431,"sources":["osm"],"stars":4}
 {"destination_id":"bangkok","id":"osm.way.539240337","lat":13.7387935,"lon":100.5494016,"name":"Quarter","osm_id":539240337,"sources":["osm"],"stars":4}
 {"destination_id":"bangkok","id":"osm.way.539591688","lat":13.7288441,"lon":100.5269666,"name":"Easy Planet Bangkok Surawong","osm_id":539591688,"sources":["osm"],"stars":3}
 {"destination_id":"bangkok","id":"osm.way.76510931","lat":13.7284001,"lon":100.5693322,"name":"Hilton Sukhumvit Bangkok","osm_id":76510931,"sources":["osm"],"stars":5}
@@ -950,7 +956,6 @@
 {"destination_id":"barcelona","id":"osm.node.1154463668","lat":41.4037749,"lon":2.2138028,"name":"Front Maritim","osm_id":1154463668,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.11584990952","lat":41.409729,"lon":2.1608472,"name":"Hotel BESTPRICE Gracia","osm_id":11584990952,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.11736466370","lat":41.360647,"lon":2.1331662,"name":"Hotel Radha","osm_id":11736466370,"sources":["osm"]}
-{"destination_id":"barcelona","id":"osm.node.11737876166","lat":41.3855252,"lon":2.1665115,"name":"Hotel Lleó","osm_id":11737876166,"sources":["osm"],"stars":3}
 {"destination_id":"barcelona","id":"osm.node.11934957769","lat":41.3895101,"lon":2.1729406,"name":"Hostal Sant Carlo","osm_id":11934957769,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.1193524889","lat":41.3809414,"lon":2.1531619,"name":"Atenea Calabria","osm_id":1193524889,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.11938887255","lat":41.4223276,"lon":2.178431,"name":"Hotel BESTPRICE Maragall","osm_id":11938887255,"sources":["osm"]}
@@ -994,7 +999,7 @@
 {"destination_id":"barcelona","id":"osm.node.13830930501","lat":41.3792077,"lon":2.1542415,"name":"Hotel Chi","osm_id":13830930501,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.1386884268","lat":41.3870752,"lon":2.1723258,"name":"Hotel Denit","osm_id":1386884268,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.13887673001","lat":41.377044,"lon":2.1179047,"name":"Alguer Hotel","osm_id":13887673001,"sources":["osm"]}
-{"destination_id":"barcelona","id":"osm.node.13908102601","lat":41.3849955,"lon":2.169968,"name":"Yurbban Ramblas","osm_id":13908102601,"sources":["osm"]}
+{"destination_id":"barcelona","id":"osm.node.13908102601","lat":41.3850224,"lon":2.1700431,"name":"Yurbban Ramblas","osm_id":13908102601,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.13942238701","lat":41.3801419,"lon":2.17283,"name":"Dàlia Rambles","osm_id":13942238701,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.13977557088","lat":41.3813464,"lon":2.1739565,"name":"Petit Palace Boquería Garden","osm_id":13977557088,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.node.13993709502","lat":41.4048236,"lon":2.1288657,"name":"Vilana Hotel","osm_id":13993709502,"sources":["osm"]}
@@ -1064,15 +1069,16 @@
 {"destination_id":"barcelona","id":"osm.node.2629880614","lat":41.3822737,"lon":2.1806803,"name":"Hotel Colonial","osm_id":2629880614,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.node.2629932721","lat":41.3825823,"lon":2.1658879,"name":"Acta BCN 40","osm_id":2629932721,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.2629932724","lat":41.3702217,"lon":2.1441553,"name":"BCN Montjuïc","osm_id":2629932724,"sources":["osm"],"stars":3}
-{"destination_id":"barcelona","id":"osm.node.2629932730","lat":41.387499,"lon":2.1365404,"name":"NH Les Corts","osm_id":2629932730,"sources":["osm"],"stars":3}
+{"destination_id":"barcelona","id":"osm.node.2629932730","lat":41.3873943,"lon":2.1365468,"name":"NH Les Corts","osm_id":2629932730,"sources":["osm"],"stars":3}
 {"destination_id":"barcelona","id":"osm.node.2687089258","lat":41.410395,"lon":2.1397386,"name":"Hotel Bertran","osm_id":2687089258,"sources":["osm"],"stars":3}
-{"destination_id":"barcelona","id":"osm.node.269337338","lat":41.3516118,"lon":2.0904489,"name":"Novotel Cornella","osm_id":269337338,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.2766678312","lat":41.3922038,"lon":2.1585614,"name":"Olivia Balmes Hotel","osm_id":2766678312,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.2767883848","lat":41.3815376,"lon":2.1742127,"name":"Hotel Condal","osm_id":2767883848,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.2767933523","lat":41.3777588,"lon":2.1783804,"name":"Barcelona Dreams","osm_id":2767933523,"sources":["osm"]}
-{"destination_id":"barcelona","id":"osm.node.2967989788","lat":41.3848137,"lon":2.170172,"name":"Hotel Lloret","osm_id":2967989788,"sources":["osm"]}
+{"destination_id":"barcelona","id":"osm.node.2967989788","lat":41.384868,"lon":2.1701557,"name":"Hotel Lloret","osm_id":2967989788,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.2967991898","lat":41.3832795,"lon":2.1685386,"name":"Casa Camper Barcelona","osm_id":2967991898,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.2971982887","lat":41.3834541,"lon":2.1726849,"name":"Hostal Fina","osm_id":2971982887,"sources":["osm"]}
+{"destination_id":"barcelona","id":"osm.node.2971983667","lat":41.3789792,"lon":2.1748135,"name":"Hotel Ramblas","osm_id":2971983667,"sources":["osm"]}
+{"destination_id":"barcelona","id":"osm.node.2971984058","lat":41.3802428,"lon":2.1700638,"name":"Hotel Alba","osm_id":2971984058,"sources":["osm"]}
 {"destination_id":"barcelona","id":"osm.node.3136495886","lat":41.3847031,"lon":2.1665445,"name":"Meson Castilla","osm_id":3136495886,"sources":["osm"],"stars":2}
 {"destination_id":"barcelona","id":"osm.node.3522439012","lat":41.3733921,"lon":2.1682438,"name":"Hotel Coronado","osm_id":3522439012,"sources":["osm"],"stars":1}
 {"destination_id":"barcelona","id":"osm.node.364735661","lat":41.3939068,"lon":2.1568633,"name":"Catalonia Diagonal Centro","osm_id":364735661,"sources":["osm"],"stars":4}
@@ -1086,6 +1092,7 @@
 {"destination_id":"barcelona","id":"osm.node.4417367438","lat":41.385269,"lon":2.1019996,"name":"abba Garden hotel","osm_id":4417367438,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.node.4474981449","lat":41.4105824,"lon":2.1364924,"name":"ABaC","osm_id":4474981449,"sources":["osm"],"stars":5}
 {"destination_id":"barcelona","id":"osm.node.4677240789","lat":41.40323,"lon":2.1270863,"name":"Hotel Catalonia Mikado","osm_id":4677240789,"sources":["osm"],"stars":3}
+{"destination_id":"barcelona","id":"osm.node.4720512548","lat":41.3856442,"lon":2.1664581,"name":"Hotel Lleó","osm_id":4720512548,"sources":["osm"],"stars":3}
 {"destination_id":"barcelona","id":"osm.node.4827096622","lat":41.3960188,"lon":2.1611271,"name":"Hotel Actual Boutique","osm_id":4827096622,"sources":["osm"],"stars":3}
 {"destination_id":"barcelona","id":"osm.node.5673031344","lat":41.3860937,"lon":2.1754224,"name":"H10 Madison","osm_id":5673031344,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.node.5794202351","lat":41.3961575,"lon":2.1551795,"name":"Hotel Balmoral","osm_id":5794202351,"sources":["osm"],"stars":4}
@@ -1130,13 +1137,12 @@
 {"destination_id":"barcelona","id":"osm.relation.10795366","lat":41.3798959,"lon":2.1730066,"name":"Hotel Espanya","osm_id":10795366,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.relation.11186591","lat":41.3908444,"lon":2.171237,"name":"ICON BCN","osm_id":11186591,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.relation.11226976","lat":41.3848559,"lon":2.1746132,"name":"Hotel Catalonia Catedral","osm_id":11226976,"sources":["osm"],"stars":4}
-{"destination_id":"barcelona","id":"osm.relation.11227006","lat":41.385041,"lon":2.1756471,"name":"Hotel Colon","osm_id":11227006,"sources":["osm"],"stars":4}
+{"destination_id":"barcelona","id":"osm.relation.11227006","lat":41.385041,"lon":2.1756471,"name":"Lamaro Hotel","osm_id":11227006,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.relation.14723314","lat":41.3768314,"lon":2.1501749,"name":"Ofelias Hotel","osm_id":14723314,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.relation.21282017","lat":41.3687241,"lon":2.190049,"name":"W Barcelona","osm_id":21282017,"sources":["osm"],"stars":5}
 {"destination_id":"barcelona","id":"osm.relation.6291608","lat":41.3702763,"lon":2.1714007,"name":"Hotel Miramar Barcelona","osm_id":6291608,"sources":["osm"],"stars":5}
 {"destination_id":"barcelona","id":"osm.relation.9049868","lat":41.3776403,"lon":2.1135721,"name":"Hotel ILUNION Les Corts Spa","osm_id":9049868,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.relation.9160031","lat":41.3968664,"lon":2.1583142,"name":"El Palauet Barcelona","osm_id":9160031,"sources":["osm"],"stars":5}
-{"destination_id":"barcelona","id":"osm.relation.9285520","lat":41.3894626,"lon":2.166352,"name":"NH Gran Hotel Calderón","osm_id":9285520,"sources":["osm"],"stars":5}
 {"destination_id":"barcelona","id":"osm.relation.9336464","lat":41.3913824,"lon":2.1669072,"name":"Mandarin Oriental","osm_id":9336464,"sources":["osm"],"stars":5}
 {"destination_id":"barcelona","id":"osm.way.1092631171","lat":41.3861483,"lon":2.1541091,"name":"NH Barcelona Eixample","osm_id":1092631171,"sources":["osm"],"stars":3}
 {"destination_id":"barcelona","id":"osm.way.1196779775","lat":41.3725793,"lon":2.1548334,"name":"InterContinental Barcelona","osm_id":1196779775,"sources":["osm"],"stars":5}
@@ -1174,7 +1180,7 @@
 {"destination_id":"barcelona","id":"osm.way.242397969","lat":41.3768727,"lon":2.1459001,"name":"Pestana Arena Hotel","osm_id":242397969,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.way.242403062","lat":41.3895244,"lon":2.147352,"name":"Petit Palace Aston","osm_id":242403062,"sources":["osm"],"stars":3}
 {"destination_id":"barcelona","id":"osm.way.242403064","lat":41.3897089,"lon":2.1471165,"name":"Petit Palace Junior","osm_id":242403064,"sources":["osm"],"stars":2}
-{"destination_id":"barcelona","id":"osm.way.249401834","lat":41.3860138,"lon":2.165442,"name":"ITC Barcelona","osm_id":249401834,"sources":["osm"],"stars":2}
+{"destination_id":"barcelona","id":"osm.way.249401834","lat":41.3860157,"lon":2.165439,"name":"ITC Barcelona","osm_id":249401834,"sources":["osm"],"stars":2}
 {"destination_id":"barcelona","id":"osm.way.249403014","lat":41.3810535,"lon":2.1550107,"name":"Leonardo Hotel Barcelona Gran Via","osm_id":249403014,"sources":["osm"],"stars":3}
 {"destination_id":"barcelona","id":"osm.way.249403421","lat":41.3880982,"lon":2.1566566,"name":"Petit Palace Trencadis","osm_id":249403421,"sources":["osm"],"stars":4}
 {"destination_id":"barcelona","id":"osm.way.249404875","lat":41.3887153,"lon":2.1654729,"name":"Petit Palace Museum","osm_id":249404875,"sources":["osm"],"stars":4}
@@ -1376,7 +1382,7 @@
 {"destination_id":"batumi","id":"osm.node.9381995347","lat":41.6498228,"lon":41.6415783,"name":"ო. გალოგრეს","osm_id":9381995347,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.node.9797143367","lat":41.6438343,"lon":41.6254631,"name":"Hills","osm_id":9797143367,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.node.9845391745","lat":41.6417077,"lon":41.6161569,"name":"Courtyard by Marriott","osm_id":9845391745,"sources":["osm"]}
-{"destination_id":"batumi","id":"osm.node.9846575763","lat":41.6420009,"lon":41.6206979,"name":"Hotel Garant","osm_id":9846575763,"sources":["osm"]}
+{"destination_id":"batumi","id":"osm.node.9846575763","lat":41.6420009,"lon":41.6206979,"name":"გარანტი","osm_id":9846575763,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.node.9851512484","lat":41.6443943,"lon":41.6248127,"name":"Sky Star","osm_id":9851512484,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.node.9907481041","lat":41.6444363,"lon":41.6322885,"name":"Elio","osm_id":9907481041,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.node.9907481054","lat":41.6440252,"lon":41.6325444,"name":"Tao","osm_id":9907481054,"sources":["osm"]}
@@ -1384,7 +1390,7 @@
 {"destination_id":"batumi","id":"osm.node.9907481066","lat":41.6437206,"lon":41.63222,"name":"ნი&ლა","osm_id":9907481066,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.node.9910572724","lat":41.6310625,"lon":41.6136615,"name":"Buneba","osm_id":9910572724,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.node.9949362421","lat":41.649708,"lon":41.6315497,"name":"გენერალი","osm_id":9949362421,"sources":["osm"]}
-{"destination_id":"batumi","id":"osm.node.9954101558","lat":41.6455915,"lon":41.6301401,"name":"სასტუმრო სოფთი","osm_id":9954101558,"sources":["osm"]}
+{"destination_id":"batumi","id":"osm.node.9954101558","lat":41.645552,"lon":41.6301513,"name":"Hotel Soft","osm_id":9954101558,"pets":false,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.relation.15602444","lat":41.6512103,"lon":41.6430605,"name":"Rooms Hotel Batumi","osm_id":15602444,"sources":["osm"],"stars":5}
 {"destination_id":"batumi","id":"osm.relation.6102925","lat":41.6376883,"lon":41.6091742,"name":"კოლეზიუმი","osm_id":6102925,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.way.1065865496","lat":41.6436982,"lon":41.6272623,"name":"გრიინ გლასსი","osm_id":1065865496,"sources":["osm"]}
@@ -1416,7 +1422,6 @@
 {"destination_id":"batumi","id":"osm.way.299486012","lat":41.6449449,"lon":41.6223795,"name":"აურა","osm_id":299486012,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.way.303574002","lat":41.6480222,"lon":41.6314206,"name":"RIO","osm_id":303574002,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.way.310085697","lat":41.6411177,"lon":41.6250455,"name":"ლ. ბაკური","osm_id":310085697,"sources":["osm"]}
-{"destination_id":"batumi","id":"osm.way.323006225","lat":41.6482638,"lon":41.638283,"name":"დავითი","osm_id":323006225,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.way.324817116","lat":41.6520453,"lon":41.6344519,"name":"Hampton by Hilton Batumi Center","osm_id":324817116,"sources":["osm"],"stars":3}
 {"destination_id":"batumi","id":"osm.way.334375539","lat":41.6490597,"lon":41.640691,"name":"სპუტნიკი","osm_id":334375539,"sources":["osm"]}
 {"destination_id":"batumi","id":"osm.way.353180372","lat":41.6255553,"lon":41.6107679,"name":"VEGA","osm_id":353180372,"sources":["osm"]}
@@ -1612,6 +1617,7 @@
 {"destination_id":"budapest","id":"osm.node.14247045343","lat":47.4927413,"lon":19.0596477,"name":"Hotel Collect","osm_id":14247045343,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.node.14280904455","lat":47.4997876,"lon":19.0604419,"name":"AnVa","osm_id":14280904455,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.14291180353","lat":47.503823,"lon":19.0851781,"name":"Rooftop City Residence","osm_id":14291180353,"sources":["osm"]}
+{"destination_id":"budapest","id":"osm.node.14330738190","lat":47.5063408,"lon":19.058355,"name":"Dormero","osm_id":14330738190,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.1512525404","lat":47.5197303,"lon":19.0367031,"name":"Császár Hotel","osm_id":1512525404,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.1521285220","lat":47.4793023,"lon":19.0743185,"name":"Actor Hotel","osm_id":1521285220,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.node.1578704940","lat":47.5615837,"lon":19.0515197,"name":"Retro","osm_id":1578704940,"sources":["osm"]}
@@ -1637,7 +1643,7 @@
 {"destination_id":"budapest","id":"osm.node.272507328","lat":47.4942056,"lon":19.0553623,"name":"City Hotel Pilvax","osm_id":272507328,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.272856451","lat":47.4934421,"lon":19.0556681,"name":"Leo Boutique Rooms","osm_id":272856451,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.2969225837","lat":47.5019514,"lon":19.0668351,"name":"Williams Guesthouse","osm_id":2969225837,"sources":["osm"]}
-{"destination_id":"budapest","id":"osm.node.2985233077","lat":47.4988969,"lon":19.057611,"name":"Barceló Budapest","osm_id":2985233077,"sources":["osm"]}
+{"destination_id":"budapest","id":"osm.node.2985233077","lat":47.49891,"lon":19.0575218,"name":"Barceló Budapest","osm_id":2985233077,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.3095340433","lat":47.5130957,"lon":19.1017887,"name":"Richter Hotel Pansio","osm_id":3095340433,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.3156384072","lat":47.481506,"lon":19.0988061,"name":"Manzard panzió - hotel","osm_id":3156384072,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.3156384866","lat":47.4809985,"lon":19.0980363,"name":"Hotel Glória","osm_id":3156384866,"sources":["osm"]}
@@ -1686,7 +1692,8 @@
 {"destination_id":"budapest","id":"osm.node.6012528449","lat":47.5663068,"lon":18.961592,"name":"Klebelsberg Kastély","osm_id":6012528449,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.node.6578800385","lat":47.5012917,"lon":19.061788,"name":"Connection Guesthouse","osm_id":6578800385,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.674469043","lat":47.5041509,"lon":19.0579592,"name":"Broadway Apartments and Hostel","osm_id":674469043,"sources":["osm"]}
-{"destination_id":"budapest","id":"osm.node.692973204","lat":47.5064577,"lon":19.0586065,"name":"Star Inn","osm_id":692973204,"sources":["osm"],"stars":3}
+{"destination_id":"budapest","id":"osm.node.6789300000","lat":47.4956048,"lon":19.0570633,"name":"La Rouge","osm_id":6789300000,"sources":["osm"],"stars":4}
+{"destination_id":"budapest","id":"osm.node.692973204","lat":47.5064577,"lon":19.0586065,"name":"Nexto","osm_id":692973204,"sources":["osm"],"stars":3}
 {"destination_id":"budapest","id":"osm.node.6935794503","lat":47.497218,"lon":19.0699592,"name":"Centrooms Budapest","osm_id":6935794503,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.7104255491","lat":47.5035041,"lon":19.108918,"name":"Hotel Veritas","osm_id":7104255491,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.713696012","lat":47.4973576,"lon":19.0722013,"name":"Mövenpick Hotel Budapest Centre","osm_id":713696012,"sources":["osm"],"stars":4}
@@ -1697,7 +1704,7 @@
 {"destination_id":"budapest","id":"osm.node.7628817319","lat":47.5041597,"lon":19.1160375,"name":"Grand Park Hotel","osm_id":7628817319,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.7801027251","lat":47.4779521,"lon":19.131926,"name":"Hotal Nap","osm_id":7801027251,"sources":["osm"],"stars":3}
 {"destination_id":"budapest","id":"osm.node.7889717311","lat":47.5015472,"lon":19.039772,"name":"Boutique Hotel Victoria Budapest ****","osm_id":7889717311,"sources":["osm"],"stars":4}
-{"destination_id":"budapest","id":"osm.node.7903344749","lat":47.5003468,"lon":19.0527958,"name":"The Magazine Hotel & Apartments","osm_id":7903344749,"sources":["osm"]}
+{"destination_id":"budapest","id":"osm.node.7903344749","lat":47.5003794,"lon":19.0527596,"name":"The Magazine Hotel & Apartments","osm_id":7903344749,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.8574735517","lat":47.5006576,"lon":19.104122,"name":"Danubius Hotel 4*","osm_id":8574735517,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.8863518899","lat":47.4923593,"lon":19.0540551,"name":"Matild Palace, a Luxury Collection Hotel, Budapest","osm_id":8863518899,"sources":["osm"],"stars":5}
 {"destination_id":"budapest","id":"osm.node.891426581","lat":47.4994363,"lon":19.039288,"name":"Hotel Carlton","osm_id":891426581,"sources":["osm"],"stars":4}
@@ -1707,7 +1714,7 @@
 {"destination_id":"budapest","id":"osm.node.9301357990","lat":47.5023513,"lon":19.0684676,"name":"City Hotel Unio","osm_id":9301357990,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.node.9690313378","lat":47.4950151,"lon":19.0561328,"name":"Gerlóczy Boutique Hotel","osm_id":9690313378,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.relation.10215926","lat":47.5018477,"lon":19.0384412,"name":"Monastery Boutique Hotel Budapest","osm_id":10215926,"sources":["osm"],"stars":4}
-{"destination_id":"budapest","id":"osm.relation.13067","lat":47.4999864,"lon":19.0529721,"name":"Hotel Central Basilica","osm_id":13067,"sources":["osm"]}
+{"destination_id":"budapest","id":"osm.relation.13067","lat":47.5000294,"lon":19.0529207,"name":"Hotel Central Basilica","osm_id":13067,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.relation.1667500","lat":47.5376859,"lon":19.046112,"name":"Verdi Budapest Aquincum","osm_id":1667500,"sources":["osm"],"stars":5}
 {"destination_id":"budapest","id":"osm.relation.18224460","lat":47.490279,"lon":19.0744856,"name":"Kozmo Hotel Suites & Spa","osm_id":18224460,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.relation.18357055","lat":47.4992,"lon":19.0815268,"name":"IntercityHotel Budapest","osm_id":18357055,"sources":["osm"]}
@@ -1715,13 +1722,11 @@
 {"destination_id":"budapest","id":"osm.relation.2194942","lat":47.5074409,"lon":19.0630509,"name":"easyHotel Budapest Oktogon","osm_id":2194942,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.relation.3306962","lat":47.4935163,"lon":19.0583261,"name":"Exe Budapest Center","osm_id":3306962,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.relation.3361249","lat":47.5032927,"lon":19.0317649,"name":"St. George Residence","osm_id":3361249,"sources":["osm"]}
-{"destination_id":"budapest","id":"osm.relation.3468919","lat":47.4997092,"lon":19.0787463,"name":"Hungaria City Center","osm_id":3468919,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.relation.3474931","lat":47.4980668,"lon":19.0724485,"name":"ibis Styles Budapest Center","osm_id":3474931,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.relation.3508327","lat":47.5023863,"lon":19.057555,"name":"K+K Opera Hotel","osm_id":3508327,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.relation.4863584","lat":47.4329528,"lon":19.106037,"name":"Hotel Oswaldo","osm_id":4863584,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.relation.5647453","lat":47.5027587,"lon":19.0337097,"name":"Hilton Budapest","osm_id":5647453,"sources":["osm"],"stars":5}
 {"destination_id":"budapest","id":"osm.relation.7108327","lat":47.5158589,"lon":19.0747055,"name":"Heroes' Square Hotel","osm_id":7108327,"sources":["osm"]}
-{"destination_id":"budapest","id":"osm.relation.937002","lat":47.4976843,"lon":19.048857,"name":"D8 Hotel","osm_id":937002,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.105935020","lat":47.500711,"lon":19.0811656,"name":"Baross Hotel","osm_id":105935020,"sources":["osm"],"stars":3}
 {"destination_id":"budapest","id":"osm.way.1067190868","lat":47.4380677,"lon":19.0172456,"name":"A Villa","osm_id":1067190868,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.1205397890","lat":47.4684209,"lon":19.0551433,"name":"Radisson Hotel Budapest BudaPart","osm_id":1205397890,"sources":["osm"]}
@@ -1729,7 +1734,7 @@
 {"destination_id":"budapest","id":"osm.way.1267688599","lat":47.4986033,"lon":19.0708134,"name":"Anantara New York Palace Budapest","osm_id":1267688599,"sources":["osm"],"stars":5}
 {"destination_id":"budapest","id":"osm.way.1268256299","lat":47.4885738,"lon":19.0565651,"name":"Alta Moda Hotel","osm_id":1268256299,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.way.1268256306","lat":47.4902981,"lon":19.0531067,"name":"Hotel Vision Budapest","osm_id":1268256306,"sources":["osm"],"stars":4}
-{"destination_id":"budapest","id":"osm.way.1285215308","lat":47.4967006,"lon":19.049246,"name":"Dorothea Hotel, Budapest, Autograph Collection","osm_id":1285215308,"sources":["osm"],"stars":5}
+{"destination_id":"budapest","id":"osm.way.1285215308","lat":47.4967058,"lon":19.0492707,"name":"Dorothea Hotel, Budapest, Autograph Collection","osm_id":1285215308,"sources":["osm"],"stars":5}
 {"destination_id":"budapest","id":"osm.way.129087060","lat":47.4860471,"lon":19.0253124,"name":"Hotel Mediterran","osm_id":129087060,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.1300117324","lat":47.490144,"lon":19.0689388,"name":"Eurostars Palazzo Zichy","osm_id":1300117324,"pets":false,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.way.131234505","lat":47.4895991,"lon":19.0605898,"name":"Hotel Memories Oldtown","osm_id":131234505,"sources":["osm"]}
@@ -1746,6 +1751,7 @@
 {"destination_id":"budapest","id":"osm.way.145114533","lat":47.5084283,"lon":19.0598606,"name":"Radisson Blu Béke Hotel","osm_id":145114533,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.way.147186099","lat":47.4612135,"lon":18.965344,"name":"Adler","osm_id":147186099,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.151721400","lat":47.447745,"lon":19.0468176,"name":"Berlin","osm_id":151721400,"sources":["osm"]}
+{"destination_id":"budapest","id":"osm.way.1578313440","lat":47.4997672,"lon":19.0784233,"name":"Hotel Hungaria","osm_id":1578313440,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.way.170168546","lat":47.4884873,"lon":19.0233793,"name":"Novotel","osm_id":170168546,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.184353798","lat":47.5007345,"lon":19.1040837,"name":"Danubius Hotel Arena","osm_id":184353798,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.186633028","lat":47.510779,"lon":19.0618013,"name":"Mystery Hotel Budapest","osm_id":186633028,"sources":["osm"]}
@@ -1767,7 +1773,7 @@
 {"destination_id":"budapest","id":"osm.way.24051069","lat":47.4972975,"lon":19.0532922,"name":"Al Habtoor Palace, Budapest","osm_id":24051069,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.24051070","lat":47.4970472,"lon":19.0523428,"name":"Kempinski Hotel Corvinus Budapest","osm_id":24051070,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.24052086","lat":47.4996765,"lon":19.0488625,"name":"Mamaison Hotel Chain Bridge Budapest","osm_id":24052086,"sources":["osm"],"stars":4}
-{"destination_id":"budapest","id":"osm.way.24157739","lat":47.5015057,"lon":19.0535968,"name":"Radisson Collection Hotel","osm_id":24157739,"sources":["osm"]}
+{"destination_id":"budapest","id":"osm.way.24157739","lat":47.501489,"lon":19.0536147,"name":"Radisson Collection Hotel","osm_id":24157739,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.243102047","lat":47.4896047,"lon":19.0602224,"name":"Hotel Ottofiori","osm_id":243102047,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.24324025","lat":47.4933738,"lon":19.0547799,"name":"Párizsi udvar","osm_id":24324025,"pets":true,"sources":["osm"],"stars":5}
 {"destination_id":"budapest","id":"osm.way.24350598","lat":47.5008751,"lon":19.0516905,"name":"BasiliQ Hotel","osm_id":24350598,"sources":["osm"]}
@@ -1783,7 +1789,7 @@
 {"destination_id":"budapest","id":"osm.way.250065359","lat":47.5028098,"lon":19.0394296,"name":"Park Plaza Budapest","osm_id":250065359,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.250070591","lat":47.5020518,"lon":19.0311841,"name":"Buda Castle Fashion Hotel","osm_id":250070591,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.250074529","lat":47.4964482,"lon":19.0414698,"name":"Lánchíd 19 Design Hotel","osm_id":250074529,"sources":["osm"]}
-{"destination_id":"budapest","id":"osm.way.250255593","lat":47.4887815,"lon":19.0314591,"name":"Hotel Charles","osm_id":250255593,"sources":["osm"],"stars":3}
+{"destination_id":"budapest","id":"osm.way.250255593","lat":47.4888075,"lon":19.031472,"name":"Hotel Charles","osm_id":250255593,"sources":["osm"],"stars":3}
 {"destination_id":"budapest","id":"osm.way.250597901","lat":47.4803086,"lon":19.0684289,"name":"B&B Hotel Budapest City","osm_id":250597901,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.250597928","lat":47.4791113,"lon":19.0685281,"name":"Ibis Styles Budapest City","osm_id":250597928,"sources":["osm"],"stars":3}
 {"destination_id":"budapest","id":"osm.way.25074294","lat":47.4899528,"lon":19.0611239,"name":"Mercure Korona Hotel","osm_id":25074294,"sources":["osm"]}
@@ -1827,6 +1833,7 @@
 {"destination_id":"budapest","id":"osm.way.271007256","lat":47.508854,"lon":19.0191948,"name":"Hotel Belvedere Budapest","osm_id":271007256,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.285853324","lat":47.5045981,"lon":19.1119057,"name":"Mogyoródi Hostel","osm_id":285853324,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.286833958","lat":47.5136832,"lon":19.1373091,"name":"Hotel Amadeus","osm_id":286833958,"sources":["osm"]}
+{"destination_id":"budapest","id":"osm.way.29247319","lat":47.4582546,"lon":19.143925,"name":"Hotel Allora","osm_id":29247319,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.292626390","lat":47.4977402,"lon":19.0581327,"name":"Roombach Hotel","osm_id":292626390,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.293068529","lat":47.4986057,"lon":19.0400191,"name":"Hotel Clark","osm_id":293068529,"sources":["osm"],"stars":5}
 {"destination_id":"budapest","id":"osm.way.308682288","lat":47.4222819,"lon":19.0238577,"name":"Budafok Panzió","osm_id":308682288,"sources":["osm"]}
@@ -1853,6 +1860,7 @@
 {"destination_id":"budapest","id":"osm.way.514874659","lat":47.5209538,"lon":18.9347236,"name":"Hotel Tanne","osm_id":514874659,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.527246118","lat":47.524935,"lon":19.1131945,"name":"Garden Inn Budapest","osm_id":527246118,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.555788052","lat":47.4923906,"lon":19.0442083,"name":"Orion Hotel","osm_id":555788052,"sources":["osm"],"stars":3}
+{"destination_id":"budapest","id":"osm.way.60242201","lat":47.4977285,"lon":19.0487266,"name":"D8 Hotel","osm_id":60242201,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.626751286","lat":47.5136349,"lon":19.040521,"name":"Grand Jules Boat Hotel","osm_id":626751286,"sources":["osm"]}
 {"destination_id":"budapest","id":"osm.way.654213206","lat":47.5351335,"lon":18.9864707,"name":"Uhu Villa","osm_id":654213206,"sources":["osm"],"stars":4}
 {"destination_id":"budapest","id":"osm.way.686815032","lat":47.493506,"lon":19.0522513,"name":"La Prima Fashion Hotel","osm_id":686815032,"sources":["osm"]}
@@ -1994,6 +2002,9 @@
 {"destination_id":"denpasar","id":"osm.node.14171029497","lat":-8.6574632,"lon":115.1433472,"name":"Villa Casa Amor by GORO","osm_id":14171029497,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.14171029498","lat":-8.6376064,"lon":115.1306925,"name":"Villa Casa Riva by GORO","osm_id":14171029498,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.14205383801","lat":-8.721455,"lon":115.1742137,"name":"Poppies cottages","osm_id":14205383801,"sources":["osm"]}
+{"destination_id":"denpasar","id":"osm.node.14335449401","lat":-8.7126762,"lon":115.1702305,"name":"Un's Hotel","osm_id":14335449401,"sources":["osm"]}
+{"destination_id":"denpasar","id":"osm.node.14355855102","lat":-8.6923294,"lon":115.2605921,"name":"Linda Villa Sanur","osm_id":14355855102,"sources":["osm"]}
+{"destination_id":"denpasar","id":"osm.node.14385805601","lat":-8.7065183,"lon":115.1694093,"name":"OKA Lsegian Hotel","osm_id":14385805601,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.1456256757","lat":-8.6926575,"lon":115.2644639,"name":"Laghawa Beach","osm_id":1456256757,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.1456256763","lat":-8.7062365,"lon":115.2606382,"name":"Palm Garden","osm_id":1456256763,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.1456256769","lat":-8.7056751,"lon":115.2605797,"name":"Puri Gopa","osm_id":1456256769,"sources":["osm"]}
@@ -2003,7 +2014,6 @@
 {"destination_id":"denpasar","id":"osm.node.1534959995","lat":-8.6745201,"lon":115.2634463,"name":"Diwany kara holyday","osm_id":1534959995,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.1597737971","lat":-8.6899042,"lon":115.2628313,"name":"Bumas Hotel","osm_id":1597737971,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.1598662107","lat":-8.7244687,"lon":115.1735708,"name":"Nagasari","osm_id":1598662107,"sources":["osm"]}
-{"destination_id":"denpasar","id":"osm.node.1709273980","lat":-8.712492,"lon":115.170779,"name":"Un's Hotel","osm_id":1709273980,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.1726087033","lat":-8.6868124,"lon":115.1553708,"name":"Oberoi Hotel","osm_id":1726087033,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.1726087734","lat":-8.6866624,"lon":115.1644302,"name":"Uma Sapna Villas","osm_id":1726087734,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.1726088777","lat":-8.6894411,"lon":115.1717258,"name":"Ahimsa Villas","osm_id":1726088777,"sources":["osm"]}
@@ -2136,8 +2146,6 @@
 {"destination_id":"denpasar","id":"osm.node.4178006746","lat":-8.6745843,"lon":115.1567995,"name":"L Hotel Seminyak","osm_id":4178006746,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.4178043011","lat":-8.7085271,"lon":115.1755531,"name":"Bliss Surfer Hotel","osm_id":4178043011,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.4178055355","lat":-8.6918397,"lon":115.1672504,"name":"Blue Karma Hotel","osm_id":4178055355,"sources":["osm"]}
-{"destination_id":"denpasar","id":"osm.node.4178062695","lat":-8.7044127,"lon":115.1796441,"name":"Samudra Hotel Kuta","osm_id":4178062695,"sources":["osm"]}
-{"destination_id":"denpasar","id":"osm.node.4178070529","lat":-8.719177,"lon":115.1750119,"name":"Sandat Hotel Legian","osm_id":4178070529,"sources":["osm"]}
 {"destination_id":"denpasar","id":"osm.node.4180398897","lat":-8.7132403,"lon":115.1733663,"name":"Sun Island Hotel & Spa Legian","osm_id":4180398897,"sources":["osm"],"stars":4}
 {"destination_id":"denpasar","id":"osm.node.4247968268","lat":-8.7159757,"lon":115.1749852,"name":"White Rose Kuta Resort, Villas & Spa","osm_id":4247968268,"sources":["osm"],"stars":4}
 {"destination_id":"denpasar","id":"osm.node.4248081473","lat":-8.726472,"lon":115.1702301,"name":"Melasti Beach Bungalows & Spa","osm_id":4248081473,"sources":["osm"],"stars":3}
@@ -2152,21 +2160,21 @@
 {"destination_id":"denpasar","id":"osm.relation.9487282","lat":-8.6953659,"lon":115.162176,"name":"Hotel Indigo Bali Seminyak Beach","osm_id":9487282,"sources":["osm"],"stars":5}
 {"destination_id":"denpasar","id":"osm.way.1069213870","lat":-8.6590178,"lon":115.1333043,"name":"The Clifton Canggu Villas","osm_id":1069213870,"sources":["osm"],"stars":5}
 {"destination_id":"denpasar","id":"osm.way.108656872","lat":-8.7213796,"lon":115.1711698,"name":"Hard Rock Hotel Bali","osm_id":108656872,"sources":["osm"],"stars":5}
-{"destination_id":"denpasar","id":"osm.way.132275203","lat":-8.7091905,"lon":115.2586364,"name":"Puri Santrian","osm_id":132275203,"sources":["osm"],"stars":4}
+{"destination_id":"denpasar","id":"osm.way.132275203","lat":-8.7092044,"lon":115.2586546,"name":"Puri Santrian","osm_id":132275203,"sources":["osm"],"stars":4}
 {"destination_id":"denpasar","id":"osm.way.139954664","lat":-8.6741136,"lon":115.2585233,"name":"Puri Dalem","osm_id":139954664,"sources":["osm"],"stars":2}
-{"destination_id":"denpasar","id":"osm.way.233417543","lat":-8.7102733,"lon":115.2542976,"name":"Mercure","osm_id":233417543,"sources":["osm"],"stars":4}
+{"destination_id":"denpasar","id":"osm.way.233417543","lat":-8.7102622,"lon":115.2543141,"name":"Mercure","osm_id":233417543,"sources":["osm"],"stars":4}
 {"destination_id":"denpasar","id":"osm.way.260599903","lat":-8.7050147,"lon":115.166754,"name":"Padma Resort Legian","osm_id":260599903,"sources":["osm"],"stars":5}
 {"destination_id":"denpasar","id":"osm.way.339276676","lat":-8.672417,"lon":115.2581124,"name":"Hotel Sanur Agung","osm_id":339276676,"sources":["osm"],"stars":3}
 {"destination_id":"denpasar","id":"osm.way.372310205","lat":-8.68083,"lon":115.2029493,"name":"Amaris","osm_id":372310205,"sources":["osm"],"stars":2}
 {"destination_id":"denpasar","id":"osm.way.446609095","lat":-8.6392517,"lon":115.2027862,"name":"Hotel Gatsu Indah","osm_id":446609095,"sources":["osm"],"stars":1}
 {"destination_id":"denpasar","id":"osm.way.516261379","lat":-8.6727368,"lon":115.259281,"name":"Hotel Patrisia","osm_id":516261379,"sources":["osm"],"stars":3}
-{"destination_id":"denpasar","id":"osm.way.539425279","lat":-8.6972549,"lon":115.2644925,"name":"Parigata hotel","osm_id":539425279,"sources":["osm"],"stars":4}
+{"destination_id":"denpasar","id":"osm.way.539425279","lat":-8.6972469,"lon":115.2644938,"name":"Parigata hotel","osm_id":539425279,"sources":["osm"],"stars":4}
 {"destination_id":"denpasar","id":"osm.way.539811812","lat":-8.7080749,"lon":115.1676064,"name":"Legian Beach Hotel","osm_id":539811812,"sources":["osm"],"stars":4}
 {"destination_id":"denpasar","id":"osm.way.566850241","lat":-8.722665,"lon":115.1733126,"name":"Kuta Angel Hotel - Luxurious Living","osm_id":566850241,"sources":["osm"],"stars":2}
 {"destination_id":"denpasar","id":"osm.way.921197156","lat":-8.674327,"lon":115.1581924,"name":"Ivory Resort Seminyak","osm_id":921197156,"sources":["osm"],"stars":4}
 {"destination_id":"denpasar","id":"osm.way.970356660","lat":-8.6599009,"lon":115.1332401,"name":"ZIN Canggu Resort & Villas","osm_id":970356660,"sources":["osm"],"stars":4}
 {"destination_id":"dubai","id":"osm.node.10129600818","lat":25.1132504,"lon":55.1927709,"name":"Grand Cosmopolitan Hotel","osm_id":10129600818,"sources":["osm"]}
-{"destination_id":"dubai","id":"osm.node.10154825332","lat":25.1331174,"lon":55.2126335,"name":"Metropolitan","osm_id":10154825332,"sources":["osm"]}
+{"destination_id":"dubai","id":"osm.node.10154825332","lat":25.1331174,"lon":55.2126335,"name":"Metropolitan Hotel Dubai","osm_id":10154825332,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.node.10180688574","lat":25.118688,"lon":55.3794035,"name":"RED Radisson","osm_id":10180688574,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.node.1061786473","lat":25.1146754,"lon":55.1931184,"name":"Seven Sands","osm_id":1061786473,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.node.1061786730","lat":25.1173006,"lon":55.1954609,"name":"AURIS","osm_id":1061786730,"sources":["osm"]}
@@ -2216,6 +2224,7 @@
 {"destination_id":"dubai","id":"osm.node.7924707585","lat":25.1366976,"lon":55.1871425,"name":"فندق النسيم جميرا","osm_id":7924707585,"sources":["osm"],"stars":5}
 {"destination_id":"dubai","id":"osm.relation.15336399","lat":25.1135545,"lon":55.1915336,"name":"Cassels Al Barsha Hotel Apartments","osm_id":15336399,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.relation.15418629","lat":25.1148155,"lon":55.1960466,"name":"Millennium Al Barsha","osm_id":15418629,"sources":["osm"],"stars":5}
+{"destination_id":"dubai","id":"osm.relation.7281473","lat":25.0997946,"lon":55.1796261,"name":"Radisson Blu Hotel, Dubai Barsha Heights","osm_id":7281473,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.relation.7679977","lat":25.1226928,"lon":55.3746192,"name":"Premier Inn Dubai Silicon Oasis","osm_id":7679977,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.1009820640","lat":25.1162115,"lon":55.1958365,"name":"Ibis Mall of the Emirates","osm_id":1009820640,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.10316322","lat":25.141579,"lon":55.1906549,"name":"Jumeirah Beach Hotel","osm_id":10316322,"sources":["osm"],"stars":5}
@@ -2231,12 +2240,12 @@
 {"destination_id":"dubai","id":"osm.way.116828759","lat":25.1029279,"lon":55.1722756,"name":"Two Seasons Hotel & Apartments","osm_id":116828759,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.125029561","lat":25.2062164,"lon":55.2729648,"name":"Dusit Thani Dubai","osm_id":125029561,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.125848292","lat":25.2081223,"lon":55.2719637,"name":"Shangri La","osm_id":125848292,"sources":["osm"]}
-{"destination_id":"dubai","id":"osm.way.126601133","lat":25.1911917,"lon":55.2776364,"name":"Al Manzil","osm_id":126601133,"sources":["osm"],"stars":4}
+{"destination_id":"dubai","id":"osm.way.126601133","lat":25.1911917,"lon":55.2776364,"name":"The Heritage Hotel, Autograph Collection","osm_id":126601133,"sources":["osm"],"stars":4}
 {"destination_id":"dubai","id":"osm.way.126601134","lat":25.1936649,"lon":55.2757054,"name":"The Palace - Downtown Dubai","osm_id":126601134,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.12700546","lat":25.1412873,"lon":55.1852863,"name":"برج العرب جميرا","osm_id":12700546,"sources":["osm"],"stars":5}
 {"destination_id":"dubai","id":"osm.way.1320031255","lat":25.1745859,"lon":55.3132908,"name":"Hotel","osm_id":1320031255,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.1323490094","lat":25.0975974,"lon":55.179874,"name":"Premier Inn Dubai Barsha Heights Hotel","osm_id":1323490094,"sources":["osm"]}
-{"destination_id":"dubai","id":"osm.way.1337992386","lat":25.0538412,"lon":55.2107536,"name":"Holiday Inn Dubai Jumeirah Village Circle by IHG","osm_id":1337992386,"sources":["osm"]}
+{"destination_id":"dubai","id":"osm.way.1337992386","lat":25.0538392,"lon":55.2107539,"name":"Holiday Inn Dubai Jumeirah Village Circle by IHG","osm_id":1337992386,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.1528954686","lat":25.1835943,"lon":55.2544472,"name":"Al Habtoor Palace, Preferred Hotels & Resorts","osm_id":1528954686,"sources":["osm"],"stars":5}
 {"destination_id":"dubai","id":"osm.way.1529316677","lat":25.1828615,"lon":55.274288,"name":"Renaissance Business Bay Hotel, Dubai","osm_id":1529316677,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.1529316678","lat":25.1826165,"lon":55.2747875,"name":"Grand Mercure Business Bay","osm_id":1529316678,"sources":["osm"]}
@@ -2281,7 +2290,6 @@
 {"destination_id":"dubai","id":"osm.way.448268516","lat":25.0375233,"lon":55.1973069,"name":"Element Hotel","osm_id":448268516,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.457680276","lat":25.1921889,"lon":55.2805995,"name":"The Dubai EDITION","osm_id":457680276,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.491372970","lat":25.1114516,"lon":55.1873005,"name":"Grand Midwest View Hotel Apartments","osm_id":491372970,"sources":["osm"]}
-{"destination_id":"dubai","id":"osm.way.495875994","lat":25.0997946,"lon":55.1796261,"name":"Media Rotana","osm_id":495875994,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.498406099","lat":25.1110922,"lon":55.1959314,"name":"Al Khoory Atrium hotel","osm_id":498406099,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.514827143","lat":25.1864428,"lon":55.2803504,"name":"DoubleTree by Hilton Dubai - Business Bay","osm_id":514827143,"sources":["osm"],"stars":4}
 {"destination_id":"dubai","id":"osm.way.521896921","lat":25.1006718,"lon":55.1767063,"name":"Class Hotel Apartments","osm_id":521896921,"sources":["osm"]}
@@ -2294,10 +2302,10 @@
 {"destination_id":"dubai","id":"osm.way.532818899","lat":25.1160706,"lon":55.1963839,"name":"Hilton Garden Inn Dubai, Mall Avenue","osm_id":532818899,"sources":["osm"],"stars":4}
 {"destination_id":"dubai","id":"osm.way.532818903","lat":25.1195408,"lon":55.2031027,"name":"فندق شيراتون دبي مول الإمارات","osm_id":532818903,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.532829008","lat":25.1870108,"lon":55.2715565,"name":"Pullman Dubai Downtown","osm_id":532829008,"sources":["osm"]}
-{"destination_id":"dubai","id":"osm.way.532833847","lat":25.1901538,"lon":55.2745209,"name":"Hotel Boulevard","osm_id":532833847,"sources":["osm"]}
+{"destination_id":"dubai","id":"osm.way.532833847","lat":25.1901538,"lon":55.2745209,"name":"Hotel Boulevard, Autograph Collection","osm_id":532833847,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.532833875","lat":25.1929846,"lon":55.2726166,"name":"Ramada Downtown Dubai","osm_id":532833875,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.532836513","lat":25.1940224,"lon":55.2788857,"name":"فندق العنوان داون تاون","osm_id":532836513,"sources":["osm"]}
-{"destination_id":"dubai","id":"osm.way.532836516","lat":25.2008753,"lon":55.276204,"name":"Address Boulevard","osm_id":532836516,"sources":["osm"]}
+{"destination_id":"dubai","id":"osm.way.532836516","lat":25.2008753,"lon":55.276204,"name":"كمبينسكي ذا بوليفارد دبي","osm_id":532836516,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.532853094","lat":25.1913145,"lon":55.2901392,"name":"Radisson Blu Hotel, Dubai Canal View","osm_id":532853094,"sources":["osm"],"stars":5}
 {"destination_id":"dubai","id":"osm.way.532853096","lat":25.1939751,"lon":55.2894956,"name":"Millennium Central","osm_id":532853096,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.532855115","lat":25.1998022,"lon":55.2686777,"name":"Sofitel Dubai Downtown","osm_id":532855115,"sources":["osm"]}
@@ -2305,7 +2313,7 @@
 {"destination_id":"dubai","id":"osm.way.554488167","lat":25.1843882,"lon":55.2552024,"name":"Hilton Dubai Al Habtoor City","osm_id":554488167,"sources":["osm"],"stars":5}
 {"destination_id":"dubai","id":"osm.way.618247811","lat":25.1843119,"lon":55.2546747,"name":"V Hotel Dubai, Curio Collection by Hilton","osm_id":618247811,"sources":["osm"],"stars":5}
 {"destination_id":"dubai","id":"osm.way.646828353","lat":25.1797329,"lon":55.2638405,"name":"The Atria 2","osm_id":646828353,"sources":["osm"],"stars":5}
-{"destination_id":"dubai","id":"osm.way.700403043","lat":25.0602334,"lon":55.2167393,"name":"HE Hotel Apartments","osm_id":700403043,"sources":["osm"]}
+{"destination_id":"dubai","id":"osm.way.700403043","lat":25.0602257,"lon":55.2167405,"name":"HE Hotel Apartments","osm_id":700403043,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.700403158","lat":25.0547406,"lon":55.2047921,"name":"The First Collection at Jumeirah Village Circle","osm_id":700403158,"sources":["osm"]}
 {"destination_id":"dubai","id":"osm.way.721802993","lat":25.1136521,"lon":55.1934529,"name":"Hampton By Hilton Dubai Al Barsha","osm_id":721802993,"sources":["osm"],"stars":3}
 {"destination_id":"dubai","id":"osm.way.723551986","lat":25.2108039,"lon":55.3144215,"name":"Residence Inn by Marriott Al Jaddaf","osm_id":723551986,"pets":false,"sources":["osm"]}
@@ -2467,7 +2475,6 @@
 {"destination_id":"hurghada","id":"osm.node.13952328469","lat":27.2614035,"lon":33.820589,"name":"امبايرثرى","osm_id":13952328469,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.node.13957568949","lat":27.2584625,"lon":33.8266455,"name":"Tiba Rose","osm_id":13957568949,"sources":["osm"],"stars":3}
 {"destination_id":"hurghada","id":"osm.node.13959653501","lat":27.2234285,"lon":33.8414955,"name":"Blue Beach Club","osm_id":13959653501,"sources":["osm"]}
-{"destination_id":"hurghada","id":"osm.node.13959904824","lat":27.2178389,"lon":33.8384217,"name":"Minamark","osm_id":13959904824,"sources":["osm"],"stars":3}
 {"destination_id":"hurghada","id":"osm.node.13960250451","lat":27.2129598,"lon":33.841863,"name":"Hun summer","osm_id":13960250451,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.node.13962076109","lat":27.204655,"lon":33.8485752,"name":"The View","osm_id":13962076109,"sources":["osm"],"stars":4}
 {"destination_id":"hurghada","id":"osm.node.13962544584","lat":27.1963376,"lon":33.8423297,"name":"Elysees Dream Beach","osm_id":13962544584,"sources":["osm"],"stars":4}
@@ -2489,12 +2496,13 @@
 {"destination_id":"hurghada","id":"osm.node.5784657570","lat":27.2208427,"lon":33.8401963,"name":"Golden Rose Hotel","osm_id":5784657570,"sources":["osm"],"stars":3}
 {"destination_id":"hurghada","id":"osm.node.5801918453","lat":27.2238077,"lon":33.8404684,"name":"The Boutique Hotel New Marina","osm_id":5801918453,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.node.6416003320","lat":27.2493416,"lon":33.8275966,"name":"Canary Hotel Hurghada","osm_id":6416003320,"sources":["osm"]}
-{"destination_id":"hurghada","id":"osm.node.7283228388","lat":27.2161365,"lon":33.8396841,"name":"Seagull","osm_id":7283228388,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.node.8984112787","lat":27.1849729,"lon":33.8269648,"name":"Giftun Azur Resort Hotel","osm_id":8984112787,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.node.914817093","lat":27.25818,"lon":33.825508,"name":"Hotel Seaview","osm_id":914817093,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.node.914817094","lat":27.2587141,"lon":33.8236626,"name":"Hotel Cindrella","osm_id":914817094,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.node.9182575051","lat":27.2218105,"lon":33.8374311,"name":"Golf Hotel","osm_id":9182575051,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.node.9839515842","lat":27.1893094,"lon":33.8313398,"name":"Sindbad Club","osm_id":9839515842,"sources":["osm"],"stars":4}
+{"destination_id":"hurghada","id":"osm.relation.21259425","lat":27.2156043,"lon":33.8403798,"name":"سيجل بيتش ريزورت","osm_id":21259425,"sources":["osm"],"stars":4}
+{"destination_id":"hurghada","id":"osm.relation.21261255","lat":27.21851,"lon":33.8386649,"name":"La Pacha Resort","osm_id":21261255,"sources":["osm"],"stars":4}
 {"destination_id":"hurghada","id":"osm.relation.3919570","lat":27.3000432,"lon":33.7365638,"name":"Oasis Resort","osm_id":3919570,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.relation.4095189","lat":27.2203114,"lon":33.8359528,"name":"Cherry Hotel","osm_id":4095189,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.relation.5284497","lat":27.2090428,"lon":33.8459156,"name":"Sunrise Holidаys Resort","osm_id":5284497,"sources":["osm"],"stars":5}
@@ -2505,13 +2513,15 @@
 {"destination_id":"hurghada","id":"osm.way.1054478798","lat":27.1960221,"lon":33.8359392,"name":"Luxury Hurghada Self-Catering Apartments & Studios, Al Dau Heights","osm_id":1054478798,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.1149724524","lat":27.2150299,"lon":33.8413164,"name":"La Rosa waves beach","osm_id":1149724524,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.1179956997","lat":27.1822681,"lon":33.8249104,"name":"Pickalbatros Blu Spa Resort","osm_id":1179956997,"sources":["osm"]}
-{"destination_id":"hurghada","id":"osm.way.1210578837","lat":27.2149585,"lon":33.8402166,"name":"سيجل بيتش ريزورت","osm_id":1210578837,"sources":["osm"],"stars":4}
+{"destination_id":"hurghada","id":"osm.way.1198938279","lat":27.2179717,"lon":33.8386943,"name":"Minamark","osm_id":1198938279,"sources":["osm"],"stars":3}
 {"destination_id":"hurghada","id":"osm.way.1445236061","lat":27.296135,"lon":33.7495588,"name":"La Boutique","osm_id":1445236061,"sources":["osm"],"stars":3}
 {"destination_id":"hurghada","id":"osm.way.146214987","lat":27.1700892,"lon":33.8228696,"name":"Friendship Village","osm_id":146214987,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.146215045","lat":27.2454696,"lon":33.8430659,"name":"Sunny Days Palma de Mirette Resort","osm_id":146215045,"sources":["osm"],"stars":4}
 {"destination_id":"hurghada","id":"osm.way.146215119","lat":27.2467428,"lon":33.8464459,"name":"Sunny Days El Palacio Resort & Spa","osm_id":146215119,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.1469188097","lat":27.2112715,"lon":33.8415521,"name":"Andrea's Residence","osm_id":1469188097,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.1530584861","lat":27.2730322,"lon":33.7846749,"name":"Holiday Hurghada Beach","osm_id":1530584861,"sources":["osm"]}
+{"destination_id":"hurghada","id":"osm.way.1551313082","lat":27.2161014,"lon":33.8395905,"name":"Seagull","osm_id":1551313082,"sources":["osm"]}
+{"destination_id":"hurghada","id":"osm.way.1551359578","lat":27.2139315,"lon":33.841365,"name":"Aqua Fun","osm_id":1551359578,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.171234578","lat":27.1970345,"lon":33.8425922,"name":"Elysees Hotel","osm_id":171234578,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.171362517","lat":27.25992,"lon":33.8127839,"name":"Sea Horse Hotel","osm_id":171362517,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.171371035","lat":27.2118016,"lon":33.8415314,"name":"Roma Hotel managed by DEXON Hotel","osm_id":171371035,"sources":["osm"],"stars":3}
@@ -2561,9 +2571,7 @@
 {"destination_id":"hurghada","id":"osm.way.99771317","lat":27.2005448,"lon":33.841108,"name":"Tiba Hotel","osm_id":99771317,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.99799877","lat":27.2113112,"lon":33.843728,"name":"Paradiana Lagune Hotel","osm_id":99799877,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.99799878","lat":27.2164748,"lon":33.8405687,"name":"Seagull Beach Club","osm_id":99799878,"sources":["osm"]}
-{"destination_id":"hurghada","id":"osm.way.99799882","lat":27.2141106,"lon":33.8415801,"name":"Aqua Fun","osm_id":99799882,"sources":["osm"]}
-{"destination_id":"hurghada","id":"osm.way.99799883","lat":27.2198111,"lon":33.8396254,"name":"Regina Resort","osm_id":99799883,"sources":["osm"],"stars":4}
-{"destination_id":"hurghada","id":"osm.way.99799888","lat":27.2187221,"lon":33.840078,"name":"La Pacha Resort","osm_id":99799888,"sources":["osm"],"stars":4}
+{"destination_id":"hurghada","id":"osm.way.99799883","lat":27.219816,"lon":33.8396254,"name":"Regina Resort","osm_id":99799883,"sources":["osm"],"stars":4}
 {"destination_id":"hurghada","id":"osm.way.99799889","lat":27.2158028,"lon":33.8410934,"name":"Seagull Beach Resort","osm_id":99799889,"sources":["osm"]}
 {"destination_id":"hurghada","id":"osm.way.99799891","lat":27.2009039,"lon":33.8513235,"name":"Sea Shell","osm_id":99799891,"sources":["osm"],"stars":4}
 {"destination_id":"hurghada","id":"osm.way.99799895","lat":27.2124994,"lon":33.8421197,"name":"Roma Beach Club","osm_id":99799895,"sources":["osm"]}
@@ -2583,7 +2591,6 @@
 {"destination_id":"hurghada","id":"osm.way.99885247","lat":27.2089967,"lon":33.8447448,"name":"Sun & Sea Hotel","osm_id":99885247,"sources":["osm"],"stars":3}
 {"destination_id":"hurghada","id":"osm.way.99906533","lat":27.2847238,"lon":33.7688232,"name":"Youth Hostel","osm_id":99906533,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.node.10314872969","lat":47.2605675,"lon":11.3784304,"name":"Rufi’s Hotel","osm_id":10314872969,"sources":["osm"]}
-{"destination_id":"innsbruck","id":"osm.node.10718337003","lat":47.2689741,"lon":11.3894427,"name":"b(l)ackhome Vintage","osm_id":10718337003,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.node.11415596114","lat":47.2678477,"lon":11.3996178,"name":"Das Sill","osm_id":11415596114,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.node.13751846504","lat":47.2642883,"lon":11.3982278,"name":"Radisson RED","osm_id":13751846504,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.node.13938766901","lat":47.263515,"lon":11.2683026,"name":"Hotel Goldene Gams","osm_id":13938766901,"sources":["osm"]}
@@ -2610,8 +2617,6 @@
 {"destination_id":"innsbruck","id":"osm.node.3897139717","lat":47.2278339,"lon":11.3765403,"name":"Altenburg","osm_id":3897139717,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.node.416834894","lat":47.2806201,"lon":11.5061969,"name":"Altstadthotel Goldener Engl","osm_id":416834894,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.node.4247533392","lat":47.2526672,"lon":11.4460394,"name":"Aldranser Hof","osm_id":4247533392,"sources":["osm"],"stars":3}
-{"destination_id":"innsbruck","id":"osm.node.440660607","lat":47.2691077,"lon":11.3899422,"name":"b(l)ackhome Boutique","osm_id":440660607,"sources":["osm"]}
-{"destination_id":"innsbruck","id":"osm.node.4566448603","lat":47.2592589,"lon":11.4115407,"name":"BlackHome City East Apartments","osm_id":4566448603,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.node.4578215007","lat":47.2373207,"lon":11.310938,"name":"ALP art Hotel","osm_id":4578215007,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.node.4582569593","lat":47.2383815,"lon":11.3092011,"name":"Clubhotel Götzens","osm_id":4582569593,"sources":["osm"],"stars":3}
 {"destination_id":"innsbruck","id":"osm.node.4856868130","lat":47.2863469,"lon":11.4590513,"name":"Hotel Huberhof","osm_id":4856868130,"sources":["osm"],"stars":3}
@@ -2658,6 +2663,7 @@
 {"destination_id":"innsbruck","id":"osm.way.128814207","lat":47.1858742,"lon":11.407821,"name":"Hotel Stubai","osm_id":128814207,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.way.150199437","lat":47.2111499,"lon":11.3919312,"name":"Hotel Gasthof Stefansbrücke","osm_id":150199437,"sources":["osm"],"stars":3}
 {"destination_id":"innsbruck","id":"osm.way.154051794","lat":47.2659905,"lon":11.401428,"name":"Adlers","osm_id":154051794,"sources":["osm"]}
+{"destination_id":"innsbruck","id":"osm.way.1578168309","lat":47.261171,"lon":11.3924423,"name":"Nala","osm_id":1578168309,"sources":["osm"],"stars":4}
 {"destination_id":"innsbruck","id":"osm.way.163374941","lat":47.2349183,"lon":11.3656774,"name":"The Art & Sport Hotel","osm_id":163374941,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.way.169142583","lat":47.2762378,"lon":11.5096468,"name":"Gasthof Badl","osm_id":169142583,"sources":["osm"],"stars":3}
 {"destination_id":"innsbruck","id":"osm.way.171636121","lat":47.2530828,"lon":11.5165637,"name":"Geisler","osm_id":171636121,"sources":["osm"],"stars":3}
@@ -2666,7 +2672,6 @@
 {"destination_id":"innsbruck","id":"osm.way.48743398","lat":47.2745412,"lon":11.3974746,"name":"Hotel Congress Innsbruck","osm_id":48743398,"sources":["osm"],"stars":4}
 {"destination_id":"innsbruck","id":"osm.way.56027040","lat":47.2658885,"lon":11.3932482,"name":"STAGE12","osm_id":56027040,"sources":["osm"]}
 {"destination_id":"innsbruck","id":"osm.way.56383013","lat":47.2692499,"lon":11.3997485,"name":"Schwarzer Adler","osm_id":56383013,"sources":["osm"],"stars":4}
-{"destination_id":"innsbruck","id":"osm.way.57011267","lat":47.2612764,"lon":11.3924436,"name":"Nala","osm_id":57011267,"sources":["osm"],"stars":4}
 {"destination_id":"innsbruck","id":"osm.way.60136237","lat":47.268309,"lon":11.3924739,"name":"Goldener Adler","osm_id":60136237,"sources":["osm"],"stars":4}
 {"destination_id":"innsbruck","id":"osm.way.60175807","lat":47.2675854,"lon":11.3922453,"name":"Weisses Rössl","osm_id":60175807,"sources":["osm"],"stars":3}
 {"destination_id":"innsbruck","id":"osm.way.62201276","lat":47.2601117,"lon":11.4142737,"name":"Hotel Binders","osm_id":62201276,"sources":["osm"]}
@@ -2727,14 +2732,14 @@
 {"destination_id":"irkutsk","id":"osm.node.7183533686","lat":52.2505063,"lon":104.4096905,"name":"Пекин","osm_id":7183533686,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.node.7260730215","lat":52.252034,"lon":104.3210973,"name":"Байкал-Северное море","osm_id":7260730215,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.node.7293981359","lat":52.276012,"lon":104.283278,"name":"Спорт","osm_id":7293981359,"sources":["osm"]}
-{"destination_id":"irkutsk","id":"osm.way.105819620","lat":52.2881981,"lon":104.2730174,"name":"Mariott Courtyard Irkutsk City Center","osm_id":105819620,"sources":["osm"]}
+{"destination_id":"irkutsk","id":"osm.way.105819620","lat":52.2881981,"lon":104.2730174,"name":"Irkutsk City Center","osm_id":105819620,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.way.129207373","lat":52.2826079,"lon":104.2768488,"name":"Business-hall","osm_id":129207373,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.way.131642717","lat":52.2836701,"lon":104.3010842,"name":"Дельта","osm_id":131642717,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.way.132395533","lat":52.2813878,"lon":104.2580392,"name":"Магас","osm_id":132395533,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.way.132994055","lat":52.2888973,"lon":104.2852964,"name":"Иркут","osm_id":132994055,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.way.132994061","lat":52.2874339,"lon":104.2880044,"name":"Гостиница \"Арена\"","osm_id":132994061,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.way.133025378","lat":52.2746106,"lon":104.3048839,"name":"Европа","osm_id":133025378,"sources":["osm"]}
-{"destination_id":"irkutsk","id":"osm.way.136576482","lat":52.253473,"lon":104.3273621,"name":"Фрегат","osm_id":136576482,"sources":["osm"]}
+{"destination_id":"irkutsk","id":"osm.way.136576482","lat":52.2535151,"lon":104.32734,"name":"Фрегат","osm_id":136576482,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.way.139061481","lat":52.2920895,"lon":104.2836039,"name":"Империя","osm_id":139061481,"sources":["osm"],"stars":3}
 {"destination_id":"irkutsk","id":"osm.way.262232681","lat":52.2574372,"lon":104.3588539,"name":"Sun Hotel","osm_id":262232681,"sources":["osm"]}
 {"destination_id":"irkutsk","id":"osm.way.28522957","lat":52.2487313,"lon":104.2709769,"name":"Академическая","osm_id":28522957,"sources":["osm"]}
@@ -2758,7 +2763,7 @@
 {"destination_id":"istanbul","id":"osm.node.10066765016","lat":41.0029488,"lon":28.9764492,"name":"Aycan Sultan Apart Hotel","osm_id":10066765016,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.10082183195","lat":41.0069574,"lon":28.9520235,"name":"Diamond City Hotels Yenikapı","osm_id":10082183195,"sources":["osm"],"stars":5}
 {"destination_id":"istanbul","id":"osm.node.10086696650","lat":41.0381977,"lon":28.9812757,"name":"Taksim story residence","osm_id":10086696650,"sources":["osm"]}
-{"destination_id":"istanbul","id":"osm.node.10094852617","lat":41.0344071,"lon":28.9797142,"name":"blue pera","osm_id":10094852617,"sources":["osm"]}
+{"destination_id":"istanbul","id":"osm.node.10094852617","lat":41.0343933,"lon":28.9797057,"name":"blue pera","osm_id":10094852617,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.10098614217","lat":41.0100899,"lon":28.9544421,"name":"فندق كلاريوس","osm_id":10098614217,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.10100003382","lat":41.0270692,"lon":28.9748799,"name":"Meroddi","osm_id":10100003382,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.10103816403","lat":41.0057948,"lon":28.9741914,"name":"Hacibayram Hotel","osm_id":10103816403,"sources":["osm"]}
@@ -2806,7 +2811,7 @@
 {"destination_id":"istanbul","id":"osm.node.11173610037","lat":41.007526,"lon":28.9680803,"name":"Eliza Hotel","osm_id":11173610037,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.11175957240","lat":41.0036123,"lon":28.9641596,"name":"Faf suite home","osm_id":11175957240,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.11178432472","lat":41.0294865,"lon":28.9755669,"name":"Story","osm_id":11178432472,"sources":["osm"]}
-{"destination_id":"istanbul","id":"osm.node.11187141137","lat":41.0345439,"lon":28.9830651,"name":"Hotel Naumpasa Komagi","osm_id":11187141137,"sources":["osm"]}
+{"destination_id":"istanbul","id":"osm.node.11187141137","lat":41.0345699,"lon":28.9830984,"name":"Hotel Naumpaşa Konağı","osm_id":11187141137,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.11257712537","lat":41.0045966,"lon":28.9671561,"name":"KA Hotel & Suites","osm_id":11257712537,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.11279164200","lat":41.0155312,"lon":28.9590644,"name":"Seyri","osm_id":11279164200,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.11341589706","lat":41.0145976,"lon":28.9773009,"name":"Cetinport","osm_id":11341589706,"sources":["osm"]}
@@ -2818,6 +2823,7 @@
 {"destination_id":"istanbul","id":"osm.node.11658068569","lat":41.0065307,"lon":28.9700135,"name":"aprilis deluxe hotel","osm_id":11658068569,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.11694384222","lat":41.0133215,"lon":28.9778867,"name":"Downtown Sirkeci Hotel","osm_id":11694384222,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.11732284670","lat":41.0200142,"lon":28.9629642,"name":"Lucky Hotel Istanbul","osm_id":11732284670,"sources":["osm"]}
+{"destination_id":"istanbul","id":"osm.node.11749014869","lat":41.0339128,"lon":28.9812288,"name":"Aleksandr Pera Hotel","osm_id":11749014869,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.1179308582","lat":41.0034679,"lon":28.9768052,"name":"Tashkonak Hotel","osm_id":1179308582,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.11802260270","lat":40.9926896,"lon":29.0251515,"name":"Moja City Hotel","osm_id":11802260270,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.11811873069","lat":41.0342528,"lon":28.9836892,"name":"Pera Center Hotel","osm_id":11811873069,"sources":["osm"]}
@@ -2838,7 +2844,8 @@
 {"destination_id":"istanbul","id":"osm.node.12023278469","lat":41.0357533,"lon":28.9741732,"name":"Ore Pera Suite","osm_id":12023278469,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.12031242969","lat":41.0317156,"lon":28.9799561,"name":"The Havana Residence","osm_id":12031242969,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.12035343061","lat":41.0269716,"lon":28.9754865,"name":"Wilson Galata Hotel","osm_id":12035343061,"sources":["osm"]}
-{"destination_id":"istanbul","id":"osm.node.12038055269","lat":41.0338096,"lon":28.9835108,"name":"taxim cool","osm_id":12038055269,"sources":["osm"]}
+{"destination_id":"istanbul","id":"osm.node.12038055269","lat":41.0338039,"lon":28.9835085,"name":"taxim cool suites","osm_id":12038055269,"sources":["osm"]}
+{"destination_id":"istanbul","id":"osm.node.12072875369","lat":41.0054967,"lon":28.9625986,"name":"Tayhan Hotel","osm_id":12072875369,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.12143531301","lat":41.0261796,"lon":28.958422,"name":"GEN PLUS HÔTEL","osm_id":12143531301,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.12180166901","lat":41.0369366,"lon":28.9921661,"name":"The Artisan MGallery Istanbul","osm_id":12180166901,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.12180580815","lat":40.9786614,"lon":28.8705968,"name":"Ruby Royal","osm_id":12180580815,"sources":["osm"]}
@@ -2977,10 +2984,7 @@
 {"destination_id":"istanbul","id":"osm.node.1365850199","lat":41.0641361,"lon":29.0106091,"name":"Point Hotel Barbaros","osm_id":1365850199,"sources":["osm"],"stars":5}
 {"destination_id":"istanbul","id":"osm.node.13675062401","lat":41.0337686,"lon":28.9769799,"name":"Pera Parma Hotel","osm_id":13675062401,"sources":["osm"]}
 {"destination_id":"istanbul","id":"osm.node.13720131502","lat":41.0390752,"lon":28.9837018,"name":"Taksim Bosphorus Hotel","osm_id":13720131502,"sources":["osm"]}
-{"destination_id":"istanbul","id":"osm.node.13739197284","lat":41.005832,"lon":28.9716279,"name":"The Laila Hotel","osm_id":13739197284,"sources":["osm"]}
-{"destination_id":"istanbul","id":"osm.node.13745067653","lat":41.0068933,"lon":28.9583317,"name":"Grand Gross Hotel","osm_id":13745067653,"sources":["osm"]}
-{"destination_id":"istanbul","id":"osm.node.13764560524","lat":41.0517621,"lon":28.9893863,"name":"Nishant Boutique","osm_id":13764560524,"sources":["osm"]}
-{"destination_id":"istanbul","id":"osm.node.13860345801","lat":41.0139326,"lon":28.976178,"name":"Turvan hotel","osm_id":13860345801,"sources":["osm"]}
+{"destination_id":"istanbul","id":"osm.node.14427987024","lat":40.9939326,"lon":29.0255727,"name":"My Dora Hotel","osm_id":14427987024,"sources":["osm"],"stars":3}
 {"destination_id":"istanbul","id":"osm.node.1632649056","lat":41.0033858,"lon":28.98156,"name":"Radisson Hotel Istanbul Sultanahmet","osm_id":1632649056,"sources":["osm"],"stars":4}
 {"destination_id":"istanbul","id":"osm.node.2519859562","lat":41.0070836,"lon":28.9706285,"name":"Santa Sophia","osm_id":2519859562,"sources":["osm"],"stars":3}
 {"destination_id":"istanbul","id":"osm.node.2768450499","lat":41.0130358,"lon":28.9756727,"name":"Levni Hotel & SPA","osm_id":2768450499,"sources":["osm"],"stars":4}
@@ -2995,7 +2999,7 @@
 {"destination_id":"istanbul","id":"osm.node.4686516718","lat":41.0419411,"lon":28.9842013,"name":"The Elysium Istanbul MGallery by Sofitel","osm_id":4686516718,"sources":["osm"],"stars":5}
 {"destination_id":"istanbul","id":"osm.node.4786066473","lat":41.0090826,"lon":28.9573666,"name":"Prestige","osm_id":4786066473,"sources":["osm"],"stars":2}
 {"destination_id":"istanbul","id":"osm.node.5108827993","lat":41.0128994,"lon":28.9785749,"name":"Sirkeci Mansion Hotel","osm_id":5108827993,"sources":["osm"],"stars":4}
-{"destination_id":"istanbul","id":"osm.node.5108828628","lat":41.0134734,"lon":28.9782685,"name":"DoubleTree by Hilton Hotel Istanbul - Sirkeci","osm_id":5108828628,"pets":false,"sources":["osm"]}
+{"destination_id":"istanbul","id":"osm.node.5108828628","lat":41.0134734,"lon":28.9782685,"name":"DoubleTree by Hilton Istanbul - Sirkeci","osm_id":5108828628,"sources":["osm"],"stars":4}
 {"destination_id":"istanbul","id":"osm.node.5108843061","lat":41.0086121,"lon":28.9759195,"name":"Sura Design Hotel and Suites","osm_id":5108843061,"sources":["osm"],"stars":5}
 {"destination_id":"istanbul","id":"osm.node.5108843075","lat":41.0087202,"lon":28.9761783,"name":"Sura Hagia Sophia Hotel and Spa","osm_id":5108843075,"sources":["osm"],"stars":5}
 {"destination_id":"istanbul","id":"osm.node.5111222114","lat":41.0081634,"lon":28.9584696,"name":"Buyuk Şahinler Hotel","osm_id":5111222114,"sources":["osm"],"stars":4}
@@ -3033,7 +3037,7 @@
 {"destination_id":"istanbul","id":"osm.way.465139273","lat":40.9803575,"lon":28.9013733,"name":"Novotel Istanbul Zeytinburnu","osm_id":465139273,"sources":["osm"],"stars":4}
 {"destination_id":"istanbul","id":"osm.way.49501446","lat":41.0423766,"lon":29.0115856,"name":"Four Seasons","osm_id":49501446,"sources":["osm"],"stars":5}
 {"destination_id":"istanbul","id":"osm.way.498861863","lat":41.0444587,"lon":29.0168574,"name":"Çırağan Sarayı Kempinski","osm_id":498861863,"sources":["osm"],"stars":5}
-{"destination_id":"istanbul","id":"osm.way.501759259","lat":41.0351366,"lon":28.9772694,"name":"Grand Hisar Hotel","osm_id":501759259,"sources":["osm"],"stars":3}
+{"destination_id":"istanbul","id":"osm.way.501759259","lat":41.0351261,"lon":28.9772694,"name":"Grand Hisar Hotel","osm_id":501759259,"sources":["osm"],"stars":3}
 {"destination_id":"istanbul","id":"osm.way.503352175","lat":41.0537166,"lon":28.9496417,"name":"Dosso Dossi Golden Horn Hotel","osm_id":503352175,"sources":["osm"],"stars":4}
 {"destination_id":"istanbul","id":"osm.way.530509261","lat":41.0054482,"lon":28.9812538,"name":"Royan Hotel Hagia Sophia Istanbul","osm_id":530509261,"sources":["osm"],"stars":4}
 {"destination_id":"istanbul","id":"osm.way.539522436","lat":41.0406165,"lon":29.0051584,"name":"Shangri-La Bosphorus","osm_id":539522436,"sources":["osm"],"stars":5}
@@ -3057,8 +3061,10 @@
 {"destination_id":"kaliningrad","id":"osm.node.13570586046","lat":54.7051587,"lon":20.5144538,"name":"У медового моста","osm_id":13570586046,"sources":["osm"]}
 {"destination_id":"kaliningrad","id":"osm.node.13888074772","lat":54.708731,"lon":20.5062509,"name":"Lastadie","osm_id":13888074772,"sources":["osm"]}
 {"destination_id":"kaliningrad","id":"osm.node.14133703857","lat":54.7286939,"lon":20.48341,"name":"Бриз","osm_id":14133703857,"sources":["osm"]}
+{"destination_id":"kaliningrad","id":"osm.node.14154858035","lat":54.7168963,"lon":20.4736124,"name":"Villa Toscana","osm_id":14154858035,"sources":["osm"]}
 {"destination_id":"kaliningrad","id":"osm.node.14157678623","lat":54.7175736,"lon":20.5000664,"name":"Европа","osm_id":14157678623,"sources":["osm"]}
 {"destination_id":"kaliningrad","id":"osm.node.1419122616","lat":54.7317448,"lon":20.5308826,"name":"Турист","osm_id":1419122616,"sources":["osm"]}
+{"destination_id":"kaliningrad","id":"osm.node.14354977401","lat":54.7103021,"lon":20.5476585,"name":"Мартин","osm_id":14354977401,"sources":["osm"]}
 {"destination_id":"kaliningrad","id":"osm.node.1732701858","lat":54.719896,"lon":20.5048151,"name":"Рэдиссон Калининград","osm_id":1732701858,"sources":["osm"]}
 {"destination_id":"kaliningrad","id":"osm.node.2405291871","lat":54.7319213,"lon":20.5211091,"name":"Villa Severin","osm_id":2405291871,"sources":["osm"]}
 {"destination_id":"kaliningrad","id":"osm.node.3158291833","lat":54.6972367,"lon":20.5084665,"name":"Золотая бухта","osm_id":3158291833,"sources":["osm"],"stars":3}
@@ -3240,12 +3246,12 @@
 {"destination_id":"kazan","id":"osm.way.600425005","lat":55.7843961,"lon":49.1883754,"name":"Тулпар","osm_id":600425005,"sources":["osm"]}
 {"destination_id":"kazan","id":"osm.way.71169492","lat":55.8343678,"lon":49.1023694,"name":"Новинка","osm_id":71169492,"sources":["osm"],"stars":3}
 {"destination_id":"kazan","id":"osm.way.73899810","lat":55.8313895,"lon":49.0518567,"name":"Троя","osm_id":73899810,"sources":["osm"]}
-{"destination_id":"kazan","id":"osm.way.81708079","lat":55.8124653,"lon":49.0944581,"name":"Амакс Сафар","osm_id":81708079,"sources":["osm"],"stars":3}
+{"destination_id":"kazan","id":"osm.way.81708079","lat":55.8124653,"lon":49.0944581,"name":"Амакс Сафар-отель","osm_id":81708079,"sources":["osm"],"stars":3}
 {"destination_id":"kazan","id":"osm.way.83289881","lat":55.8153887,"lon":49.1300314,"name":"Ривьера","osm_id":83289881,"sources":["osm"],"stars":4}
 {"destination_id":"kazan","id":"osm.way.88478716","lat":55.7757534,"lon":49.2247756,"name":"Эльфа","osm_id":88478716,"sources":["osm"]}
 {"destination_id":"kazan","id":"osm.way.88478722","lat":55.77582,"lon":49.2240527,"name":"Сыйфат","osm_id":88478722,"sources":["osm"]}
 {"destination_id":"kazan","id":"osm.way.90155339","lat":55.7898263,"lon":49.1095842,"name":"Булак","osm_id":90155339,"sources":["osm"],"stars":3}
-{"destination_id":"kazan","id":"osm.way.90251821","lat":55.7984668,"lon":49.1143446,"name":"Церковная гостиница","osm_id":90251821,"sources":["osm"]}
+{"destination_id":"kazan","id":"osm.way.90251821","lat":55.7985129,"lon":49.1142864,"name":"Церковная гостиница","osm_id":90251821,"sources":["osm"]}
 {"destination_id":"kazan","id":"osm.way.91641071","lat":55.7932757,"lon":49.0973274,"name":"Волга","osm_id":91641071,"sources":["osm"]}
 {"destination_id":"kazan","id":"osm.way.91641094","lat":55.792688,"lon":49.1078186,"name":"Плаза","osm_id":91641094,"sources":["osm"]}
 {"destination_id":"kazan","id":"osm.way.92033648","lat":55.7858148,"lon":49.1039178,"name":"Азалия","osm_id":92033648,"sources":["osm"]}
@@ -3299,13 +3305,11 @@
 {"destination_id":"lisbon","id":"osm.node.12352474081","lat":38.7348865,"lon":-9.1570906,"name":"On The Move Apartments","osm_id":12352474081,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.12352474096","lat":38.7353376,"lon":-9.155918,"name":"THEORYNOMAD AL CORTE INGLES","osm_id":12352474096,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.12354242269","lat":38.7330238,"lon":-9.1525175,"name":"Seven Dreams Suites","osm_id":12354242269,"sources":["osm"]}
-{"destination_id":"lisbon","id":"osm.node.12363373701","lat":38.7035524,"lon":-9.183417,"name":"Pestana - hotel group","osm_id":12363373701,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.12378666282","lat":38.7247925,"lon":-9.1536362,"name":"GoodTime marquês do Pombal","osm_id":12378666282,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.12378712482","lat":38.7200191,"lon":-9.1488766,"name":"Eurostar das Letras","osm_id":12378712482,"sources":["osm"],"stars":5}
 {"destination_id":"lisbon","id":"osm.node.12378712483","lat":38.7224674,"lon":-9.1510413,"name":"Hotel Nacional","osm_id":12378712483,"sources":["osm"],"stars":5}
 {"destination_id":"lisbon","id":"osm.node.12378712486","lat":38.7209368,"lon":-9.1501268,"name":"Altis Grand Hotel","osm_id":12378712486,"sources":["osm"],"stars":5}
-{"destination_id":"lisbon","id":"osm.node.12378712504","lat":38.724032,"lon":-9.1524021,"name":"Iberostar Selection Lisboa","osm_id":12378712504,"sources":["osm"],"stars":4}
-{"destination_id":"lisbon","id":"osm.node.12378712509","lat":38.7244318,"lon":-9.1527522,"name":"hotel encerrado","osm_id":12378712509,"sources":["osm"]}
+{"destination_id":"lisbon","id":"osm.node.12378712504","lat":38.7241432,"lon":-9.1525061,"name":"Iberostar Selection Lisboa","osm_id":12378712504,"sources":["osm"],"stars":4}
 {"destination_id":"lisbon","id":"osm.node.12381062832","lat":38.7087733,"lon":-9.1491447,"name":"54 São Paulo","osm_id":12381062832,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.12468762459","lat":38.7450901,"lon":-9.1587378,"name":"Lisbon Serviced Apartments - Campos","osm_id":12468762459,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.12512418057","lat":38.7087279,"lon":-9.1533992,"name":"Inspira Santos Boutique Hotel","osm_id":12512418057,"sources":["osm"],"stars":3}
@@ -3339,6 +3343,7 @@
 {"destination_id":"lisbon","id":"osm.node.14268944128","lat":38.7612366,"lon":-9.0981053,"name":"Martinhal Lisbon Oriente","osm_id":14268944128,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.14286901935","lat":38.724162,"lon":-9.1360191,"name":"Lisbon Wine House - Rooms & Suites","osm_id":14286901935,"sources":["osm"],"stars":3}
 {"destination_id":"lisbon","id":"osm.node.14319486191","lat":38.7136215,"lon":-9.1285995,"name":"Alfama Lisbon Lounge Suites","osm_id":14319486191,"sources":["osm"]}
+{"destination_id":"lisbon","id":"osm.node.14339259313","lat":38.7113959,"lon":-9.1470818,"name":"Inn Bairro Alto","osm_id":14339259313,"pets":false,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.1586066478","lat":38.7322353,"lon":-9.1446772,"name":"VIP Executive Saldanha Hotel","osm_id":1586066478,"sources":["osm"],"stars":4}
 {"destination_id":"lisbon","id":"osm.node.1586355563","lat":38.7225454,"lon":-9.1526953,"name":"Legendary Lisboa Suites","osm_id":1586355563,"sources":["osm"],"stars":4}
 {"destination_id":"lisbon","id":"osm.node.1640337456","lat":38.7354312,"lon":-9.1375837,"name":"Hotel Turim Alameda","osm_id":1640337456,"sources":["osm"],"stars":4}
@@ -3471,6 +3476,7 @@
 {"destination_id":"lisbon","id":"osm.node.8266264217","lat":38.7285328,"lon":-9.1325439,"name":"Chez Alex","osm_id":8266264217,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.8414013049","lat":38.7113678,"lon":-9.1363776,"name":"The 8","osm_id":8414013049,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.8662329367","lat":38.7335278,"lon":-9.1509601,"name":"Lisbon Serviced Apartments","osm_id":8662329367,"sources":["osm"]}
+{"destination_id":"lisbon","id":"osm.node.8691418837","lat":38.7318077,"lon":-9.1491594,"name":"Silk Lisbon","osm_id":8691418837,"sources":["osm"]}
 {"destination_id":"lisbon","id":"osm.node.9272067697","lat":38.7128333,"lon":-9.1373,"name":"Norte Guest House","osm_id":9272067697,"sources":["osm"],"stars":2}
 {"destination_id":"lisbon","id":"osm.relation.19291170","lat":38.7089466,"lon":-9.1374524,"name":"Andaz Lisbon","osm_id":19291170,"sources":["osm"],"stars":5}
 {"destination_id":"lisbon","id":"osm.relation.19353277","lat":38.7126664,"lon":-9.1379915,"name":"Hotel Santa Justa","osm_id":19353277,"sources":["osm"],"stars":4}
@@ -3539,8 +3545,8 @@
 {"destination_id":"lisbon","id":"osm.way.96322636","lat":38.7102895,"lon":-9.1432785,"name":"Bairro Alto Hotel","osm_id":96322636,"sources":["osm"],"stars":5}
 {"destination_id":"lisbon","id":"osm.way.96322640","lat":38.7073834,"lon":-9.1414958,"name":"Corpo Santo Lisbon Historical Hotel","osm_id":96322640,"sources":["osm"],"stars":5}
 {"destination_id":"lisbon","id":"osm.way.96638895","lat":38.7273598,"lon":-9.14838,"name":"Epic Sana Marquês Hotel","osm_id":96638895,"sources":["osm"],"stars":5}
-{"destination_id":"lisbon","id":"osm.way.96638921","lat":38.7248263,"lon":-9.1512609,"name":"HF Fénix Lisboa","osm_id":96638921,"sources":["osm"],"stars":4}
-{"destination_id":"lisbon","id":"osm.way.96717509","lat":38.724813,"lon":-9.1515964,"name":"HF Fénix Garden","osm_id":96717509,"sources":["osm"],"stars":3}
+{"destination_id":"lisbon","id":"osm.way.96638921","lat":38.7248278,"lon":-9.1512622,"name":"HF Fénix Lisboa","osm_id":96638921,"sources":["osm"],"stars":4}
+{"destination_id":"lisbon","id":"osm.way.96717509","lat":38.7248144,"lon":-9.1515966,"name":"HF Fénix Garden","osm_id":96717509,"sources":["osm"],"stars":3}
 {"destination_id":"lisbon","id":"osm.way.96783135","lat":38.7231995,"lon":-9.1490348,"name":"Hotel Marquês de Pombal","osm_id":96783135,"sources":["osm"],"stars":4}
 {"destination_id":"lisbon","id":"osm.way.96783139","lat":38.7240994,"lon":-9.1501405,"name":"Hotel Florida","osm_id":96783139,"sources":["osm"],"stars":4}
 {"destination_id":"lisbon","id":"osm.way.96851673","lat":38.7213925,"lon":-9.1474234,"name":"JNcQUOI House","osm_id":96851673,"sources":["osm"],"stars":3}
@@ -3715,6 +3721,7 @@
 {"destination_id":"minsk","id":"osm.node.9963359783","lat":53.8993156,"lon":27.5658275,"name":"Прэзідэнт-Гатэль","osm_id":9963359783,"sources":["osm"],"stars":5}
 {"destination_id":"minsk","id":"osm.relation.7574006","lat":53.8992374,"lon":27.5658303,"name":"Прэзыдэнт-гатэль","osm_id":7574006,"sources":["osm"],"stars":5}
 {"destination_id":"minsk","id":"osm.relation.8326384","lat":53.8896129,"lon":27.5769477,"name":"Willing Hotel","osm_id":8326384,"sources":["osm"]}
+{"destination_id":"minsk","id":"osm.way.1163667061","lat":53.9076419,"lon":27.5600567,"name":"Waldorf Astoria","osm_id":1163667061,"sources":["osm"],"stars":5}
 {"destination_id":"minsk","id":"osm.way.25317778","lat":53.9267829,"lon":27.6857823,"name":"IT Time","osm_id":25317778,"sources":["osm"],"stars":2}
 {"destination_id":"minsk","id":"osm.way.25319562","lat":53.9476592,"lon":27.6448838,"name":"Агат","osm_id":25319562,"sources":["osm"]}
 {"destination_id":"minsk","id":"osm.way.25319567","lat":53.9465575,"lon":27.6482942,"name":"Алімпіец","osm_id":25319567,"sources":["osm"]}
@@ -3833,6 +3840,7 @@
 {"destination_id":"moscow","id":"osm.node.14095020448","lat":55.7480746,"lon":37.655068,"name":"City Garden","osm_id":14095020448,"sources":["osm"]}
 {"destination_id":"moscow","id":"osm.node.14114064478","lat":55.6853713,"lon":37.5847206,"name":"Академик","osm_id":14114064478,"sources":["osm"]}
 {"destination_id":"moscow","id":"osm.node.1428644060","lat":55.7831816,"lon":37.5611788,"name":"Renaissance Moscow Monarch","osm_id":1428644060,"sources":["osm"]}
+{"destination_id":"moscow","id":"osm.node.14430179382","lat":55.772664,"lon":37.5759783,"name":"Гости","osm_id":14430179382,"sources":["osm"]}
 {"destination_id":"moscow","id":"osm.node.1491101982","lat":55.7919124,"lon":37.692878,"name":"Сокольники","osm_id":1491101982,"sources":["osm"]}
 {"destination_id":"moscow","id":"osm.node.1561551467","lat":55.7702537,"lon":37.6334737,"name":"Сретенский двор","osm_id":1561551467,"sources":["osm"]}
 {"destination_id":"moscow","id":"osm.node.1569970487","lat":55.7236515,"lon":37.5678735,"name":"Блюз отель","osm_id":1569970487,"sources":["osm"]}
@@ -3958,7 +3966,6 @@
 {"destination_id":"moscow","id":"osm.node.4780654016","lat":55.7347023,"lon":37.4697243,"name":"Randevu","osm_id":4780654016,"sources":["osm"]}
 {"destination_id":"moscow","id":"osm.node.4789082938","lat":55.7643039,"lon":37.6081951,"name":"Florinn","osm_id":4789082938,"sources":["osm"],"stars":3}
 {"destination_id":"moscow","id":"osm.node.4789082939","lat":55.7650207,"lon":37.6086279,"name":"Омар Хайям","osm_id":4789082939,"sources":["osm"]}
-{"destination_id":"moscow","id":"osm.node.4818624607","lat":55.7618449,"lon":37.6153784,"name":"Столешников","osm_id":4818624607,"sources":["osm"]}
 {"destination_id":"moscow","id":"osm.node.4887515857","lat":55.7398988,"lon":37.6432826,"name":"Мост","osm_id":4887515857,"sources":["osm"],"stars":3}
 {"destination_id":"moscow","id":"osm.node.4937705603","lat":55.7717314,"lon":37.6659965,"name":"Столичная","osm_id":4937705603,"sources":["osm"],"stars":2}
 {"destination_id":"moscow","id":"osm.node.5096491689","lat":55.7546199,"lon":37.6497723,"name":"Эрмитаж","osm_id":5096491689,"sources":["osm"],"stars":4}
@@ -3971,7 +3978,7 @@
 {"destination_id":"moscow","id":"osm.node.5301815409","lat":55.8081063,"lon":37.5828669,"name":"Тема","osm_id":5301815409,"sources":["osm"],"stars":3}
 {"destination_id":"moscow","id":"osm.node.5329519924","lat":55.6739485,"lon":37.6688627,"name":"Коломенское","osm_id":5329519924,"sources":["osm"],"stars":3}
 {"destination_id":"moscow","id":"osm.node.5773235097","lat":55.7588037,"lon":37.6051538,"name":"Неаполь","osm_id":5773235097,"sources":["osm"],"stars":4}
-{"destination_id":"moscow","id":"osm.node.5951450668","lat":55.6765809,"lon":37.535411,"name":"Marrko Hotel","osm_id":5951450668,"sources":["osm"],"stars":3}
+{"destination_id":"moscow","id":"osm.node.5951450668","lat":55.6766559,"lon":37.5355029,"name":"MaRko","osm_id":5951450668,"sources":["osm"],"stars":3}
 {"destination_id":"moscow","id":"osm.node.6032337558","lat":55.7665125,"lon":37.6307809,"name":"Наумов","osm_id":6032337558,"sources":["osm"],"stars":3}
 {"destination_id":"moscow","id":"osm.node.6487683842","lat":55.7475452,"lon":37.6275309,"name":"Barin Residence Balchug","osm_id":6487683842,"sources":["osm"],"stars":4}
 {"destination_id":"moscow","id":"osm.node.6487719908","lat":55.7700796,"lon":37.602683,"name":"Хованский","osm_id":6487719908,"sources":["osm"],"stars":3}
@@ -4085,7 +4092,7 @@
 {"destination_id":"nha-trang","id":"osm.node.12189361132","lat":12.2332979,"lon":109.195168,"name":"Poseidon","osm_id":12189361132,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.12189361133","lat":12.2329987,"lon":109.1957493,"name":"Green Beach","osm_id":12189361133,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.12189361134","lat":12.2360664,"lon":109.1942221,"name":"Edele","osm_id":12189361134,"sources":["osm"]}
-{"destination_id":"nha-trang","id":"osm.node.12189361135","lat":12.2496031,"lon":109.1903318,"name":"Florida","osm_id":12189361135,"sources":["osm"]}
+{"destination_id":"nha-trang","id":"osm.node.12189361135","lat":12.2496031,"lon":109.1903318,"name":"Florida hotel","osm_id":12189361135,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.12189361136","lat":12.2299208,"lon":109.1985914,"name":"Merpearl Beach","osm_id":12189361136,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.12189361137","lat":12.2382341,"lon":109.1930075,"name":"Virgio","osm_id":12189361137,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.12229747401","lat":12.2481016,"lon":109.1928069,"name":"Luu Gia Hotel","osm_id":12229747401,"sources":["osm"]}
@@ -4100,7 +4107,7 @@
 {"destination_id":"nha-trang","id":"osm.node.12730813276","lat":12.2303504,"lon":109.1964689,"name":"Larosa 2 hotel","osm_id":12730813276,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.12774621062","lat":12.2425888,"lon":109.192204,"name":"Diamond Nha Trang Hotel","osm_id":12774621062,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.13033705727","lat":12.2523576,"lon":109.1918495,"name":"Khách sạn Areca Hotel Nha Trang","osm_id":13033705727,"sources":["osm"]}
-{"destination_id":"nha-trang","id":"osm.node.1305477894","lat":12.2214496,"lon":109.2460806,"name":"Vinpearl Deluxe","osm_id":1305477894,"sources":["osm"]}
+{"destination_id":"nha-trang","id":"osm.node.1305477894","lat":12.2214496,"lon":109.2460806,"name":"Vinpearl Resort Nha Trang","osm_id":1305477894,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.13161510818","lat":12.2811711,"lon":109.2015432,"name":"Scenia Bay Nha Trang Hotel","osm_id":13161510818,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.13176156797","lat":12.2338415,"lon":109.1949301,"name":"Rasaka","osm_id":13176156797,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.13188663101","lat":12.2266389,"lon":109.2001085,"name":"Regalia hotel","osm_id":13188663101,"sources":["osm"]}
@@ -4220,7 +4227,7 @@
 {"destination_id":"nha-trang","id":"osm.node.4723810391","lat":12.2440695,"lon":109.193967,"name":"Hotel Hong Hac","osm_id":4723810391,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.4763438521","lat":12.2395787,"lon":109.1926037,"name":"Nha trang Paradise","osm_id":4763438521,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.4784099429","lat":12.2349016,"lon":109.1941823,"name":"Son and Daughter","osm_id":4784099429,"sources":["osm"]}
-{"destination_id":"nha-trang","id":"osm.node.4789128521","lat":12.2256253,"lon":109.2371427,"name":"Vinpearl Nha Trang Bay Resort & Villas","osm_id":4789128521,"sources":["osm"]}
+{"destination_id":"nha-trang","id":"osm.node.4789128521","lat":12.2256253,"lon":109.2371427,"name":"Vinpearl Resort & Spa Nha Trang Bay","osm_id":4789128521,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.4888648298","lat":12.2374808,"lon":109.1961789,"name":"Venue","osm_id":4888648298,"sources":["osm"],"stars":3}
 {"destination_id":"nha-trang","id":"osm.node.4890960521","lat":12.2806915,"lon":109.2024419,"name":"Thien thanh 32 pham van dong","osm_id":4890960521,"sources":["osm"]}
 {"destination_id":"nha-trang","id":"osm.node.4893456024","lat":12.2566195,"lon":109.1947117,"name":"Bavico ngo quyen","osm_id":4893456024,"sources":["osm"]}
@@ -4413,6 +4420,7 @@
 {"destination_id":"paris","id":"osm.node.13806266569","lat":48.8537595,"lon":2.3662275,"name":"La Herse d'Or","osm_id":13806266569,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.13846803670","lat":48.8542739,"lon":2.3643265,"name":"Sully Hôtel","osm_id":13846803670,"sources":["osm"],"stars":1}
 {"destination_id":"paris","id":"osm.node.13889331847","lat":48.8109598,"lon":2.3180763,"name":"igesa","osm_id":13889331847,"sources":["osm"],"stars":3}
+{"destination_id":"paris","id":"osm.node.13892375768","lat":48.8644929,"lon":2.3711237,"name":"Saint Martin Bastille","osm_id":13892375768,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.13910065732","lat":48.8650882,"lon":2.3566121,"name":"Une Autre Chambre","osm_id":13910065732,"sources":["osm"],"stars":4}
 {"destination_id":"paris","id":"osm.node.13910156382","lat":48.8654448,"lon":2.3657348,"name":"Marais HÔme","osm_id":13910156382,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.13923089439","lat":48.8482667,"lon":2.3658512,"name":"Goralska Residences","osm_id":13923089439,"sources":["osm"],"stars":4}
@@ -4425,7 +4433,13 @@
 {"destination_id":"paris","id":"osm.node.1430559114","lat":48.8566846,"lon":2.3278974,"name":"Hôtel Montalembert","osm_id":1430559114,"sources":["osm"],"stars":5}
 {"destination_id":"paris","id":"osm.node.1432170194","lat":48.8473466,"lon":2.3995162,"name":"Grand Hôtel du Bel Air","osm_id":1432170194,"sources":["osm"],"stars":2}
 {"destination_id":"paris","id":"osm.node.1432261555","lat":48.8990454,"lon":2.2464145,"name":"Hôtel CourSeine","osm_id":1432261555,"sources":["osm"],"stars":3}
+{"destination_id":"paris","id":"osm.node.14322650354","lat":48.8724737,"lon":2.3551066,"name":"Jill's Hôtel","osm_id":14322650354,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.1432483166","lat":48.8413079,"lon":2.3027992,"name":"Ami","osm_id":1432483166,"sources":["osm"],"stars":3}
+{"destination_id":"paris","id":"osm.node.14340645746","lat":48.8496413,"lon":2.2970281,"name":"Europe Hotel","osm_id":14340645746,"sources":["osm"],"stars":3}
+{"destination_id":"paris","id":"osm.node.14364719257","lat":48.8802929,"lon":2.2855458,"name":"Saint Cyr Etoile","osm_id":14364719257,"sources":["osm"],"stars":3}
+{"destination_id":"paris","id":"osm.node.14370214369","lat":48.8812549,"lon":2.2947625,"name":"Westside Arc de Triomphe","osm_id":14370214369,"sources":["osm"],"stars":4}
+{"destination_id":"paris","id":"osm.node.14438001861","lat":48.8766312,"lon":2.3541733,"name":"Kabanel","osm_id":14438001861,"sources":["osm"],"stars":3}
+{"destination_id":"paris","id":"osm.node.14438145102","lat":48.8762557,"lon":2.3483021,"name":"Serotel Suites","osm_id":14438145102,"sources":["osm"],"stars":4}
 {"destination_id":"paris","id":"osm.node.1446541850","lat":48.8387905,"lon":2.4008358,"name":"Le Daum","osm_id":1446541850,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.1457528054","lat":48.825673,"lon":2.3232405,"name":"Hôtel Chatillon Paris Montparnasse","osm_id":1457528054,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.1461394098","lat":48.8811174,"lon":2.3514426,"name":"Hôtel Avalon Paris","osm_id":1461394098,"sources":["osm"],"stars":3}
@@ -4514,6 +4528,7 @@
 {"destination_id":"paris","id":"osm.node.251758241","lat":48.8519344,"lon":2.3253667,"name":"Le Petit Chomel","osm_id":251758241,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.251758242","lat":48.8521505,"lon":2.326091,"name":"Signature","osm_id":251758242,"sources":["osm"],"stars":4}
 {"destination_id":"paris","id":"osm.node.251851365","lat":48.876717,"lon":2.3485948,"name":"Matissia","osm_id":251851365,"sources":["osm"],"stars":4}
+{"destination_id":"paris","id":"osm.node.251851402","lat":48.8711954,"lon":2.3550205,"name":"Hôtel Brady","osm_id":251851402,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.252732427","lat":48.8658412,"lon":2.367479,"name":"Hôtel du Nord et de l'Est","osm_id":252732427,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.252806985","lat":48.8462381,"lon":2.3733925,"name":"Hôtel Palym","osm_id":252806985,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.252817439","lat":48.8337711,"lon":2.3550065,"name":"Kyriad Italie Gobelins","osm_id":252817439,"sources":["osm"],"stars":3}
@@ -4528,7 +4543,7 @@
 {"destination_id":"paris","id":"osm.node.253987375","lat":48.8713219,"lon":2.3426051,"name":"Hôtel Paris Opéra","osm_id":253987375,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.253993053","lat":48.8649114,"lon":2.3469659,"name":"Hôtel Victoires Opéra","osm_id":253993053,"sources":["osm"],"stars":4}
 {"destination_id":"paris","id":"osm.node.255038752","lat":48.8460247,"lon":2.3981137,"name":"Hôtel Royal Bel Air","osm_id":255038752,"sources":["osm"],"stars":2}
-{"destination_id":"paris","id":"osm.node.2556489520","lat":48.850277,"lon":2.2933596,"name":"Hôtel le Relais Saint Charles","osm_id":2556489520,"sources":["osm"],"stars":3}
+{"destination_id":"paris","id":"osm.node.2556489520","lat":48.8502241,"lon":2.2933309,"name":"Hôtel le Relais Saint Charles","osm_id":2556489520,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.2556489575","lat":48.8504482,"lon":2.2926945,"name":"Mercure Paris - Tour Eiffel","osm_id":2556489575,"sources":["osm"],"stars":4}
 {"destination_id":"paris","id":"osm.node.256324365","lat":48.8421016,"lon":2.3032187,"name":"Carladez Cambronne","osm_id":256324365,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.259009772","lat":48.8469701,"lon":2.301305,"name":"Ibis Paris Tour Eiffel Cambronne 15ème","osm_id":259009772,"sources":["osm"],"stars":3}
@@ -4605,14 +4620,6 @@
 {"destination_id":"paris","id":"osm.node.3579874793","lat":48.83221,"lon":2.3163892,"name":"Fred Hôtel","osm_id":3579874793,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.3590483499","lat":48.8448885,"lon":2.2525142,"name":"Molitor","osm_id":3590483499,"sources":["osm"],"stars":5}
 {"destination_id":"paris","id":"osm.node.361128665","lat":48.8707814,"lon":2.3598503,"name":"District République","osm_id":361128665,"sources":["osm"],"stars":2}
-{"destination_id":"paris","id":"osm.node.3614120606","lat":48.8719098,"lon":2.3260854,"name":"Masséna","osm_id":3614120606,"sources":["osm"],"stars":3}
-{"destination_id":"paris","id":"osm.node.368330079","lat":48.8780025,"lon":2.3475708,"name":"Relais du Pré","osm_id":368330079,"sources":["osm"],"stars":3}
-{"destination_id":"paris","id":"osm.node.368330088","lat":48.8775316,"lon":2.3471837,"name":"Hôtel du Pré","osm_id":368330088,"sources":["osm"],"stars":3}
-{"destination_id":"paris","id":"osm.node.368330093","lat":48.8784021,"lon":2.3475786,"name":"Résidence du Pré","osm_id":368330093,"sources":["osm"],"stars":3}
-{"destination_id":"paris","id":"osm.node.3688015011","lat":48.875549,"lon":2.29986,"name":"Le Royal Monceau – Raffles Paris","osm_id":3688015011,"sources":["osm"],"stars":5}
-{"destination_id":"paris","id":"osm.node.3759536276","lat":48.8452882,"lon":2.3099267,"name":"Vic Eiffel","osm_id":3759536276,"sources":["osm"],"stars":3}
-{"destination_id":"paris","id":"osm.node.3768467670","lat":48.8486989,"lon":2.2983272,"name":"Art Hotel Eiffel","osm_id":3768467670,"sources":["osm"],"stars":3}
-{"destination_id":"paris","id":"osm.node.3770664767","lat":48.8721186,"lon":2.3280405,"name":"Saint-Pétersbourg","osm_id":3770664767,"sources":["osm"],"stars":3}
 {"destination_id":"paris","id":"osm.node.703339736","lat":48.8691274,"lon":2.3007665,"name":"Prince de Galles","osm_id":703339736,"pets":true,"sources":["osm"],"stars":5}
 {"destination_id":"phuket","id":"osm.node.10223017518","lat":7.9126999,"lon":98.3322356,"name":"Goodday Kathu","osm_id":10223017518,"sources":["osm"]}
 {"destination_id":"phuket","id":"osm.node.10249982596","lat":7.9137317,"lon":98.3353546,"name":"B&B NAMO PHUKET","osm_id":10249982596,"sources":["osm"]}
@@ -4667,6 +4674,7 @@
 {"destination_id":"phuket","id":"osm.node.4561090490","lat":7.8217224,"lon":98.3418434,"name":"Dueanphen guesthouse","osm_id":4561090490,"sources":["osm"]}
 {"destination_id":"phuket","id":"osm.node.4571165193","lat":7.885842,"lon":98.3873273,"name":"Cookie house","osm_id":4571165193,"sources":["osm"]}
 {"destination_id":"phuket","id":"osm.node.4593927907","lat":7.8854222,"lon":98.3905563,"name":"Phuket town inn","osm_id":4593927907,"sources":["osm"]}
+{"destination_id":"phuket","id":"osm.node.4693617389","lat":7.9011693,"lon":98.3083395,"name":"The Journey Hotel","osm_id":4693617389,"sources":["osm"]}
 {"destination_id":"phuket","id":"osm.node.4695833930","lat":7.9048476,"lon":98.3135165,"name":"Sea Pearl Villas & Spa Resort","osm_id":4695833930,"sources":["osm"]}
 {"destination_id":"phuket","id":"osm.node.4743377725","lat":7.8709382,"lon":98.3763795,"name":"อันมิวเรสซิเด้น","osm_id":4743377725,"sources":["osm"]}
 {"destination_id":"phuket","id":"osm.node.571499867","lat":7.8230107,"lon":98.3451454,"name":"The Lighthouse","osm_id":571499867,"sources":["osm"]}
@@ -4804,6 +4812,11 @@
 {"destination_id":"prague","id":"osm.node.14231937801","lat":50.0869281,"lon":14.4354951,"name":"The Gold Bank","osm_id":14231937801,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.14253004685","lat":50.0809851,"lon":14.4231246,"name":"U Šuterů Boutique Hotel","osm_id":14253004685,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.14277137581","lat":50.0911129,"lon":14.4415656,"name":"The Viaduct Suites & More","osm_id":14277137581,"sources":["osm"]}
+{"destination_id":"prague","id":"osm.node.14365772529","lat":50.1285048,"lon":14.3802726,"name":"Elio Garni","osm_id":14365772529,"sources":["osm"],"stars":3}
+{"destination_id":"prague","id":"osm.node.14392243042","lat":50.0365056,"lon":14.4926246,"name":"Amedia","osm_id":14392243042,"sources":["osm"]}
+{"destination_id":"prague","id":"osm.node.14406109476","lat":50.075039,"lon":14.4255106,"name":"Numa Prague Libusa","osm_id":14406109476,"sources":["osm"]}
+{"destination_id":"prague","id":"osm.node.14424674704","lat":50.0864596,"lon":14.4292652,"name":"OREA Place Seno","osm_id":14424674704,"sources":["osm"]}
+{"destination_id":"prague","id":"osm.node.14433836125","lat":50.1055415,"lon":14.5545828,"name":"Hotel Diana","osm_id":14433836125,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.1462546062","lat":50.0274235,"lon":14.5054551,"name":"Pension Berta","osm_id":1462546062,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.1478256354","lat":50.0584487,"lon":14.4234765,"name":"Hotel iNOS","osm_id":1478256354,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.1487327463","lat":50.0882134,"lon":14.4634666,"name":"Aron","osm_id":1487327463,"sources":["osm"]}
@@ -4903,7 +4916,7 @@
 {"destination_id":"prague","id":"osm.node.309291509","lat":50.092964,"lon":14.4089966,"name":"Hoffmeister","osm_id":309291509,"sources":["osm"],"stars":5}
 {"destination_id":"prague","id":"osm.node.3138559580","lat":50.0820474,"lon":14.4272883,"name":"Meran","osm_id":3138559580,"sources":["osm"],"stars":3}
 {"destination_id":"prague","id":"osm.node.3152349031","lat":50.0871115,"lon":14.4300883,"name":"Le-Investment, spol s r. o.","osm_id":3152349031,"sources":["osm"]}
-{"destination_id":"prague","id":"osm.node.3152681842","lat":50.081056,"lon":14.4512883,"name":"One Room Hotel","osm_id":3152681842,"sources":["osm"],"stars":5}
+{"destination_id":"prague","id":"osm.node.3152681842","lat":50.081056,"lon":14.4512883,"name":"Sky Suite","osm_id":3152681842,"sources":["osm"],"stars":5}
 {"destination_id":"prague","id":"osm.node.3152681843","lat":50.0822371,"lon":14.4517201,"name":"Budget Apartment","osm_id":3152681843,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.3154115672","lat":50.0870943,"lon":14.4313367,"name":"The Grand Mark Prague","osm_id":3154115672,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.3154273748","lat":50.0873932,"lon":14.4066676,"name":"Hotel Pod Věží","osm_id":3154273748,"sources":["osm"]}
@@ -4926,11 +4939,7 @@
 {"destination_id":"prague","id":"osm.node.3247615663","lat":50.0919942,"lon":14.4308103,"name":"Hotel Moods","osm_id":3247615663,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.3277994764","lat":50.0714853,"lon":14.4404332,"name":"Hotel Machova","osm_id":3277994764,"sources":["osm"],"stars":3}
 {"destination_id":"prague","id":"osm.node.3312091093","lat":50.0826602,"lon":14.4196423,"name":"Design Metropol","osm_id":3312091093,"sources":["osm"]}
-{"destination_id":"prague","id":"osm.node.331960910","lat":50.1017893,"lon":14.3812783,"name":"Silenzio","osm_id":331960910,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.332304732","lat":50.0826859,"lon":14.4548688,"name":"Carlton","osm_id":332304732,"sources":["osm"],"stars":4}
-{"destination_id":"prague","id":"osm.node.3341976495","lat":50.0992425,"lon":14.4303193,"name":"Hotel Belvedere","osm_id":3341976495,"sources":["osm"]}
-{"destination_id":"prague","id":"osm.node.3343392546","lat":50.0880772,"lon":14.4199074,"name":"Asten Hotels","osm_id":3343392546,"sources":["osm"]}
-{"destination_id":"prague","id":"osm.node.3344091077","lat":50.0770194,"lon":14.4289094,"name":"Boutique hotel Seven Days","osm_id":3344091077,"sources":["osm"]}
 {"destination_id":"prague","id":"osm.node.338605665","lat":50.0836336,"lon":14.4541374,"name":"Golden City Garni","osm_id":338605665,"sources":["osm"],"stars":3}
 {"destination_id":"prague","id":"osm.node.338726949","lat":50.0686344,"lon":14.402821,"name":"Akcent","osm_id":338726949,"sources":["osm"],"stars":3}
 {"destination_id":"prague","id":"osm.node.3391074374","lat":50.084597,"lon":14.4146646,"name":"Pachtuv Palace Hotel Prague","osm_id":3391074374,"sources":["osm"],"stars":5}
@@ -5020,12 +5029,11 @@
 {"destination_id":"prague","id":"osm.way.32954867","lat":50.0445261,"lon":14.4509753,"name":"Hotel ILF","osm_id":32954867,"sources":["osm"],"stars":3}
 {"destination_id":"prague","id":"osm.way.33088341","lat":50.0933397,"lon":14.4396739,"name":"Hilton Prague Atrium","osm_id":33088341,"sources":["osm"],"stars":5}
 {"destination_id":"prague","id":"osm.way.335907010","lat":50.0786864,"lon":14.475518,"name":"Don Giovanni Hotel Prague","osm_id":335907010,"sources":["osm"],"stars":4}
-{"destination_id":"prague","id":"osm.way.35829050","lat":50.0750392,"lon":14.4254996,"name":"Hotel Sunrise","osm_id":35829050,"sources":["osm"],"stars":3}
 {"destination_id":"prague","id":"osm.way.36746180","lat":50.0887728,"lon":14.4317569,"name":"Hilton Prague Old Town","osm_id":36746180,"sources":["osm"],"stars":5}
 {"destination_id":"prague","id":"osm.way.36988732","lat":50.090092,"lon":14.4263086,"name":"Design Hotel Josef","osm_id":36988732,"sources":["osm"],"stars":4}
 {"destination_id":"prague","id":"osm.way.37971955","lat":50.06947,"lon":14.5069014,"name":"Hotel Skalka","osm_id":37971955,"sources":["osm"],"stars":3}
 {"destination_id":"prague","id":"osm.way.39381101","lat":50.0940829,"lon":14.3417714,"name":"Krystal","osm_id":39381101,"sources":["osm"],"stars":3}
-{"destination_id":"prague","id":"osm.way.401345793","lat":50.1078915,"lon":14.5030946,"name":"Hotel Pivovar","osm_id":401345793,"sources":["osm"],"stars":2}
+{"destination_id":"prague","id":"osm.way.401345793","lat":50.107889,"lon":14.5031453,"name":"Hotel Pivovar","osm_id":401345793,"sources":["osm"],"stars":2}
 {"destination_id":"prague","id":"osm.way.41777215","lat":50.1034205,"lon":14.4083225,"name":"Hotel Schwaiger","osm_id":41777215,"sources":["osm"],"stars":4}
 {"destination_id":"prague","id":"osm.way.41882345","lat":50.0644701,"lon":14.4424948,"name":"Mira","osm_id":41882345,"sources":["osm"],"stars":3}
 {"destination_id":"prague","id":"osm.way.478065631","lat":50.0874475,"lon":14.432857,"name":"City Inn","osm_id":478065631,"sources":["osm"],"stars":3}
@@ -5062,7 +5070,6 @@
 {"destination_id":"pyatigorsk","id":"osm.node.4815522322","lat":44.0464458,"lon":43.0610011,"name":"Мини отель","osm_id":4815522322,"sources":["osm"]}
 {"destination_id":"pyatigorsk","id":"osm.node.4866793521","lat":44.0432102,"lon":43.106251,"name":"Гостиничный комплекс \"Парк Родник\"","osm_id":4866793521,"sources":["osm"]}
 {"destination_id":"pyatigorsk","id":"osm.node.5603685775","lat":44.0489537,"lon":43.0347653,"name":"Алекс","osm_id":5603685775,"sources":["osm"]}
-{"destination_id":"pyatigorsk","id":"osm.node.5968247286","lat":44.1027305,"lon":42.9669296,"name":"Спорт","osm_id":5968247286,"sources":["osm"]}
 {"destination_id":"pyatigorsk","id":"osm.node.6534795086","lat":44.0302673,"lon":43.0698783,"name":"Ориент","osm_id":6534795086,"sources":["osm"]}
 {"destination_id":"pyatigorsk","id":"osm.node.6568629395","lat":44.0546781,"lon":43.0550008,"name":"Pallazio","osm_id":6568629395,"sources":["osm"]}
 {"destination_id":"pyatigorsk","id":"osm.node.6965711997","lat":44.0144989,"lon":43.0965663,"name":"Люкс-отель","osm_id":6965711997,"sources":["osm"]}
@@ -5385,7 +5392,7 @@
 {"destination_id":"rome","id":"osm.way.368291770","lat":41.920524,"lon":12.5183606,"name":"Santa Costanza","osm_id":368291770,"sources":["osm"],"stars":4}
 {"destination_id":"rome","id":"osm.way.36877136","lat":41.8886026,"lon":12.4260949,"name":"Crowne Plaza Rome - St. Peter's","osm_id":36877136,"sources":["osm"],"stars":4}
 {"destination_id":"rome","id":"osm.way.369253661","lat":41.9211703,"lon":12.5022298,"name":"Buenos Aires","osm_id":369253661,"sources":["osm"],"stars":3}
-{"destination_id":"rome","id":"osm.way.374841307","lat":41.9073306,"lon":12.4516291,"name":"The Spring House Hotel Rome Vatican, Tapestry Collection by Hilton","osm_id":374841307,"sources":["osm"],"stars":4}
+{"destination_id":"rome","id":"osm.way.49416788","lat":41.9188829,"lon":12.4467662,"name":"Rome Cavalieri, A Waldorf Astoria Hotel","osm_id":49416788,"pets":true,"sources":["osm"],"stars":5}
 {"destination_id":"saint-petersburg","id":"osm.node.10011300640","lat":59.9561625,"lon":30.3076472,"name":"Directs Hotel","osm_id":10011300640,"sources":["osm"]}
 {"destination_id":"saint-petersburg","id":"osm.node.10075447459","lat":59.9567379,"lon":30.2946879,"name":"Алекс","osm_id":10075447459,"sources":["osm"]}
 {"destination_id":"saint-petersburg","id":"osm.node.10133830491","lat":59.9300906,"lon":30.3230149,"name":"Богема","osm_id":10133830491,"sources":["osm"]}
@@ -5874,7 +5881,8 @@
 {"destination_id":"sochi","id":"osm.node.1323204199","lat":43.5808926,"lon":39.7227223,"name":"МИРИТ","osm_id":1323204199,"sources":["osm"],"stars":3}
 {"destination_id":"sochi","id":"osm.node.13301736401","lat":43.661793,"lon":39.6786599,"name":"Lavicon Dagomys","osm_id":13301736401,"sources":["osm"]}
 {"destination_id":"sochi","id":"osm.node.13301736501","lat":43.5729518,"lon":39.7348283,"name":"Lavicon apart Sochi","osm_id":13301736501,"sources":["osm"]}
-{"destination_id":"sochi","id":"osm.node.13438392946","lat":43.574512,"lon":39.7365946,"name":"Разин","osm_id":13438392946,"sources":["osm"]}
+{"destination_id":"sochi","id":"osm.node.13438392946","lat":43.5744999,"lon":39.7366334,"name":"Разин","osm_id":13438392946,"sources":["osm"]}
+{"destination_id":"sochi","id":"osm.node.14330609598","lat":43.574475,"lon":39.73658,"name":"Bergs Spa & Detox","osm_id":14330609598,"sources":["osm"]}
 {"destination_id":"sochi","id":"osm.node.1521215547","lat":43.6214072,"lon":39.7020619,"name":"Санаторий Салют","osm_id":1521215547,"sources":["osm"],"stars":4}
 {"destination_id":"sochi","id":"osm.node.1859716038","lat":43.5717633,"lon":39.7398019,"name":"Вилла \"Анна\"","osm_id":1859716038,"sources":["osm"]}
 {"destination_id":"sochi","id":"osm.node.2181712522","lat":43.5772504,"lon":39.7223214,"name":"Мини-отель \"Маяк\"","osm_id":2181712522,"sources":["osm"]}
@@ -5927,6 +5935,7 @@
 {"destination_id":"sochi","id":"osm.way.1078567033","lat":43.5804411,"lon":39.723392,"name":"Grand Cascade Spa","osm_id":1078567033,"sources":["osm"]}
 {"destination_id":"sochi","id":"osm.way.1083281215","lat":43.5536683,"lon":39.7798564,"name":"ФордеВинд","osm_id":1083281215,"sources":["osm"]}
 {"destination_id":"sochi","id":"osm.way.114131768","lat":43.5893831,"lon":39.7238696,"name":"Моё море","osm_id":114131768,"sources":["osm"]}
+{"destination_id":"sochi","id":"osm.way.1149462184","lat":43.5858377,"lon":39.714567,"name":"ГК \"Lotte Plaza Sochi\"","osm_id":1149462184,"sources":["osm"]}
 {"destination_id":"sochi","id":"osm.way.120859827","lat":43.6074386,"lon":39.7126657,"name":"Зеленая палуба","osm_id":120859827,"sources":["osm"]}
 {"destination_id":"sochi","id":"osm.way.1311923719","lat":43.6526125,"lon":39.6521824,"name":"Колизей","osm_id":1311923719,"sources":["osm"]}
 {"destination_id":"sochi","id":"osm.way.190714781","lat":43.5906686,"lon":39.7274082,"name":"Cosmos","osm_id":190714781,"sources":["osm"]}
@@ -5996,7 +6005,6 @@
 {"destination_id":"tashkent","id":"osm.node.11027819858","lat":41.2910908,"lon":69.2643651,"name":"Shosh Boutique","osm_id":11027819858,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.11027819871","lat":41.2951677,"lon":69.2893499,"name":"Aura","osm_id":11027819871,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.11027819875","lat":41.2708518,"lon":69.1457767,"name":"Izza Palace","osm_id":11027819875,"sources":["osm"]}
-{"destination_id":"tashkent","id":"osm.node.11052615606","lat":41.2681232,"lon":69.2446756,"name":"С бассейном","osm_id":11052615606,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.11081731367","lat":41.2689011,"lon":69.2483754,"name":"Dragon","osm_id":11081731367,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.11140806041","lat":41.2822195,"lon":69.2632241,"name":"Summer","osm_id":11140806041,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.11330545209","lat":41.3145409,"lon":69.244899,"name":"Holiday Inn Tashkent City","osm_id":11330545209,"sources":["osm"]}
@@ -6076,6 +6084,8 @@
 {"destination_id":"tashkent","id":"osm.node.14173942301","lat":41.2971851,"lon":69.2360751,"name":"Dsf Garden Hotel","osm_id":14173942301,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.14268803803","lat":41.292277,"lon":69.2653162,"name":"Sapiens","osm_id":14268803803,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.14282888501","lat":41.2979594,"lon":69.2607466,"name":"Art Inn hotel","osm_id":14282888501,"sources":["osm"]}
+{"destination_id":"tashkent","id":"osm.node.14333046113","lat":41.3174101,"lon":69.2256081,"name":"Suzuk Ota Hotel","osm_id":14333046113,"sources":["osm"]}
+{"destination_id":"tashkent","id":"osm.node.14336109257","lat":41.265099,"lon":69.3148703,"name":"Noor by Byond","osm_id":14336109257,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.1830368950","lat":41.2813391,"lon":69.1926382,"name":"Бахт","osm_id":1830368950,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.2044103880","lat":41.2826598,"lon":69.2668759,"name":"Western Suites Hotel","osm_id":2044103880,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.node.2131915690","lat":41.2964346,"lon":69.2678941,"name":"Grand Mir Hotel","osm_id":2131915690,"sources":["osm"]}
@@ -6195,6 +6205,7 @@
 {"destination_id":"tashkent","id":"osm.way.663102409","lat":41.3140172,"lon":69.2490978,"name":"Hilton Tashkent City","osm_id":663102409,"sources":["osm"],"stars":5}
 {"destination_id":"tashkent","id":"osm.way.711870285","lat":41.2911907,"lon":69.2664094,"name":"Aster","osm_id":711870285,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.way.759165110","lat":41.288964,"lon":69.2679065,"name":"The Rooms INN","osm_id":759165110,"sources":["osm"]}
+{"destination_id":"tashkent","id":"osm.way.825106638","lat":41.2758852,"lon":69.2640067,"name":"Anor and Saffron Tashkent, Curio Collection by Hilton","osm_id":825106638,"sources":["osm"],"stars":5}
 {"destination_id":"tashkent","id":"osm.way.864285533","lat":41.3401335,"lon":69.2167824,"name":"Авесто","osm_id":864285533,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.way.887508880","lat":41.2815526,"lon":69.2677262,"name":"Courtyard by Marriott Tashkent","osm_id":887508880,"sources":["osm"]}
 {"destination_id":"tashkent","id":"osm.way.89426969","lat":41.2477123,"lon":69.3098192,"name":"Ark Billur","osm_id":89426969,"sources":["osm"]}
@@ -6217,7 +6228,7 @@
 {"destination_id":"tbilisi","id":"osm.node.10285884972","lat":41.7055734,"lon":44.7888507,"name":"ზემელი","osm_id":10285884972,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.10287775476","lat":41.6877428,"lon":44.812392,"name":"ღვინო მინდა","osm_id":10287775476,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.10287775486","lat":41.6874965,"lon":44.8133256,"name":"Hotel Eleven Inn","osm_id":10287775486,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.10287775502","lat":41.687229,"lon":44.8141725,"name":"მეტეხი","osm_id":10287775502,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.10287775502","lat":41.687229,"lon":44.8141725,"name":"მეტეხი ლაინი","osm_id":10287775502,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.1030870531","lat":41.7687241,"lon":44.7798226,"name":"კრუიზი","osm_id":1030870531,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.10312753845","lat":41.7126775,"lon":44.7943766,"name":"იურალიუსი","osm_id":10312753845,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.10312753846","lat":41.7126755,"lon":44.7952173,"name":"ტრიბეკა","osm_id":10312753846,"sources":["osm"]}
@@ -6244,6 +6255,7 @@
 {"destination_id":"tbilisi","id":"osm.node.11023171905","lat":41.7118424,"lon":44.7564075,"name":"Pullman Tbilisi Axis Towers","osm_id":11023171905,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11046991905","lat":41.6906795,"lon":44.8157002,"name":"ფლამინგო","osm_id":11046991905,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11049382029","lat":41.6910987,"lon":44.8150904,"name":"ლომისი","osm_id":11049382029,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.11049884207","lat":41.7047039,"lon":44.8018209,"name":"ბონიტო","osm_id":11049884207,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11096527589","lat":41.7122493,"lon":44.8032847,"name":"ზფ პალასი","osm_id":11096527589,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11158848606","lat":41.6951756,"lon":44.8062838,"name":"ჰაუს","osm_id":11158848606,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11169140513","lat":41.7178204,"lon":44.7985057,"name":"DazHotels","osm_id":11169140513,"sources":["osm"]}
@@ -6253,9 +6265,9 @@
 {"destination_id":"tbilisi","id":"osm.node.11181235530","lat":41.6910004,"lon":44.7974578,"name":"გარნეტი","osm_id":11181235530,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11198021588","lat":41.6918672,"lon":44.8123155,"name":"თამარიონი","osm_id":11198021588,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11198021598","lat":41.6873296,"lon":44.8238581,"name":"პუშკინი","osm_id":11198021598,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.11198021603","lat":41.6920092,"lon":44.8138263,"name":"Three","osm_id":11198021603,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.11198021603","lat":41.6920228,"lon":44.8137929,"name":"მაროტელი","osm_id":11198021603,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11212331560","lat":41.7088772,"lon":44.7855034,"name":"costé","osm_id":11212331560,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.11216107368","lat":41.68745,"lon":44.8099692,"name":"ქისი","osm_id":11216107368,"sources":["osm"],"stars":4}
+{"destination_id":"tbilisi","id":"osm.node.11216107368","lat":41.6874564,"lon":44.8100228,"name":"ქისი","osm_id":11216107368,"sources":["osm"],"stars":4}
 {"destination_id":"tbilisi","id":"osm.node.11228024707","lat":41.6844047,"lon":44.8205899,"name":"City Light","osm_id":11228024707,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11245575438","lat":41.6916955,"lon":44.79974,"name":"Home Hotel","osm_id":11245575438,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11245640331","lat":41.6923415,"lon":44.8043299,"name":"თბილისელი","osm_id":11245640331,"sources":["osm"]}
@@ -6271,8 +6283,7 @@
 {"destination_id":"tbilisi","id":"osm.node.11262511827","lat":41.6926418,"lon":44.8057351,"name":"ზეგ","osm_id":11262511827,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11262518139","lat":41.6930791,"lon":44.8039686,"name":"Ata","osm_id":11262518139,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11262518146","lat":41.6931984,"lon":44.8034857,"name":"გლარროს ოლდ თაუნ","osm_id":11262518146,"sources":["osm"],"stars":5}
-{"destination_id":"tbilisi","id":"osm.node.11262635095","lat":41.6904935,"lon":44.8134634,"name":"კმმ","osm_id":11262635095,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.11262635104","lat":41.6900447,"lon":44.8129804,"name":"boutique","osm_id":11262635104,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.11262635095","lat":41.6904935,"lon":44.8134634,"name":"კმმ","osm_id":11262635095,"sources":["osm"],"stars":4}
 {"destination_id":"tbilisi","id":"osm.node.11262635113","lat":41.6901813,"lon":44.8087617,"name":"მეიდან პალასი","osm_id":11262635113,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11263142968","lat":41.7102674,"lon":44.7965585,"name":"Old Avenue","osm_id":11263142968,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11263142970","lat":41.7092648,"lon":44.7983918,"name":"Tiflis","osm_id":11263142970,"sources":["osm"]}
@@ -6289,6 +6300,7 @@
 {"destination_id":"tbilisi","id":"osm.node.11293429532","lat":41.6998706,"lon":44.7989354,"name":"H'otello","osm_id":11293429532,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11293429538","lat":41.7019367,"lon":44.798717,"name":"ბროსე","osm_id":11293429538,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11293429547","lat":41.6985176,"lon":44.8043489,"name":"ძველი სახლი","osm_id":11293429547,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.11297724645","lat":41.697514,"lon":44.8131168,"name":"მარია ლუის","osm_id":11297724645,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11297724649","lat":41.6969257,"lon":44.8107654,"name":"პანტომიმა","osm_id":11297724649,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11297724650","lat":41.6974321,"lon":44.8106423,"name":"პასპორტი","osm_id":11297724650,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11297724656","lat":41.7001908,"lon":44.8092267,"name":"სითი","osm_id":11297724656,"sources":["osm"]}
@@ -6328,7 +6340,7 @@
 {"destination_id":"tbilisi","id":"osm.node.11377685016","lat":41.6896831,"lon":44.8076872,"name":"გოლდენ ლაით","osm_id":11377685016,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11377690881","lat":41.6875204,"lon":44.8138174,"name":"Secret Season","osm_id":11377690881,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11377690903","lat":41.6872641,"lon":44.8106519,"name":"ხოხობი","osm_id":11377690903,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.11377695566","lat":41.6946811,"lon":44.8014312,"name":"Paragraph Tbilisi","osm_id":11377695566,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.11377695566","lat":41.6946811,"lon":44.8014312,"name":"პარაგრაფი თბილისი","osm_id":11377695566,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11389824495","lat":41.7006553,"lon":44.7953399,"name":"ალმა","osm_id":11389824495,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11389824508","lat":41.7019918,"lon":44.7935825,"name":"ვილა","osm_id":11389824508,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.11389824515","lat":41.7017584,"lon":44.794061,"name":"36 Rustaveli","osm_id":11389824515,"sources":["osm"]}
@@ -6416,7 +6428,6 @@
 {"destination_id":"tbilisi","id":"osm.node.12430609785","lat":41.6937857,"lon":44.8051139,"name":"Cozy apartment","osm_id":12430609785,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12441382301","lat":41.6903061,"lon":44.8213136,"name":"Laerton","osm_id":12441382301,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12551259501","lat":41.6843777,"lon":44.8293246,"name":"Beijing Hotel","osm_id":12551259501,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.12591366789","lat":41.7206982,"lon":44.7957766,"name":"Silent Hill","osm_id":12591366789,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12698838644","lat":41.7126527,"lon":44.7948488,"name":"Gold Boutique","osm_id":12698838644,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12698838650","lat":41.7121234,"lon":44.7935781,"name":"Fe-Fo","osm_id":12698838650,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12709783801","lat":41.6909389,"lon":44.8333264,"name":"ორქიდ","osm_id":12709783801,"sources":["osm"]}
@@ -6438,7 +6449,6 @@
 {"destination_id":"tbilisi","id":"osm.node.12791830157","lat":41.6934437,"lon":44.818537,"name":"დაუნთაუნი ავლაბარი","osm_id":12791830157,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12791830158","lat":41.6934009,"lon":44.8188228,"name":"გოლდენ ირმენი","osm_id":12791830158,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12891723421","lat":41.6702612,"lon":44.8917527,"name":"ევროლუქსი","osm_id":12891723421,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.12909853169","lat":41.6970628,"lon":44.8067145,"name":"Zobra Bond","osm_id":12909853169,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12919494706","lat":41.6872424,"lon":44.8560799,"name":"Villa Residence","osm_id":12919494706,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12919494716","lat":41.6876306,"lon":44.8553795,"name":"Magic","osm_id":12919494716,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.12921689801","lat":41.711705,"lon":44.7753342,"name":"იბის სტაილსი","osm_id":12921689801,"sources":["osm"]}
@@ -6462,9 +6472,9 @@
 {"destination_id":"tbilisi","id":"osm.node.13251939301","lat":41.6902344,"lon":44.8130064,"name":"Grand","osm_id":13251939301,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.13261086901","lat":41.6911623,"lon":44.8130097,"name":"Tiflis Town","osm_id":13261086901,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.13261280801","lat":41.6888592,"lon":44.8099279,"name":"Tbili Inn","osm_id":13261280801,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.13340439263","lat":41.6936667,"lon":44.7989946,"name":"Gallery Palace","osm_id":13340439263,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.13294847201","lat":41.6803402,"lon":44.8195782,"name":"სფარქ ბაი ჰილტონ","osm_id":13294847201,"sources":["osm"],"stars":4}
 {"destination_id":"tbilisi","id":"osm.node.13353045783","lat":41.7007886,"lon":44.8201255,"name":"Urban Bliss","osm_id":13353045783,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.13395412299","lat":41.6973046,"lon":44.8126705,"name":"Iris","osm_id":13395412299,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.13395412299","lat":41.6973046,"lon":44.8126705,"name":"ირისი","osm_id":13395412299,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.13395412300","lat":41.6979655,"lon":44.813734,"name":"ლივა","osm_id":13395412300,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.13410028359","lat":41.6852478,"lon":44.8329815,"name":"ნეაპოლი","osm_id":13410028359,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.13476752001","lat":41.7158941,"lon":44.7983203,"name":"Communal Plekhanovi Hotel","osm_id":13476752001,"sources":["osm"]}
@@ -6479,7 +6489,7 @@
 {"destination_id":"tbilisi","id":"osm.node.13873722401","lat":41.6957806,"lon":44.8139619,"name":"Hotel eight","osm_id":13873722401,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.13878303770","lat":41.6981488,"lon":44.7957858,"name":"კაზმა","osm_id":13878303770,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.13894525903","lat":41.7184224,"lon":44.7824954,"name":"Museum Hostel","osm_id":13894525903,"sources":["osm"]}
-{"destination_id":"tbilisi","id":"osm.node.13906516401","lat":41.6899966,"lon":44.8159133,"name":"სოტა მეტეხი","osm_id":13906516401,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.13906516401","lat":41.6899966,"lon":44.8159133,"name":"სოტა მეტეხი","osm_id":13906516401,"sources":["osm"],"stars":4}
 {"destination_id":"tbilisi","id":"osm.node.13910163515","lat":41.6887657,"lon":44.8097889,"name":"ზერტა","osm_id":13910163515,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.13910163517","lat":41.6897323,"lon":44.8070539,"name":"ნიკოლასი","osm_id":13910163517,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.13998157102","lat":41.7133577,"lon":44.757817,"name":"როუზ","osm_id":13998157102,"sources":["osm"]}
@@ -6492,6 +6502,8 @@
 {"destination_id":"tbilisi","id":"osm.node.14178366301","lat":41.7070738,"lon":44.7848154,"name":"ვერისიმა","osm_id":14178366301,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.14213854101","lat":41.7125157,"lon":44.7956254,"name":"Unfound Door","osm_id":14213854101,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.14216338170","lat":41.6886064,"lon":44.8245512,"name":"ოლიმპუსი","osm_id":14216338170,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.14281307259","lat":41.696199,"lon":44.8141117,"name":"გალავანი","osm_id":14281307259,"sources":["osm"]}
+{"destination_id":"tbilisi","id":"osm.node.14281307292","lat":41.6897009,"lon":44.80792,"name":"ლევაინ","osm_id":14281307292,"sources":["osm"]}
 {"destination_id":"tbilisi","id":"osm.node.1502584904","lat":41.7319074,"lon":44.7692843,"name":"Tbilotel","osm_id":1502584904,"sources":["osm"],"stars":3}
 {"destination_id":"tbilisi","id":"osm.node.3747385640","lat":41.6892115,"lon":44.8672991,"name":"ივერია ინნ","osm_id":3747385640,"sources":["osm"],"stars":4}
 {"destination_id":"tbilisi","id":"osm.node.4332197391","lat":41.696036,"lon":44.8043765,"name":"Blue Balcony Hotel","osm_id":4332197391,"sources":["osm"],"stars":4}
@@ -6500,7 +6512,6 @@
 {"destination_id":"tbilisi","id":"osm.relation.20990671","lat":41.6888384,"lon":44.8232939,"name":"შერატონ მეტეხი პალასი","osm_id":20990671,"sources":["osm"],"stars":5}
 {"destination_id":"tbilisi","id":"osm.relation.7108262","lat":41.6991648,"lon":44.7982961,"name":"Tbilisi Marriott Hotel","osm_id":7108262,"sources":["osm"],"stars":5}
 {"destination_id":"tbilisi","id":"osm.way.1144545920","lat":41.7107343,"lon":44.7580709,"name":"ჰილტონ გარდენ ინნ","osm_id":1144545920,"sources":["osm"],"stars":4}
-{"destination_id":"tbilisi","id":"osm.way.1570376762","lat":41.6803764,"lon":44.8195116,"name":"Spark by Hilton Tbilisi Biography","osm_id":1570376762,"sources":["osm"],"stars":4}
 {"destination_id":"tbilisi","id":"osm.way.284719990","lat":41.7072461,"lon":44.7841602,"name":"Tbilisi Philharmonic by Mercure Hotel","osm_id":284719990,"sources":["osm"],"stars":3}
 {"destination_id":"tbilisi","id":"osm.way.376290172","lat":41.7131066,"lon":44.7921953,"name":"Coral Boutique Hotel","osm_id":376290172,"sources":["osm"],"stars":4}
 {"destination_id":"tbilisi","id":"osm.way.75311496","lat":41.6884933,"lon":44.8134395,"name":"მერკური","osm_id":75311496,"sources":["osm"],"stars":4}
@@ -6573,7 +6584,7 @@
 {"destination_id":"tokyo","id":"osm.node.11840959486","lat":35.7150601,"lon":139.7942159,"name":"天然温泉 凌雲の湯 御宿 野乃 浅草","osm_id":11840959486,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.11843475712","lat":35.6717919,"lon":139.7394223,"name":"赤坂アーバンホテル","osm_id":11843475712,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.11846679884","lat":35.6683576,"lon":139.7049078,"name":"Tokyu Plaza Harajuku","osm_id":11846679884,"sources":["osm"]}
-{"destination_id":"tokyo","id":"osm.node.1185605122","lat":35.6721908,"lon":139.7423292,"name":"東横イン 溜池山王駅官邸南","osm_id":1185605122,"sources":["osm"]}
+{"destination_id":"tokyo","id":"osm.node.1185605122","lat":35.6721908,"lon":139.7423292,"name":"東横イン","osm_id":1185605122,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.11866552079","lat":35.69175,"lon":139.7740152,"name":"Sotetsu Fresa Inn","osm_id":11866552079,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.11888240315","lat":35.714287,"lon":139.7942957,"name":"Richmond Hotel Asakusa","osm_id":11888240315,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.11953633982","lat":35.7218337,"lon":139.7950234,"name":"ACE INN Asakusa","osm_id":11953633982,"sources":["osm"]}
@@ -6667,7 +6678,7 @@
 {"destination_id":"tokyo","id":"osm.node.14038486301","lat":35.7268073,"lon":139.789627,"name":"東横INN三ノ輪駅","osm_id":14038486301,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.14122805118","lat":35.6346418,"lon":139.7393246,"name":"JW Marriott Hotel","osm_id":14122805118,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.14173060803","lat":35.6657542,"lon":139.75728,"name":"カプセルホテル新橋","osm_id":14173060803,"sources":["osm"]}
-{"destination_id":"tokyo","id":"osm.node.14174621201","lat":35.6580377,"lon":139.7567875,"name":"東京浜松町","osm_id":14174621201,"sources":["osm"]}
+{"destination_id":"tokyo","id":"osm.node.14174621201","lat":35.6580377,"lon":139.7567875,"name":"ベイホテル","osm_id":14174621201,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.14184372601","lat":35.7051881,"lon":139.7938351,"name":"Tosei Hotel Cocone Asakusa Kuramae","osm_id":14184372601,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.14208077691","lat":35.6713649,"lon":139.7367816,"name":"京王プレッソイン","osm_id":14208077691,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.14242641018","lat":35.7150003,"lon":139.7921464,"name":"Stay SAKURA Tokyo Art Deco Hotel","osm_id":14242641018,"sources":["osm"]}
@@ -6676,6 +6687,10 @@
 {"destination_id":"tokyo","id":"osm.node.14291815194","lat":35.6020212,"lon":139.7139183,"name":"Flexstay Inn","osm_id":14291815194,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.14309311101","lat":35.7134071,"lon":139.7981581,"name":"Hop Inn Tokyo Asakusa","osm_id":14309311101,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.14314893201","lat":35.6889166,"lon":139.7088457,"name":"No.220 APA Hotel Shinjuku Gyoemmae","osm_id":14314893201,"sources":["osm"]}
+{"destination_id":"tokyo","id":"osm.node.14330584401","lat":35.7133625,"lon":139.7054057,"name":"Vessel Inn Takadanobaba Station","osm_id":14330584401,"sources":["osm"]}
+{"destination_id":"tokyo","id":"osm.node.14337953601","lat":35.6742673,"lon":139.6677132,"name":"Kario Sasazuka Terrace","osm_id":14337953601,"sources":["osm"]}
+{"destination_id":"tokyo","id":"osm.node.14388076601","lat":35.6926964,"lon":139.6910921,"name":"Tokyo Hilton","osm_id":14388076601,"sources":["osm"]}
+{"destination_id":"tokyo","id":"osm.node.14399634101","lat":35.6845593,"lon":139.7960085,"name":"ホテルマイステイズ清澄白河","osm_id":14399634101,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.1494149076","lat":35.6741016,"lon":139.7409221,"name":"The Capitol Hotel Tokyu","osm_id":1494149076,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.1509875950","lat":35.6638117,"lon":139.7314079,"name":"Remm Roppongi","osm_id":1509875950,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.1589723018","lat":35.7068085,"lon":139.7945162,"name":"ホテル法華クラブ浅草","osm_id":1589723018,"sources":["osm"]}
@@ -6706,7 +6721,6 @@
 {"destination_id":"tokyo","id":"osm.node.2167481504","lat":35.662592,"lon":139.698337,"name":"lyf Shibuya Tokyo","osm_id":2167481504,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.2174196123","lat":35.685787,"lon":139.692554,"name":"京王プレッソイン新宿","osm_id":2174196123,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.2212615112","lat":35.658487,"lon":139.713156,"name":"島根イン 青山","osm_id":2212615112,"sources":["osm"]}
-{"destination_id":"tokyo","id":"osm.node.2237321678","lat":35.7362264,"lon":139.7471812,"name":"JR東日本ホテルメッツ駒込","osm_id":2237321678,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.2258202676","lat":35.6854266,"lon":139.7795677,"name":"西鉄イン日本橋","osm_id":2258202676,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.2258202679","lat":35.6862937,"lon":139.7773576,"name":"Hotel Villa Fontaine","osm_id":2258202679,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.2271379722","lat":35.6979699,"lon":139.770813,"name":"安心お宿","osm_id":2271379722,"sources":["osm"]}
@@ -6759,10 +6773,6 @@
 {"destination_id":"tokyo","id":"osm.node.3840816388","lat":35.6999285,"lon":139.6988973,"name":"Hotel Empire in Shinjuku","osm_id":3840816388,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.3868455500","lat":35.7005127,"lon":139.7568203,"name":"庭のホテル 東京","osm_id":3868455500,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.3888784785","lat":35.6981072,"lon":139.7612519,"name":"山の上ホテル","osm_id":3888784785,"sources":["osm"]}
-{"destination_id":"tokyo","id":"osm.node.3891067866","lat":35.7099482,"lon":139.7774543,"name":"サンターガス","osm_id":3891067866,"sources":["osm"]}
-{"destination_id":"tokyo","id":"osm.node.4059463490","lat":35.6579365,"lon":139.7556588,"name":"名鉄イン","osm_id":4059463490,"sources":["osm"]}
-{"destination_id":"tokyo","id":"osm.node.4071214124","lat":35.7112786,"lon":139.7563519,"name":"鳳明館　本館・台町別館","osm_id":4071214124,"sources":["osm"]}
-{"destination_id":"tokyo","id":"osm.node.4115229589","lat":35.6631355,"lon":139.6948504,"name":"Creston","osm_id":4115229589,"sources":["osm"]}
 {"destination_id":"tokyo","id":"osm.node.4501131334","lat":35.6732755,"lon":139.7690493,"name":"ダイワロイネットホテル銀座プレミア","osm_id":4501131334,"sources":["osm"],"stars":3}
 {"destination_id":"tokyo","id":"osm.node.4524246754","lat":35.6642293,"lon":139.7520437,"name":"ファーストキャビン愛宕山","osm_id":4524246754,"sources":["osm"],"stars":5}
 {"destination_id":"tokyo","id":"osm.node.4864258012","lat":35.6630388,"lon":139.7614085,"name":"Conrad Tokyo","osm_id":4864258012,"sources":["osm"],"stars":5}
@@ -6792,7 +6802,7 @@
 {"destination_id":"tokyo","id":"osm.way.239265010","lat":35.7282656,"lon":139.7739797,"name":"アルモントホテル","osm_id":239265010,"sources":["osm"],"stars":3}
 {"destination_id":"tokyo","id":"osm.way.297865636","lat":35.677037,"lon":139.7786578,"name":"MIMARU東京 STATION EAST","osm_id":297865636,"sources":["osm"],"stars":3}
 {"destination_id":"tokyo","id":"osm.way.297865734","lat":35.6775797,"lon":139.7780682,"name":"MIMARU東京 八丁堀","osm_id":297865734,"sources":["osm"],"stars":3}
-{"destination_id":"tokyo","id":"osm.way.329610782","lat":35.6320626,"lon":139.7136029,"name":"Gajoen Tokyo","osm_id":329610782,"sources":["osm"],"stars":5}
+{"destination_id":"tokyo","id":"osm.way.329610782","lat":35.6320626,"lon":139.7136029,"name":"雅叙園東京","osm_id":329610782,"sources":["osm"],"stars":5}
 {"destination_id":"tokyo","id":"osm.way.430909643","lat":35.7121333,"lon":139.7254989,"name":"ホテル椿山荘東京","osm_id":430909643,"sources":["osm"],"stars":5}
 {"destination_id":"tokyo","id":"osm.way.43988830","lat":35.6688816,"lon":139.7656599,"name":"アロフト東京銀座","osm_id":43988830,"sources":["osm"],"stars":4}
 {"destination_id":"tokyo","id":"osm.way.448061523","lat":35.6811197,"lon":139.7919745,"name":"LYURO 東京清澄","osm_id":448061523,"sources":["osm"],"stars":2}
@@ -6900,6 +6910,8 @@
 {"destination_id":"yekaterinburg","id":"osm.node.13624686718","lat":56.8167179,"lon":60.6172259,"name":"Колосок","osm_id":13624686718,"sources":["osm"]}
 {"destination_id":"yekaterinburg","id":"osm.node.13787531632","lat":56.8432725,"lon":60.6950667,"name":"КОР","osm_id":13787531632,"sources":["osm"]}
 {"destination_id":"yekaterinburg","id":"osm.node.14235569567","lat":56.8924693,"lon":60.6067586,"name":"Алекса","osm_id":14235569567,"sources":["osm"]}
+{"destination_id":"yekaterinburg","id":"osm.node.14367743733","lat":56.9188525,"lon":60.6128553,"name":"Обними Урал","osm_id":14367743733,"sources":["osm"]}
+{"destination_id":"yekaterinburg","id":"osm.node.14367743754","lat":56.9185876,"lon":60.6147075,"name":"Апартаменты посуточно","osm_id":14367743754,"sources":["osm"]}
 {"destination_id":"yekaterinburg","id":"osm.node.1442046141","lat":56.8157683,"lon":60.5984254,"name":"Верона","osm_id":1442046141,"sources":["osm"]}
 {"destination_id":"yekaterinburg","id":"osm.node.1451513437","lat":56.8402255,"lon":60.6298438,"name":"Урал","osm_id":1451513437,"sources":["osm"],"stars":3}
 {"destination_id":"yekaterinburg","id":"osm.node.1479373387","lat":56.847034,"lon":60.5958441,"name":"ДИВС","osm_id":1479373387,"sources":["osm"]}
@@ -6976,6 +6988,7 @@
 {"destination_id":"yekaterinburg","id":"osm.way.545407813","lat":56.835082,"lon":60.5752697,"name":"Hyatt Place Ekaterinburg","osm_id":545407813,"sources":["osm"]}
 {"destination_id":"yekaterinburg","id":"osm.way.64648379","lat":56.8331782,"lon":60.6113959,"name":"Novotel","osm_id":64648379,"sources":["osm"]}
 {"destination_id":"yekaterinburg","id":"osm.way.73832674","lat":56.8555353,"lon":60.6657588,"name":"Freedom Апарт-отель","osm_id":73832674,"sources":["osm"]}
+{"destination_id":"yekaterinburg","id":"osm.way.97573140","lat":56.9078638,"lon":60.6083965,"name":"Дэйли Хоум Екб","osm_id":97573140,"sources":["osm"]}
 {"destination_id":"yekaterinburg","id":"osm.way.99694165","lat":56.8103009,"lon":60.5089334,"name":"Сибирь","osm_id":99694165,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.10026523596","lat":40.1871253,"lon":44.5338589,"name":"Best View Hotel","osm_id":10026523596,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.10146693232","lat":40.1775775,"lon":44.5095604,"name":"Cartez","osm_id":10146693232,"sources":["osm"]}
@@ -7031,7 +7044,7 @@
 {"destination_id":"yerevan","id":"osm.node.13834699201","lat":40.1721703,"lon":44.4999475,"name":"Red bridge Hotel","osm_id":13834699201,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.13920385401","lat":40.1493588,"lon":44.4820175,"name":"METROMIR hotel","osm_id":13920385401,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.13968948401","lat":40.1908313,"lon":44.5141945,"name":"Cascade","osm_id":13968948401,"sources":["osm"]}
-{"destination_id":"yerevan","id":"osm.node.13988773301","lat":40.1821512,"lon":44.5196148,"name":"Hotel Nova","osm_id":13988773301,"sources":["osm"]}
+{"destination_id":"yerevan","id":"osm.node.13988773301","lat":40.1824993,"lon":44.5194982,"name":"Hotel Nova","osm_id":13988773301,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.14050263601","lat":40.1520032,"lon":44.5104081,"name":"Sphera by Stellar","osm_id":14050263601,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.14102996302","lat":40.1765785,"lon":44.5153689,"name":"Pallada Hotel","osm_id":14102996302,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.14105955435","lat":40.1914378,"lon":44.4977425,"name":"Մետաքսի ճանապարհ","osm_id":14105955435,"sources":["osm"]}
@@ -7039,6 +7052,8 @@
 {"destination_id":"yerevan","id":"osm.node.14189344851","lat":40.1716915,"lon":44.5094622,"name":"The Arte Hotel","osm_id":14189344851,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.14298521964","lat":40.1844777,"lon":44.5325198,"name":"Canyon Hills Hotel","osm_id":14298521964,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.1432874051","lat":40.1852198,"lon":44.5015689,"name":"President","osm_id":1432874051,"sources":["osm"]}
+{"destination_id":"yerevan","id":"osm.node.14385259301","lat":40.1773386,"lon":44.5252748,"name":"Old Armenia","osm_id":14385259301,"sources":["osm"]}
+{"destination_id":"yerevan","id":"osm.node.14385261301","lat":40.1916631,"lon":44.5008319,"name":"Andor","osm_id":14385261301,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.1456245311","lat":40.1840599,"lon":44.5313552,"name":"ArMa","osm_id":1456245311,"sources":["osm"]}
 {"destination_id":"yerevan","id":"osm.node.1908549061","lat":40.1877047,"lon":44.5344788,"name":"\"Նաիրի\"","osm_id":1908549061,"sources":["osm"],"stars":4}
 {"destination_id":"yerevan","id":"osm.node.1915405731","lat":40.1800936,"lon":44.5152285,"name":"Ավիատրանս","osm_id":1915405731,"sources":["osm"],"stars":3}

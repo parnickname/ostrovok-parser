@@ -4,7 +4,7 @@
 {"city_id":"al-ain-city","country_code":"AE","iata":"AAN","lat":24.2617,"lon":55.6092,"name":"Al Ain International Airport","scheduled":true,"timezone":"Asia/Dubai"}
 {"city_id":"samarinda","country_code":"ID","iata":"AAP","lat":-0.374478,"lon":117.250128,"name":"Aji Pangeran Tumenggung Pranoto International Airport","scheduled":true,"timezone":"Asia/Makassar"}
 {"city_id":"arhus","country_code":"DK","iata":"AAR","lat":56.303331,"lon":10.618286,"name":"Aarhus Airport","scheduled":true,"timezone":"Europe/Copenhagen"}
-{"city_id":"jinshanlu","country_code":"CN","iata":"AAT","lat":47.749886,"lon":88.085808,"name":"Altay Xuedu Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"jinshanlu","country_code":"CN","iata":"AAT","lat":47.749886,"lon":88.085808,"name":"Altay Xuedu Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"araxa","country_code":"BR","iata":"AAX","lat":-19.5632,"lon":-46.9604,"name":"Romeu Zema Airport","scheduled":true,"timezone":"America/Sao_Paulo"}
 {"city_id":"al-ghayzah","country_code":"YE","iata":"AAY","lat":16.193341,"lon":52.174186,"name":"Al Ghaydah International Airport","scheduled":true,"timezone":"Asia/Aden"}
 {"city_id":"quetzaltenango","country_code":"GT","iata":"AAZ","lat":14.8656,"lon":-91.501999,"name":"Quezaltenango Airport","scheduled":true,"timezone":"America/Guatemala"}
@@ -26,7 +26,7 @@
 {"city_id":"acapulco-de-juarez","country_code":"MX","iata":"ACA","lat":16.757126,"lon":-99.753113,"name":"General Juan N. Álvarez International Airport","scheduled":true,"timezone":"America/Mexico_City"}
 {"city_id":"accra","country_code":"GH","iata":"ACC","lat":5.605189800262451,"lon":-0.16678600013256073,"name":"Kotoka International Airport","scheduled":true,"timezone":"Africa/Accra"}
 {"city_id":"san-bartolome","country_code":"ES","iata":"ACE","lat":28.945499,"lon":-13.6052,"name":"César Manrique-Lanzarote Airport","scheduled":true,"timezone":"Atlantic/Canary"}
-{"city_id":"alaer","country_code":"CN","iata":"ACF","lat":40.434748,"lon":81.26206,"name":"Aral Tarim Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"alaer","country_code":"CN","iata":"ACF","lat":40.434748,"lon":81.26206,"name":"Aral Tarim Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"sankt-gallen","country_code":"CH","iata":"ACH","lat":47.485001,"lon":9.56077,"name":"Sankt Gallen Altenrhein Airport","scheduled":true,"timezone":"Europe/Zurich"}
 {"city_id":"nantucket","country_code":"US","iata":"ACK","lat":41.25310135,"lon":-70.06020355,"name":"Nantucket Memorial Airport","scheduled":true,"timezone":"America/New_York"}
 {"city_id":"waco","country_code":"US","iata":"ACT","lat":31.611299514770508,"lon":-97.23049926757812,"name":"Waco Regional Airport","scheduled":true,"timezone":"America/Chicago"}
@@ -83,7 +83,7 @@
 {"city_id":"auckland","country_code":"NZ","iata":"AKL","lat":-37.01199,"lon":174.786331,"name":"Auckland International Airport","scheduled":true,"timezone":"Pacific/Auckland"}
 {"city_id":"akure","country_code":"NG","iata":"AKR","lat":7.246739864349365,"lon":5.3010101318359375,"name":"Akure Airport","scheduled":true,"timezone":"Africa/Lagos"}
 {"city_id":"auki","country_code":"SB","iata":"AKS","lat":-8.70257,"lon":160.682007,"name":"Gwaunaru'u Airport","scheduled":true,"timezone":"Pacific/Guadalcanal"}
-{"city_id":"aqsu","country_code":"CN","iata":"AKU","lat":41.262501,"lon":80.291702,"name":"Aksu Hongqipo Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"aqsu","country_code":"CN","iata":"AKU","lat":41.262501,"lon":80.291702,"name":"Aksu Hongqipo Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"aktobe","country_code":"KZ","iata":"AKX","lat":50.248116,"lon":57.204144,"name":"Aktobe International Airport","scheduled":true,"timezone":"Asia/Aqtobe"}
 {"city_id":"sittwe","country_code":"MM","iata":"AKY","lat":20.133165,"lon":92.870693,"name":"Sittwe Airport","scheduled":true,"timezone":"Asia/Yangon"}
 {"city_id":"almaty","country_code":"KZ","iata":"ALA","lat":43.354267,"lon":77.042828,"name":"Almaty International Airport","scheduled":true,"timezone":"Asia/Almaty"}
@@ -283,7 +283,6 @@
 {"city_id":"bismarck","country_code":"US","iata":"BIS","lat":46.772734,"lon":-100.746874,"name":"Bismarck Municipal Airport","scheduled":true,"timezone":"America/Chicago"}
 {"city_id":"bejaia","country_code":"DZ","iata":"BJA","lat":36.712547,"lon":5.069909,"name":"Soummam–Abane Ramdane Airport","scheduled":true,"timezone":"Africa/Algiers"}
 {"city_id":"bojnurd","country_code":"IR","iata":"BJB","lat":37.49300003051758,"lon":57.30820083618164,"name":"Bojnord Airport","scheduled":true,"timezone":"Asia/Tehran"}
-{"city_id":"denver","country_code":"US","iata":"BJC","lat":39.908798,"lon":-105.116997,"name":"Rocky Mountain Metropolitan Airport","scheduled":true,"timezone":"America/Denver"}
 {"city_id":"vadso","country_code":"NO","iata":"BJF","lat":70.60025,"lon":29.692612,"name":"Båtsfjord Airport","scheduled":true,"timezone":"Europe/Oslo"}
 {"city_id":"serekunda","country_code":"GM","iata":"BJL","lat":13.338,"lon":-16.652201,"name":"Banjul International Airport","scheduled":true,"timezone":"Africa/Banjul"}
 {"city_id":"bujumbura","country_code":"BI","iata":"BJM","lat":-3.32402,"lon":29.318501,"name":"Bujumbura Melchior Ndadaye International Airport","scheduled":true,"timezone":"Africa/Bujumbura"}
@@ -527,7 +526,7 @@
 {"city_id":"cajamarca","country_code":"PE","iata":"CJA","lat":-7.13918,"lon":-78.489403,"name":"Mayor General FAP Armando Revoredo Iglesias Airport","scheduled":true,"timezone":"America/Lima"}
 {"city_id":"coimbatore","country_code":"IN","iata":"CJB","lat":11.03,"lon":77.043404,"name":"Coimbatore International Airport","scheduled":true,"timezone":"Asia/Kolkata"}
 {"city_id":"calama","country_code":"CL","iata":"CJC","lat":-22.498199,"lon":-68.903603,"name":"El Loa Airport","scheduled":true,"timezone":"America/Santiago"}
-{"city_id":"daejeon","country_code":"KR","iata":"CJJ","lat":36.71556,"lon":127.500289,"name":"Cheongju International Airport/Cheongju Air Base (K-59/G-513)","scheduled":true,"timezone":"Asia/Seoul"}
+{"city_id":"daejeon","country_code":"KR","iata":"CJJ","lat":36.71556,"lon":127.500289,"name":"Cheongju International Airport","scheduled":true,"timezone":"Asia/Seoul"}
 {"city_id":"chitral","country_code":"PK","iata":"CJL","lat":35.886213,"lon":71.799922,"name":"Chitral Airport","scheduled":true,"timezone":"Asia/Karachi"}
 {"city_id":"chumphon","country_code":"TH","iata":"CJM","lat":10.7112,"lon":99.361702,"name":"Chumphon Airport","scheduled":true,"timezone":"Asia/Bangkok"}
 {"city_id":"ciamis","country_code":"ID","iata":"CJN","lat":-7.719895,"lon":108.488995,"name":"Nusawiru Airport","scheduled":true,"timezone":"Asia/Jakarta"}
@@ -573,7 +572,7 @@
 {"city_id":"cotonou","country_code":"BJ","iata":"COO","lat":6.35723,"lon":2.38435,"name":"Cotonou Cadjehoun International Airport","scheduled":true,"timezone":"Africa/Porto-Novo"}
 {"city_id":"choibalsan","country_code":"MN","iata":"COQ","lat":48.135381,"lon":114.647231,"name":"Choibalsan Airport","scheduled":true,"timezone":"Asia/Ulaanbaatar"}
 {"city_id":"cordoba","country_code":"AR","iata":"COR","lat":-31.312346,"lon":-64.208329,"name":"Ingeniero Aeronáutico Ambrosio L.V. Taravella International Airport","scheduled":true,"timezone":"America/Argentina/Cordoba"}
-{"city_id":"colorado-springs","country_code":"US","iata":"COS","lat":38.805801,"lon":-104.700996,"name":"City of Colorado Springs Municipal Airport","scheduled":true,"timezone":"America/Denver"}
+{"city_id":"colorado-springs","country_code":"US","iata":"COS","lat":38.805801,"lon":-104.700996,"name":"Colorado Springs Airport","scheduled":true,"timezone":"America/Denver"}
 {"city_id":"columbia-us","country_code":"US","iata":"COU","lat":38.8181,"lon":-92.219597,"name":"Columbia Regional Airport","scheduled":true,"timezone":"America/Chicago"}
 {"city_id":"tarsus","country_code":"TR","iata":"COV","lat":36.891478,"lon":35.071235,"name":"Çukurova International Airport","scheduled":true,"timezone":"Europe/Istanbul"}
 {"city_id":"san-martin-de-los-andes","country_code":"AR","iata":"CPC","lat":-40.075401,"lon":-71.137299,"name":"Aviador C. Campos Airport","scheduled":true,"timezone":"America/Argentina/Salta"}
@@ -689,7 +688,6 @@
 {"city_id":"kangra","country_code":"IN","iata":"DHM","lat":32.164902,"lon":76.263018,"name":"Kangra Airport","scheduled":true,"timezone":"Asia/Kolkata"}
 {"city_id":"dothan","country_code":"US","iata":"DHN","lat":31.321300506591797,"lon":-85.44960021972656,"name":"Dothan Regional Airport","scheduled":true,"timezone":"America/Chicago"}
 {"city_id":"kediri","country_code":"ID","iata":"DHX","lat":-7.749527,"lon":111.946831,"name":"Dhoho International Airport","scheduled":true,"timezone":"Asia/Jakarta"}
-{"city_id":"doha","country_code":"QA","iata":"DIA","lat":25.259431,"lon":51.565528,"name":"Doha International Airport","scheduled":true,"timezone":"Asia/Qatar"}
 {"city_id":"dibrugarh","country_code":"IN","iata":"DIB","lat":27.4839000702,"lon":95.0168991089,"name":"Dibrugarh Airport","scheduled":true,"timezone":"Asia/Kolkata"}
 {"city_id":"antsiranana","country_code":"MG","iata":"DIE","lat":-12.3494,"lon":49.291698,"name":"Arrachart Airport","scheduled":true,"timezone":"Indian/Antananarivo"}
 {"city_id":"shangri-la","country_code":"CN","iata":"DIG","lat":27.7936,"lon":99.6772,"name":"Diqing Shangri-La Airport","scheduled":true,"timezone":"Asia/Shanghai"}
@@ -756,7 +754,7 @@
 {"city_id":"chitato","country_code":"AO","iata":"DUE","lat":-7.400889873504639,"lon":20.818500518798828,"name":"Dundo Airport","scheduled":true,"timezone":"Africa/Luanda"}
 {"city_id":"dubois","country_code":"US","iata":"DUJ","lat":41.17829895,"lon":-78.8986969,"name":"DuBois Regional Airport","scheduled":true,"timezone":"America/New_York"}
 {"city_id":"dumai","country_code":"ID","iata":"DUM","lat":1.609026,"lon":101.433493,"name":"Pinang Kampai Airport","scheduled":true,"timezone":"Asia/Jakarta"}
-{"city_id":"durban","country_code":"ZA","iata":"DUR","lat":-29.6144444444,"lon":31.1197222222,"name":"King Shaka International Airport","scheduled":true,"timezone":"Africa/Johannesburg"}
+{"city_id":"durban","country_code":"ZA","iata":"DUR","lat":-29.613381,"lon":31.117942,"name":"King Shaka International Airport","scheduled":true,"timezone":"Africa/Johannesburg"}
 {"city_id":"koeln","country_code":"DE","iata":"DUS","lat":51.289501,"lon":6.76678,"name":"Düsseldorf Airport","scheduled":true,"timezone":"Europe/Berlin"}
 {"city_id":"devils-lake","country_code":"US","iata":"DVL","lat":48.115454,"lon":-98.908796,"name":"Devils Lake Regional Airport","scheduled":true,"timezone":"America/Chicago"}
 {"city_id":"davao","country_code":"PH","iata":"DVO","lat":7.12552,"lon":125.646004,"name":"Francisco Bangoy International Airport","scheduled":true,"timezone":"Asia/Manila"}
@@ -935,7 +933,7 @@
 {"city_id":"guangzhou","country_code":"CN","iata":"FUO","lat":23.0825,"lon":113.070833,"name":"Foshan Shadi Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"fort-wayne","country_code":"US","iata":"FWA","lat":40.978896,"lon":-85.194465,"name":"Fort Wayne International Airport","scheduled":true,"timezone":"America/Indiana/Indianapolis"}
 {"city_id":"fuyuan","country_code":"CN","iata":"FYJ","lat":48.197219,"lon":134.36298,"name":"Fuyuan Dongji Airport","scheduled":true,"timezone":"Asia/Shanghai"}
-{"city_id":"fuyun","country_code":"CN","iata":"FYN","lat":46.804169,"lon":89.512006,"name":"Fuyun Koktokay Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"fuyun","country_code":"CN","iata":"FYN","lat":46.804169,"lon":89.512006,"name":"Fuyun Koktokay Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"higashine","country_code":"JP","iata":"GAJ","lat":38.4119,"lon":140.371002,"name":"Yamagata Airport","scheduled":true,"timezone":"Asia/Tokyo"}
 {"city_id":"hithadhoo","country_code":"MV","iata":"GAN","lat":-0.692975,"lon":73.152627,"name":"Gan International Airport","scheduled":true,"timezone":"Indian/Maldives"}
 {"city_id":"gao","country_code":"ML","iata":"GAQ","lat":16.248466,"lon":-0.005389,"name":"Gao International Airport","scheduled":true,"timezone":"Africa/Bamako"}
@@ -1103,7 +1101,7 @@
 {"city_id":"heihe","country_code":"CN","iata":"HEK","lat":50.171621,"lon":127.308884,"name":"Heihe Aihui Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"helsinki","country_code":"FI","iata":"HEL","lat":60.318363,"lon":24.963341,"name":"Helsinki Vantaa Airport","scheduled":true,"timezone":"Europe/Helsinki"}
 {"city_id":"irakleion","country_code":"GR","iata":"HER","lat":35.339699,"lon":25.1803,"name":"Heraklion International Nikos Kazantzakis Airport","scheduled":true,"timezone":"Europe/Athens"}
-{"city_id":"hohhot","country_code":"CN","iata":"HET","lat":40.849658,"lon":111.824598,"name":"Hohhot Baita International Airport","scheduled":true,"timezone":"Asia/Shanghai"}
+{"city_id":"hohhot","country_code":"CN","iata":"HET","lat":40.479722,"lon":111.573056,"name":"Hohhot Shengle International Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"haifa","country_code":"IL","iata":"HFA","lat":32.810219,"lon":35.043719,"name":"Uri Michaeli Haifa International Airport","scheduled":true,"timezone":"Asia/Jerusalem"}
 {"city_id":"hefei","country_code":"CN","iata":"HFE","lat":31.98779,"lon":116.9769,"name":"Hefei Xinqiao International Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"filipstad","country_code":"SE","iata":"HFS","lat":60.0201,"lon":13.5789,"name":"Hagfors Airport","scheduled":true,"timezone":"Europe/Stockholm"}
@@ -1129,7 +1127,7 @@
 {"city_id":"chinju","country_code":"KR","iata":"HIN","lat":35.088591,"lon":128.071747,"name":"Sacheon Airport / Sacheon Air Base","scheduled":true,"timezone":"Asia/Seoul"}
 {"city_id":"honiara","country_code":"SB","iata":"HIR","lat":-9.428,"lon":160.054993,"name":"Honiara International Airport","scheduled":true,"timezone":"Pacific/Guadalcanal"}
 {"city_id":"cannonvale","country_code":"AU","iata":"HIS","lat":-20.059999465942383,"lon":148.88099670410156,"name":"Hayman Island Resort Seaplane Base","scheduled":true,"timezone":"Australia/Brisbane"}
-{"city_id":"xinyuan","country_code":"CN","iata":"HJB","lat":42.976395,"lon":83.995543,"name":"Hejing Bayinbuluke Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"xinyuan","country_code":"CN","iata":"HJB","lat":42.976395,"lon":83.995543,"name":"Hejing Bayinbuluke Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"huaihua","country_code":"CN","iata":"HJJ","lat":27.443087,"lon":109.704666,"name":"Huaihua Zhijiang Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"chhatarpur","country_code":"IN","iata":"HJR","lat":24.8172,"lon":79.918602,"name":"Khajuraho Airport","scheduled":true,"timezone":"Asia/Kolkata"}
 {"city_id":"hakodate","country_code":"JP","iata":"HKD","lat":41.77,"lon":140.822006,"name":"Hakodate Airport","scheduled":true,"timezone":"Asia/Tokyo"}
@@ -1146,7 +1144,7 @@
 {"city_id":"khanty-mansiysk","country_code":"RU","iata":"HMA","lat":61.0285,"lon":69.086098,"name":"Khanty Mansiysk Airport","scheduled":true,"timezone":"Asia/Yekaterinburg"}
 {"city_id":"sohag","country_code":"EG","iata":"HMB","lat":26.342515,"lon":31.743017,"name":"Suhaj International Airport","scheduled":true,"timezone":"Africa/Cairo"}
 {"city_id":"hassi-messaoud","country_code":"DZ","iata":"HME","lat":31.673,"lon":6.14044,"name":"Hassi Messaoud-Oued Irara Krim Belkacem Airport","scheduled":true,"timezone":"Africa/Algiers"}
-{"city_id":"hami","country_code":"CN","iata":"HMI","lat":42.8414,"lon":93.669197,"name":"Hami Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"hami","country_code":"CN","iata":"HMI","lat":42.8414,"lon":93.669197,"name":"Hami Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"hermosillo","country_code":"MX","iata":"HMO","lat":29.092811,"lon":-111.053015,"name":"General Ignacio L. Pesqueira International Airport","scheduled":true,"timezone":"America/Hermosillo"}
 {"city_id":"muara-teweh","country_code":"ID","iata":"HMS","lat":-1.02581,"lon":114.92881,"name":"Haji Muhammad Sidik Airport","scheduled":true,"timezone":"Asia/Pontianak"}
 {"city_id":"hanamaki","country_code":"JP","iata":"HNA","lat":39.4286,"lon":141.134995,"name":"Iwate Hanamaki Airport","scheduled":true,"timezone":"Asia/Tokyo"}
@@ -1167,7 +1165,7 @@
 {"city_id":"songbai","country_code":"CN","iata":"HPG","lat":31.626,"lon":110.34,"name":"Shennongjia Hongping Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"haiphong","country_code":"VN","iata":"HPH","lat":20.817428,"lon":106.724315,"name":"Cat Bi International Airport","scheduled":true,"timezone":"Asia/Bangkok"}
 {"city_id":"white-plains","country_code":"US","iata":"HPN","lat":41.06700134277344,"lon":-73.70760345458984,"name":"Westchester County Airport","scheduled":true,"timezone":"America/New_York"}
-{"city_id":"tashqorghan","country_code":"CN","iata":"HQL","lat":37.661333,"lon":75.288877,"name":"Tashikuergan Hongqilafu Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"tashqorghan","country_code":"CN","iata":"HQL","lat":37.661333,"lon":75.288877,"name":"Tashikuergan Hongqilafu Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"anyang","country_code":"CN","iata":"HQQ","lat":35.870833,"lon":114.461944,"name":"Anyang Hongqiqu Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"harbin","country_code":"CN","iata":"HRB","lat":45.623402,"lon":126.25,"name":"Harbin Taiping International Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"harare","country_code":"ZW","iata":"HRE","lat":-17.931801,"lon":31.0928,"name":"Robert Gabriel Mugabe International Airport","scheduled":true,"timezone":"Africa/Harare"}
@@ -1185,7 +1183,7 @@
 {"city_id":"huntsville","country_code":"US","iata":"HSV","lat":34.636244,"lon":-86.774378,"name":"Huntsville International Airport","scheduled":true,"timezone":"America/Chicago"}
 {"city_id":"chita","country_code":"RU","iata":"HTA","lat":52.024841,"lon":113.305839,"name":"Chita-Kadala International Airport","scheduled":true,"timezone":"Asia/Chita"}
 {"city_id":"cannonvale","country_code":"AU","iata":"HTI","lat":-20.3581008911,"lon":148.95199585,"name":"Hamilton Island Airport","scheduled":true,"timezone":"Australia/Brisbane"}
-{"city_id":"gujangbagh","country_code":"CN","iata":"HTN","lat":37.03850173950195,"lon":79.86489868164062,"name":"Hotan Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"gujangbagh","country_code":"CN","iata":"HTN","lat":37.03850173950195,"lon":79.86489868164062,"name":"Hotan Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"huntington","country_code":"US","iata":"HTS","lat":38.366699,"lon":-82.557999,"name":"Tri-State Airport / Milton J. Ferguson Field","scheduled":true,"timezone":"America/New_York"}
 {"city_id":"huatugou","country_code":"CN","iata":"HTT","lat":38.201645,"lon":90.837843,"name":"Huatugou Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"antakya","country_code":"TR","iata":"HTY","lat":36.36079,"lon":36.285589,"name":"Hatay Airport","scheduled":true,"timezone":"Europe/Istanbul"}
@@ -1261,7 +1259,7 @@
 {"city_id":"inhambane","country_code":"MZ","iata":"INH","lat":-23.8764,"lon":35.408501,"name":"Inhambane Airport","scheduled":true,"timezone":"Africa/Maputo"}
 {"city_id":"nis","country_code":"RS","iata":"INI","lat":43.336538,"lon":21.856242,"name":"Niš Constantine the Great Airport","scheduled":true,"timezone":"Europe/Belgrade"}
 {"city_id":"international-falls","country_code":"US","iata":"INL","lat":48.566200256347656,"lon":-93.4030990600586,"name":"Falls International Airport","scheduled":true,"timezone":"America/Chicago"}
-{"city_id":"innsbruck","country_code":"AT","iata":"INN","lat":47.260201,"lon":11.344,"name":"Innsbruck Airport","scheduled":true,"timezone":"Europe/Vienna"}
+{"city_id":"innsbruck","country_code":"AT","iata":"INN","lat":47.260278,"lon":11.343889,"name":"Innsbruck Airport","scheduled":true,"timezone":"Europe/Vienna"}
 {"city_id":"inongo","country_code":"CD","iata":"INO","lat":-1.94722,"lon":18.285801,"name":"Inongo Airport","scheduled":true,"timezone":"Africa/Kinshasa"}
 {"city_id":"galway","country_code":"IE","iata":"INQ","lat":53.064701,"lon":-9.5109,"name":"Inisheer Aerodrome","scheduled":true,"timezone":"Europe/Dublin"}
 {"city_id":"yaren","country_code":"NR","iata":"INU","lat":-0.547893,"lon":166.919525,"name":"Nauru International Airport","scheduled":true,"timezone":"Pacific/Nauru"}
@@ -1429,7 +1427,7 @@
 {"city_id":"kabul","country_code":"AF","iata":"KBL","lat":34.565899,"lon":69.212303,"name":"Kabul International Airport","scheduled":true,"timezone":"Asia/Kabul"}
 {"city_id":"kota-bharu","country_code":"MY","iata":"KBR","lat":6.1668500900268555,"lon":102.29299926757812,"name":"Sultan Ismail Petra Airport","scheduled":true,"timezone":"Asia/Kuala_Lumpur"}
 {"city_id":"krabi","country_code":"TH","iata":"KBV","lat":8.095591,"lon":98.988955,"name":"Krabi International Airport","scheduled":true,"timezone":"Asia/Bangkok"}
-{"city_id":"xincheng","country_code":"CN","iata":"KCA","lat":41.677856,"lon":82.872917,"name":"Kuqa Qiuci Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"xincheng","country_code":"CN","iata":"KCA","lat":41.677856,"lon":82.872917,"name":"Kuqa Qiuci Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"kuching","country_code":"MY","iata":"KCH","lat":1.487364,"lon":110.352859,"name":"Kuching International Airport","scheduled":true,"timezone":"Asia/Kuching"}
 {"city_id":"kahramanmaras","country_code":"TR","iata":"KCM","lat":37.5388259888,"lon":36.9535217285,"name":"Kahramanmaraş Airport","scheduled":true,"timezone":"Europe/Istanbul"}
 {"city_id":"galle","country_code":"LK","iata":"KCT","lat":5.993680000305176,"lon":80.32029724121094,"name":"Koggala Airport","scheduled":true,"timezone":"Asia/Colombo"}
@@ -1462,7 +1460,7 @@
 {"city_id":"kos","country_code":"GR","iata":"KGS","lat":36.794523,"lon":27.09115,"name":"Kos International Airport \"Ippokratis\"","scheduled":true,"timezone":"Europe/Athens"}
 {"city_id":"kangding","country_code":"CN","iata":"KGT","lat":30.142464,"lon":101.73872,"name":"Kangding Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"khorramabad","country_code":"IR","iata":"KHD","lat":33.43539810180664,"lon":48.282901763916016,"name":"Khoram Abad Airport","scheduled":true,"timezone":"Asia/Tehran"}
-{"city_id":"kashgar","country_code":"CN","iata":"KHG","lat":39.542273,"lon":76.02023,"name":"Kashgar Laining International Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"kashgar","country_code":"CN","iata":"KHG","lat":39.542273,"lon":76.02023,"name":"Kashgar Laining International Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"kaohsiung","country_code":"TW","iata":"KHH","lat":22.577101,"lon":120.349998,"name":"Kaohsiung International Airport","scheduled":true,"timezone":"Asia/Taipei"}
 {"city_id":"karachi","country_code":"PK","iata":"KHI","lat":24.9065,"lon":67.160797,"name":"Jinnah International Airport","scheduled":true,"timezone":"Asia/Karachi"}
 {"city_id":"khark","country_code":"IR","iata":"KHK","lat":29.260503,"lon":50.322193,"name":"Khark Airport","scheduled":true,"timezone":"Asia/Tehran"}
@@ -1538,7 +1536,7 @@
 {"city_id":"kirundo","country_code":"BI","iata":"KRE","lat":-2.544772,"lon":30.094575,"name":"Kirundo Airport","scheduled":true,"timezone":"Africa/Bujumbura"}
 {"city_id":"haernoesand","country_code":"SE","iata":"KRF","lat":63.048599,"lon":17.7689,"name":"Kramfors-Sollefteå Höga Kusten Airport","scheduled":true,"timezone":"Europe/Stockholm"}
 {"city_id":"krakow","country_code":"PL","iata":"KRK","lat":50.077702,"lon":19.7848,"name":"Kraków John Paul II International Airport","scheduled":true,"timezone":"Europe/Warsaw"}
-{"city_id":"korla","country_code":"CN","iata":"KRL","lat":41.614979,"lon":86.140817,"name":"Korla Licheng Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"korla","country_code":"CN","iata":"KRL","lat":41.614979,"lon":86.140817,"name":"Korla Licheng Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"kiruna","country_code":"SE","iata":"KRN","lat":67.821999,"lon":20.3368,"name":"Kiruna Airport","scheduled":true,"timezone":"Europe/Stockholm"}
 {"city_id":"kurgan","country_code":"RU","iata":"KRO","lat":55.4753,"lon":65.415604,"name":"Kurgan Airport","scheduled":true,"timezone":"Asia/Yekaterinburg"}
 {"city_id":"herning","country_code":"DK","iata":"KRP","lat":56.297139,"lon":9.104311,"name":"Midtjyllands Airport / Air Base Karup","scheduled":true,"timezone":"Europe/Copenhagen"}
@@ -1546,7 +1544,7 @@
 {"city_id":"kristiansand","country_code":"NO","iata":"KRS","lat":58.204201,"lon":8.08537,"name":"Kristiansand Airport","scheduled":true,"timezone":"Europe/Oslo"}
 {"city_id":"khartoum","country_code":"SD","iata":"KRT","lat":15.5895,"lon":32.5532,"name":"Khartoum International Airport","scheduled":true,"timezone":"Africa/Khartoum"}
 {"city_id":"tuerkmenbasy","country_code":"TM","iata":"KRW","lat":40.062833,"lon":53.005085,"name":"Turkmenbaşy International Airport","scheduled":true,"timezone":"Asia/Ashgabat"}
-{"city_id":"karamay","country_code":"CN","iata":"KRY","lat":45.46655,"lon":84.9527,"name":"Karamay Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"karamay","country_code":"CN","iata":"KRY","lat":45.46655,"lon":84.9527,"name":"Karamay Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"tofol","country_code":"FM","iata":"KSA","lat":5.35698,"lon":162.957993,"name":"Kosrae International Airport","scheduled":true,"timezone":"Pacific/Kosrae"}
 {"city_id":"kosice","country_code":"SK","iata":"KSC","lat":48.663101,"lon":21.2411,"name":"Košice International Airport","scheduled":true,"timezone":"Europe/Bratislava"}
 {"city_id":"karlstad","country_code":"SE","iata":"KSD","lat":59.444698,"lon":13.3374,"name":"Karlstad Airport","scheduled":true,"timezone":"Europe/Stockholm"}
@@ -1608,7 +1606,6 @@
 {"city_id":"kazan","country_code":"RU","iata":"KZN","lat":55.606201,"lon":49.278702,"name":"Kazan International Airport","scheduled":true,"timezone":"Europe/Moscow"}
 {"city_id":"kyzylorda","country_code":"KZ","iata":"KZO","lat":44.706902,"lon":65.592499,"name":"Korkyt Ata International Airport","scheduled":true,"timezone":"Asia/Qyzylorda"}
 {"city_id":"kuetahya","country_code":"TR","iata":"KZR","lat":39.111107,"lon":30.130405,"name":"Zafer Airport","scheduled":true,"timezone":"Europe/Istanbul"}
-{"city_id":"luanda","country_code":"AO","iata":"LAD","lat":-8.85837,"lon":13.2312,"name":"Quatro de Fevereiro International Airport","scheduled":true,"timezone":"Africa/Luanda"}
 {"city_id":"lae","country_code":"PG","iata":"LAE","lat":-6.567995,"lon":146.726544,"name":"Nadzab Tomodachi International Airport","scheduled":true,"timezone":"Pacific/Port_Moresby"}
 {"city_id":"west-lafayette","country_code":"US","iata":"LAF","lat":40.412875,"lon":-86.939363,"name":"Purdue University Airport","scheduled":true,"timezone":"America/Indiana/Indianapolis"}
 {"city_id":"lages","country_code":"BR","iata":"LAJ","lat":-27.782101,"lon":-50.281502,"name":"Lages Airport","scheduled":true,"timezone":"America/Sao_Paulo"}
@@ -1804,7 +1801,7 @@
 {"city_id":"maracaibo","country_code":"VE","iata":"MAR","lat":10.557542,"lon":-71.729307,"name":"La Chinita International Airport","scheduled":true,"timezone":"America/Caracas"}
 {"city_id":"lorengau","country_code":"PG","iata":"MAS","lat":-2.06189,"lon":147.423996,"name":"Momote Airport","scheduled":true,"timezone":"Pacific/Port_Moresby"}
 {"city_id":"mombasa","country_code":"KE","iata":"MBA","lat":-4.03483,"lon":39.5942,"name":"Moi International Airport","scheduled":true,"timezone":"Africa/Nairobi"}
-{"city_id":"mafikeng","country_code":"ZA","iata":"MBD","lat":-25.798400878900004,"lon":25.548000335699996,"name":"Mmabatho International Airport","scheduled":true,"timezone":"Africa/Johannesburg"}
+{"city_id":"mafikeng","country_code":"ZA","iata":"MBD","lat":-25.798401,"lon":25.548,"name":"George Dick Montshioa Airport","scheduled":true,"timezone":"Africa/Johannesburg"}
 {"city_id":"mombetsu","country_code":"JP","iata":"MBE","lat":44.303901672399995,"lon":143.404006958,"name":"Monbetsu Airport","scheduled":true,"timezone":"Asia/Tokyo"}
 {"city_id":"mbeya","country_code":"TZ","iata":"MBI","lat":-8.919942,"lon":33.273981,"name":"Songwe Airport","scheduled":true,"timezone":"Africa/Dar_es_Salaam"}
 {"city_id":"montego-bay","country_code":"JM","iata":"MBJ","lat":18.50342,"lon":-77.91323,"name":"Sangster International Airport","scheduled":true,"timezone":"America/Jamaica"}
@@ -1812,7 +1809,7 @@
 {"city_id":"freeland","country_code":"US","iata":"MBS","lat":43.533181,"lon":-84.083104,"name":"MBS International Airport","scheduled":true,"timezone":"America/Detroit"}
 {"city_id":"masbate","country_code":"PH","iata":"MBT","lat":12.369682,"lon":123.630095,"name":"Moises R. Espinosa Airport","scheduled":true,"timezone":"Asia/Manila"}
 {"city_id":"melbourne","country_code":"AU","iata":"MBW","lat":-37.977765,"lon":145.099799,"name":"Melbourne Moorabbin Airport","scheduled":true,"timezone":"Australia/Melbourne"}
-{"city_id":"maribor","country_code":"SI","iata":"MBX","lat":46.4799,"lon":15.6861,"name":"Maribor Edvard Rusjan Airport","scheduled":true,"timezone":"Europe/Ljubljana"}
+{"city_id":"maribor","country_code":"SI","iata":"MBX","lat":46.479861,"lon":15.686131,"name":"Maribor Edvard Rusjan Airport","scheduled":true,"timezone":"Europe/Ljubljana"}
 {"city_id":"merced","country_code":"US","iata":"MCE","lat":37.284698,"lon":-120.514,"name":"Merced Regional Macready Field","scheduled":true,"timezone":"America/Los_Angeles"}
 {"city_id":"kansas-city","country_code":"US","iata":"MCI","lat":39.301699,"lon":-94.713893,"name":"Kansas City International Airport","scheduled":true,"timezone":"America/Chicago"}
 {"city_id":"mccook","country_code":"US","iata":"MCK","lat":40.207787,"lon":-100.592794,"name":"McCook Ben Nelson Regional Airport","scheduled":true,"timezone":"America/Chicago"}
@@ -2072,7 +2069,7 @@
 {"city_id":"nuevo-laredo","country_code":"MX","iata":"NLD","lat":27.443899,"lon":-99.570503,"name":"Quetzalcóatl International Airport","scheduled":true,"timezone":"America/Matamoros"}
 {"city_id":"daxing-cn","country_code":"CN","iata":"NLH","lat":27.5403,"lon":100.7593,"name":"Ninglang Luguhu Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"nikolayevsk-on-amure","country_code":"RU","iata":"NLI","lat":53.154999,"lon":140.649994,"name":"Nikolayevsk-na-Amure Airport","scheduled":true,"timezone":"Asia/Vladivostok"}
-{"city_id":"xinyuan","country_code":"CN","iata":"NLT","lat":43.4318,"lon":83.3786,"name":"Xinyuan Nalati Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"xinyuan","country_code":"CN","iata":"NLT","lat":43.4318,"lon":83.3786,"name":"Xinyuan Nalati Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"mexico-city","country_code":"MX","iata":"NLU","lat":19.743824,"lon":-99.01507,"name":"Felipe Ángeles International Airport","scheduled":true,"timezone":"America/Mexico_City"}
 {"city_id":"namangan","country_code":"UZ","iata":"NMA","lat":40.984622,"lon":71.5578,"name":"Namangan International Airport","scheduled":true,"timezone":"Asia/Tashkent"}
 {"city_id":"naifaru","country_code":"MV","iata":"NMF","lat":5.817407,"lon":73.468404,"name":"Maafaru International Airport","scheduled":true,"timezone":"Indian/Maldives"}
@@ -2097,7 +2094,7 @@
 {"city_id":"newport-us","country_code":"US","iata":"NPT","lat":41.532207,"lon":-71.281039,"name":"Newport State Airport","scheduled":true,"timezone":"America/New_York"}
 {"city_id":"neuquen","country_code":"AR","iata":"NQN","lat":-38.949001,"lon":-68.155701,"name":"Presidente Perón International Airport","scheduled":true,"timezone":"America/Argentina/Salta"}
 {"city_id":"bahia-solano","country_code":"CO","iata":"NQU","lat":5.710348,"lon":-77.261868,"name":"Reyes Murillo Airport","scheduled":true,"timezone":"America/Bogota"}
-{"city_id":"newquay","country_code":"GB","iata":"NQY","lat":50.440601,"lon":-4.99541,"name":"Cornwall Airport Newquay","scheduled":true,"timezone":"Europe/London"}
+{"city_id":"redruth","country_code":"GB","iata":"NQY","lat":50.440601,"lon":-4.99541,"name":"Cornwall Airport Newquay","scheduled":true,"timezone":"Europe/London"}
 {"city_id":"astana","country_code":"KZ","iata":"NQZ","lat":51.027035,"lon":71.467094,"name":"Nursultan Nazarbayev International Airport","scheduled":true,"timezone":"Asia/Almaty"}
 {"city_id":"leeton","country_code":"AU","iata":"NRA","lat":-34.7022018433,"lon":146.511993408,"name":"Narrandera Airport","scheduled":true,"timezone":"Australia/Sydney"}
 {"city_id":"norderney","country_code":"DE","iata":"NRD","lat":53.706944,"lon":7.23,"name":"Norderney Airport","scheduled":true,"timezone":"Europe/Berlin"}
@@ -2439,7 +2436,7 @@
 {"city_id":"warri","country_code":"NG","iata":"QRW","lat":5.59821,"lon":5.8187,"name":"Warri Airport","scheduled":true,"timezone":"Africa/Lagos"}
 {"city_id":"setif","country_code":"DZ","iata":"QSF","lat":36.178488,"lon":5.329909,"name":"Ain Arnat Airport","scheduled":true,"timezone":"Africa/Algiers"}
 {"city_id":"salerno","country_code":"IT","iata":"QSR","lat":40.620399,"lon":14.9113,"name":"Salerno Costa d'Amalfi Airport","scheduled":true,"timezone":"Europe/Rome"}
-{"city_id":"shache","country_code":"CN","iata":"QSZ","lat":38.24542,"lon":77.056149,"name":"Shache Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"shache","country_code":"CN","iata":"QSZ","lat":38.24542,"lon":77.056149,"name":"Shache Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"uyo","country_code":"NG","iata":"QUO","lat":4.8725,"lon":8.093,"name":"Akwa Ibom International Airport","scheduled":true,"timezone":"Africa/Lagos"}
 {"city_id":"kokopo","country_code":"PG","iata":"RAB","lat":-4.34046,"lon":152.380005,"name":"Tokua Airport","scheduled":true,"timezone":"Pacific/Port_Moresby"}
 {"city_id":"arar","country_code":"SA","iata":"RAE","lat":30.906600952148438,"lon":41.13819885253906,"name":"Arar Domestic Airport","scheduled":true,"timezone":"Asia/Riyadh"}
@@ -2530,7 +2527,7 @@
 {"city_id":"rotorua","country_code":"NZ","iata":"ROT","lat":-38.1092,"lon":176.317001,"name":"Rotorua Regional Airport","scheduled":true,"timezone":"Pacific/Auckland"}
 {"city_id":"roswell-us","country_code":"US","iata":"ROW","lat":33.301601,"lon":-104.530998,"name":"Roswell Air Center Airport","scheduled":true,"timezone":"America/Denver"}
 {"city_id":"raipur","country_code":"IN","iata":"RPR","lat":21.180401,"lon":81.7388,"name":"Swami Vivekananda Airport","scheduled":true,"timezone":"Asia/Kolkata"}
-{"city_id":"ruoqiang","country_code":"CN","iata":"RQA","lat":38.974722,"lon":88.008333,"name":"Ruoqiang Loulan Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"ruoqiang","country_code":"CN","iata":"RQA","lat":38.974722,"lon":88.008333,"name":"Ruoqiang Loulan Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"port-mathurin","country_code":"MU","iata":"RRG","lat":-19.757668,"lon":63.36103,"name":"Sir Charles Gaetan Duval Airport","scheduled":true,"timezone":"Indian/Mauritius"}
 {"city_id":"roros","country_code":"NO","iata":"RRS","lat":62.578399658203,"lon":11.342300415039,"name":"Røros Airport","scheduled":true,"timezone":"Europe/Oslo"}
 {"city_id":"santa-rosa-ar","country_code":"AR","iata":"RSA","lat":-36.588299,"lon":-64.275703,"name":"Santa Rosa Airport","scheduled":true,"timezone":"America/Argentina/Salta"}
@@ -2580,7 +2577,7 @@
 {"city_id":"sibiu","country_code":"RO","iata":"SBZ","lat":45.785841,"lon":24.086666,"name":"Sibiu International Airport","scheduled":true,"timezone":"Europe/Bucharest"}
 {"city_id":"state-college","country_code":"US","iata":"SCE","lat":40.849374,"lon":-77.84852,"name":"State College Regional Airport","scheduled":true,"timezone":"America/New_York"}
 {"city_id":"stockton","country_code":"US","iata":"SCK","lat":37.893279,"lon":-121.238079,"name":"Stockton Metropolitan Airport","scheduled":true,"timezone":"America/Los_Angeles"}
-{"city_id":"santiago","country_code":"CL","iata":"SCL","lat":-33.393001556396484,"lon":-70.78579711914062,"name":"Comodoro Arturo Merino Benítez International Airport","scheduled":true,"timezone":"America/Santiago"}
+{"city_id":"santiago","country_code":"CL","iata":"SCL","lat":-33.390252,"lon":-70.794697,"name":"Comodoro Arturo Merino Benítez International Airport","scheduled":true,"timezone":"America/Santiago"}
 {"city_id":"saarbruecken","country_code":"DE","iata":"SCN","lat":49.214545,"lon":7.109735,"name":"Saarbrücken Airport","scheduled":true,"timezone":"Europe/Berlin"}
 {"city_id":"aktau","country_code":"KZ","iata":"SCO","lat":43.860093,"lon":51.09086,"name":"Aktau International Airport","scheduled":true,"timezone":"Asia/Aqtau"}
 {"city_id":"santiago-de-compostela","country_code":"ES","iata":"SCQ","lat":42.896301,"lon":-8.41514,"name":"Santiago-Rosalía de Castro Airport","scheduled":true,"timezone":"Europe/Madrid"}
@@ -2628,7 +2625,7 @@
 {"city_id":"inda-silase","country_code":"ET","iata":"SHC","lat":14.075699,"lon":38.273592,"name":"Shire Inda Selassie Airport","scheduled":true,"timezone":"Africa/Addis_Ababa"}
 {"city_id":"harrisonburg","country_code":"US","iata":"SHD","lat":38.263802,"lon":-78.8964,"name":"Shenandoah Valley Regional Airport","scheduled":true,"timezone":"America/New_York"}
 {"city_id":"shenyang","country_code":"CN","iata":"SHE","lat":41.6398,"lon":123.483668,"name":"Shenyang Taoxian International Airport","scheduled":true,"timezone":"Asia/Shanghai"}
-{"city_id":"shihezi","country_code":"CN","iata":"SHF","lat":44.2421,"lon":85.8905,"name":"Shihezi Huayuan Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"shihezi","country_code":"CN","iata":"SHF","lat":44.2421,"lon":85.8905,"name":"Shihezi Huayuan Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"miyakojima","country_code":"JP","iata":"SHI","lat":24.8267,"lon":125.144997,"name":"Shimojishima Airport","scheduled":true,"timezone":"Asia/Tokyo"}
 {"city_id":"sharjah","country_code":"AE","iata":"SHJ","lat":25.3286,"lon":55.5172,"name":"Sharjah International Airport","scheduled":true,"timezone":"Asia/Dubai"}
 {"city_id":"shillong","country_code":"IN","iata":"SHL","lat":25.70359992980957,"lon":91.97869873046875,"name":"Shillong Airport","scheduled":true,"timezone":"Asia/Kolkata"}
@@ -2686,7 +2683,7 @@
 {"city_id":"vila-franca-do-campo","country_code":"PT","iata":"SMA","lat":36.97140121459961,"lon":-25.17060089111328,"name":"Santa Maria Airport","scheduled":true,"timezone":"Atlantic/Azores"}
 {"city_id":"sacramento","country_code":"US","iata":"SMF","lat":38.6954,"lon":-121.591003,"name":"Sacramento International Airport","scheduled":true,"timezone":"America/Los_Angeles"}
 {"city_id":"neon-karlovasion","country_code":"GR","iata":"SMI","lat":37.689999,"lon":26.911699,"name":"Samos Airport","scheduled":true,"timezone":"Europe/Athens"}
-{"city_id":"port-nelson","country_code":"BS","iata":"SML","lat":23.582317,"lon":-75.268621,"name":"Stella Maris Airport","scheduled":true,"timezone":"America/Nassau"}
+{"city_id":"port-nelson","country_code":"BS","iata":"SML","lat":23.58303,"lon":-75.268873,"name":"Stella Maris Airport","scheduled":true,"timezone":"America/Nassau"}
 {"city_id":"sampit","country_code":"ID","iata":"SMQ","lat":-2.499198,"lon":112.974987,"name":"Sampit (H.Asan) Airport","scheduled":true,"timezone":"Asia/Pontianak"}
 {"city_id":"santa-marta","country_code":"CO","iata":"SMR","lat":11.1196,"lon":-74.2306,"name":"Simón Bolívar International Airport","scheduled":true,"timezone":"America/Bogota"}
 {"city_id":"soanierana-ivongo","country_code":"MG","iata":"SMS","lat":-17.093901,"lon":49.8158,"name":"Sainte Marie Airport","scheduled":true,"timezone":"Indian/Antananarivo"}
@@ -2830,7 +2827,7 @@
 {"city_id":"tabatinga","country_code":"BR","iata":"TBT","lat":-4.25567,"lon":-69.935799,"name":"Tabatinga International Airport","scheduled":true,"timezone":"America/Manaus"}
 {"city_id":"nukualofa","country_code":"TO","iata":"TBU","lat":-21.241438,"lon":-175.149164,"name":"Fua'amotu International Airport","scheduled":true,"timezone":"Pacific/Tongatapu"}
 {"city_id":"tabriz","country_code":"IR","iata":"TBZ","lat":38.1339,"lon":46.235001,"name":"Tabriz International Airport","scheduled":true,"timezone":"Asia/Tehran"}
-{"city_id":"coopers-town","country_code":"BS","iata":"TCB","lat":26.745300293,"lon":-77.3912963867,"name":"Treasure Cay Airport","scheduled":true,"timezone":"America/Nassau"}
+{"city_id":"coopers-town","country_code":"BS","iata":"TCB","lat":26.7453,"lon":-77.391296,"name":"Treasure Cay Airport","scheduled":true,"timezone":"America/Nassau"}
 {"city_id":"tacheng","country_code":"CN","iata":"TCG","lat":46.672501,"lon":83.340797,"name":"Tacheng Qianquan Airport","scheduled":true,"timezone":"Asia/Urumqi"}
 {"city_id":"tumaco","country_code":"CO","iata":"TCO","lat":1.81442,"lon":-78.7492,"name":"La Florida Airport","scheduled":true,"timezone":"America/Bogota"}
 {"city_id":"tacna","country_code":"PE","iata":"TCQ","lat":-18.053300857500002,"lon":-70.2758026123,"name":"Coronel FAP Carlos Ciriani Santa Rosa International Airport","scheduled":true,"timezone":"America/Lima"}
@@ -2905,7 +2902,7 @@
 {"city_id":"tallinn","country_code":"EE","iata":"TLL","lat":59.413246,"lon":24.83264,"name":"Lennart Meri Tallinn Airport","scheduled":true,"timezone":"Europe/Tallinn"}
 {"city_id":"tlemcen","country_code":"DZ","iata":"TLM","lat":35.012732,"lon":-1.457117,"name":"Zenata – Messali El Hadj Airport","scheduled":true,"timezone":"Africa/Algiers"}
 {"city_id":"toulon","country_code":"FR","iata":"TLN","lat":43.097301,"lon":6.14603,"name":"Toulon-Hyères Airport","scheduled":true,"timezone":"Europe/Paris"}
-{"city_id":"turpan","country_code":"CN","iata":"TLQ","lat":43.0308,"lon":89.0987,"name":"Turpan Jiaohe Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"turpan","country_code":"CN","iata":"TLQ","lat":43.0308,"lon":89.0987,"name":"Turpan Jiaohe Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"toulouse","country_code":"FR","iata":"TLS","lat":43.629101,"lon":1.36382,"name":"Toulouse-Blagnac Airport","scheduled":true,"timezone":"Europe/Paris"}
 {"city_id":"bethel-us","country_code":"US","iata":"TLT","lat":61.086973,"lon":-160.922842,"name":"Tuluksak Airport","scheduled":true,"timezone":"America/Anchorage"}
 {"city_id":"santiago-de-tolu","country_code":"CO","iata":"TLU","lat":9.50945,"lon":-75.5854,"name":"Golfo de Morrosquillo Airport","scheduled":true,"timezone":"America/Bogota"}
@@ -3001,7 +2998,7 @@
 {"city_id":"tashkent","country_code":"UZ","iata":"TVT","lat":41.312889,"lon":69.395535,"name":"Tashkent-Khumo International Airport","scheduled":true,"timezone":"Asia/Tashkent"}
 {"city_id":"savusavu","country_code":"FJ","iata":"TVU","lat":-16.690599,"lon":-179.876999,"name":"Matei Airport","scheduled":true,"timezone":"Pacific/Fiji"}
 {"city_id":"dawei","country_code":"MM","iata":"TVY","lat":14.1039,"lon":98.203598,"name":"Dawei Airport","scheduled":true,"timezone":"Asia/Yangon"}
-{"city_id":"tumxuk","country_code":"CN","iata":"TWC","lat":39.886663,"lon":79.233408,"name":"Tumxuk Tangwangcheng Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"tumxuk","country_code":"CN","iata":"TWC","lat":39.886663,"lon":79.233408,"name":"Tumxuk Tangwangcheng Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"twin-falls","country_code":"US","iata":"TWF","lat":42.4818,"lon":-114.487999,"name":"Joslin Field Magic Valley Regional Airport","scheduled":true,"timezone":"America/Boise"}
 {"city_id":"bongao","country_code":"PH","iata":"TWT","lat":5.048196,"lon":119.743338,"name":"Sanga Sanga Airport","scheduled":true,"timezone":"Asia/Manila"}
 {"city_id":"tawau","country_code":"MY","iata":"TWU","lat":4.31338,"lon":118.12152,"name":"Tawau Airport","scheduled":true,"timezone":"Asia/Kuching"}
@@ -3064,7 +3061,7 @@
 {"city_id":"makassar","country_code":"ID","iata":"UPG","lat":-5.075539,"lon":119.553702,"name":"Sultan Hasanuddin International Airport","scheduled":true,"timezone":"Asia/Makassar"}
 {"city_id":"uruapan","country_code":"MX","iata":"UPN","lat":19.3967,"lon":-102.039001,"name":"Uruapan - Licenciado y General Ignacio Lopez Rayon International Airport","scheduled":true,"timezone":"America/Mexico_City"}
 {"city_id":"oral","country_code":"KZ","iata":"URA","lat":51.151976,"lon":51.543652,"name":"Manshuk Mametova International Airport","scheduled":true,"timezone":"Asia/Oral"}
-{"city_id":"ueruemqi","country_code":"CN","iata":"URC","lat":43.913584,"lon":87.479372,"name":"Ürümqi Tianshan International Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"ueruemqi","country_code":"CN","iata":"URC","lat":43.913584,"lon":87.479372,"name":"Ürümqi Tianshan International Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"kuressaare","country_code":"EE","iata":"URE","lat":58.22990036010742,"lon":22.50950050354004,"name":"Kuressaare Airport","scheduled":true,"timezone":"Europe/Tallinn"}
 {"city_id":"uruguaiana","country_code":"BR","iata":"URG","lat":-29.7822,"lon":-57.0382,"name":"Rubem Berta Airport","scheduled":true,"timezone":"America/Sao_Paulo"}
 {"city_id":"uray","country_code":"RU","iata":"URJ","lat":60.103298,"lon":64.826698,"name":"Uray Airport","scheduled":true,"timezone":"Asia/Yekaterinburg"}
@@ -3204,6 +3201,7 @@
 {"city_id":"whangarei","country_code":"NZ","iata":"WRE","lat":-35.769253,"lon":174.363713,"name":"Whangarei Airport","scheduled":true,"timezone":"Pacific/Auckland"}
 {"city_id":"wroclaw","country_code":"PL","iata":"WRO","lat":51.103719,"lon":16.882096,"name":"Copernicus Wrocław Airport","scheduled":true,"timezone":"Europe/Warsaw"}
 {"city_id":"kirkwall","country_code":"GB","iata":"WRY","lat":59.350475,"lon":-2.950062,"name":"Westray Airport","scheduled":true,"timezone":"Europe/London"}
+{"city_id":"sydney","country_code":"AU","iata":"WSI","lat":-33.883461,"lon":150.712981,"name":"Western Sydney International (Nancy-Bird Walton) Airport","scheduled":true,"timezone":"Australia/Sydney"}
 {"city_id":"wushan","country_code":"CN","iata":"WSK","lat":31.06896,"lon":109.708958,"name":"Chongqing Wushan Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"westerly","country_code":"US","iata":"WST","lat":41.349602,"lon":-71.803398,"name":"Westerly State Airport","scheduled":true,"timezone":"America/New_York"}
 {"city_id":"bellingham","country_code":"US","iata":"WSX","lat":48.617901,"lon":-122.956903,"name":"Westsound/WSX Seaplane Base","scheduled":true,"timezone":"America/Los_Angeles"}
@@ -3345,7 +3343,7 @@
 {"city_id":"thompson","country_code":"CA","iata":"YTH","lat":55.80110168457031,"lon":-97.86419677734375,"name":"Thompson Airport","scheduled":true,"timezone":"America/Winnipeg"}
 {"city_id":"port-alberni","country_code":"CA","iata":"YTP","lat":49.155,"lon":-125.91,"name":"Tofino Harbour Seaplane Base","scheduled":true,"timezone":"America/Vancouver"}
 {"city_id":"timmins","country_code":"CA","iata":"YTS","lat":48.569698333699996,"lon":-81.376701355,"name":"Timmins/Victor M. Power","scheduled":true,"timezone":"America/Toronto"}
-{"city_id":"mugala","country_code":"CN","iata":"YTW","lat":36.8085,"lon":81.7827,"name":"Yutian Wanfang Airport","scheduled":true,"timezone":"Asia/Urumqi"}
+{"city_id":"mugala","country_code":"CN","iata":"YTW","lat":36.8085,"lon":81.7827,"name":"Yutian Wanfang Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"yangzhou","country_code":"CN","iata":"YTY","lat":32.5634,"lon":119.7198,"name":"Yangzhou Taizhou Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"toronto","country_code":"CA","iata":"YTZ","lat":43.627852,"lon":-79.39553,"name":"Billy Bishop Toronto City Airport","scheduled":true,"timezone":"America/Toronto"}
 {"city_id":"montreal","country_code":"CA","iata":"YUL","lat":45.467837,"lon":-73.742294,"name":"Montreal / Pierre Elliott Trudeau International Airport","scheduled":true,"timezone":"America/Toronto"}
@@ -3376,7 +3374,7 @@
 {"city_id":"north-bay","country_code":"CA","iata":"YYB","lat":46.363602,"lon":-79.422798,"name":"North Bay Jack Garland Airport","scheduled":true,"timezone":"America/Toronto"}
 {"city_id":"calgary","country_code":"CA","iata":"YYC","lat":51.118822,"lon":-114.009933,"name":"Calgary International Airport","scheduled":true,"timezone":"America/Edmonton"}
 {"city_id":"smithers","country_code":"CA","iata":"YYD","lat":54.82469940185547,"lon":-127.18299865722656,"name":"Smithers Airport","scheduled":true,"timezone":"America/Vancouver"}
-{"city_id":"penticton","country_code":"CA","iata":"YYF","lat":49.46310043334961,"lon":-119.60199737548828,"name":"Penticton Airport","scheduled":true,"timezone":"America/Vancouver"}
+{"city_id":"penticton","country_code":"CA","iata":"YYF","lat":49.4631,"lon":-119.601997,"name":"Penticton Regional Airport","scheduled":true,"timezone":"America/Vancouver"}
 {"city_id":"charlottetown","country_code":"CA","iata":"YYG","lat":46.288911,"lon":-63.125174,"name":"Charlottetown Airport","scheduled":true,"timezone":"America/Halifax"}
 {"city_id":"victoria-ca","country_code":"CA","iata":"YYJ","lat":48.647201,"lon":-123.427792,"name":"Victoria International Airport","scheduled":true,"timezone":"America/Vancouver"}
 {"city_id":"happy-valley-goose-bay","country_code":"CA","iata":"YYR","lat":53.3191986084,"lon":-60.4258003235,"name":"Goose Bay Airport","scheduled":true,"timezone":"America/Goose_Bay"}
@@ -3421,3 +3419,4 @@
 {"city_id":"zhuhai","country_code":"CN","iata":"ZUH","lat":22.006399,"lon":113.375999,"name":"Zhuhai Jinwan Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"zunyi","country_code":"CN","iata":"ZYI","lat":27.810723,"lon":107.247189,"name":"Zunyi Xinzhou Airport","scheduled":true,"timezone":"Asia/Shanghai"}
 {"city_id":"sylhet","country_code":"BD","iata":"ZYL","lat":24.963993,"lon":91.864749,"name":"Osmany International Airport","scheduled":true,"timezone":"Asia/Dhaka"}
+{"city_id":"zaozhuang","country_code":"CN","iata":"ZZH","lat":34.9074,"lon":117.408,"name":"Zaozhuang Yiyun Airport","scheduled":true,"timezone":"Asia/Shanghai"}

@@ -76,6 +76,7 @@ geonameid,id
 44439,kavar
 45628,shahrak-e-taleqani
 48464,nowdezh
+48604,sirik
 48822,emam-shahr
 48918,abadeh
 49593,yeed
@@ -200,6 +201,7 @@ geonameid,id
 89087,al-abyar
 89090,al-abraq
 89113,ajdabiya
+89482,zawitah
 89570,zaxo
 89824,umm-qasr
 90026,tuz-khurmatu
@@ -210,6 +212,7 @@ geonameid,id
 90708,sinah
 91057,ash-sharqat
 91083,shaqlawah
+91283,seyid-sadiq
 91546,sarajiq
 91597,samarra
 91696,pirmam
@@ -225,6 +228,7 @@ geonameid,id
 92537,qalat-salih
 92615,qeladize
 93709,mandali
+93726,qaryat-manarat-shabak
 94220,koysinceq
 94298,kifri
 94591,khanaqin
@@ -415,6 +419,7 @@ geonameid,id
 111130,zeydabad
 111171,zehkalut
 111192,zaviyeh
+111248,zarrin-rud
 111275,zarnaq
 111289,zarkesh
 111325,zargan-e-karaneh
@@ -523,6 +528,7 @@ geonameid,id
 117708,salehabad
 117741,salami
 117773,ramsar
+117792,sain-qaleh
 117793,shahin-dezh
 117799,soltaniyeh
 117814,saidabad
@@ -603,6 +609,7 @@ geonameid,id
 121993,now-kandeh
 122095,nosratabad-ir
 122183,nimvar
+122253,neginshahr
 122285,neyshabur
 122289,neyriz
 122369,narjeh
@@ -636,6 +643,7 @@ geonameid,id
 124082,mianeh
 124085,miandoab
 124094,miyanshahr
+124101,buin-va-miandasht
 124146,meymand
 124193,meybod
 124210,meshgin-shahr
@@ -740,6 +748,7 @@ geonameid,id
 128025,khalilabad-ir
 128226,kermanshah
 128234,kerman
+128252,kerend-e-gharb
 128321,kazerun
 128392,simin-shahr
 128447,kashmar
@@ -810,6 +819,7 @@ geonameid,id
 133037,golpayegan
 133051,golmakan
 133166,shahrak-e-goldasteh
+133345,gilan-e-gharb
 133439,gharqabad
 133595,gerash
 133677,jafariyeh
@@ -845,8 +855,10 @@ geonameid,id
 134775,farrokhabad
 134781,farrashband
 134788,farmahin
+134809,fariman
 134894,fannuj
 134906,famenin
+134962,fahraj
 134988,aznav
 135053,evaz
 135094,estahban
@@ -867,6 +879,7 @@ geonameid,id
 136256,dezful
 136280,bandar-e-deyr
 136399,delijan
+136422,delbaran
 136547,deh-qaed
 136556,deh-pahn
 136682,deh-e-mohsen
@@ -1383,6 +1396,7 @@ geonameid,id
 161407,yangala
 161611,nohur
 161616,balkanabat
+161647,mehinli
 161707,tuerkmenistan
 161772,hurmantgoekje
 161825,kelejar
@@ -1417,6 +1431,7 @@ geonameid,id
 163808,tadmur
 163811,tadif
 163915,suran
+163921,as-suqaylibiyah
 164025,subaykhan
 164328,shaykh-miskin
 164398,shathah
@@ -1488,7 +1503,9 @@ geonameid,id
 171998,babila
 172059,az-zabadani
 172082,i-zaz
+172198,ayn-al-kurum
 172256,ayn-al-arab
+172266,aynab
 172349,at-tall
 172374,al-tabqa
 172408,as-suwayda
@@ -2418,6 +2435,7 @@ geonameid,id
 285839,al-ahmadi
 285856,ad-dasmah
 286140,thamarit
+286188,taqah
 286245,sur
 286282,sohar
 286293,sufalat-samail
@@ -3844,6 +3862,7 @@ geonameid,id
 444473,dar-as-salam
 444987,takaba
 444998,qorof
+445592,khaznah-tabah
 445694,akra
 446208,khasnahzan
 446732,khalifan
@@ -4872,6 +4891,7 @@ geonameid,id
 617164,vadul-lui-voda
 617180,ungheni
 617187,tvardita
+617211,truseni
 617239,tiraspol
 617254,telenesti
 617270,taraclia
@@ -4887,6 +4907,7 @@ geonameid,id
 617486,ribnita
 617502,rezina
 617602,pervomaisc
+617609,peresecina
 617638,orhei
 617659,ocnita
 617702,anenii-noi
@@ -4896,13 +4917,16 @@ geonameid,id
 617914,singerei
 617965,cricova
 617993,hincesti
+618028,copceac
 618054,codru
 618057,cocieri
 618067,chitcani
 618120,causeni
 618196,ialoveni
 618234,hryhoriopol
+618240,gratiesti
 618261,glodeni
+618281,ghidighici
 618329,floresti
 618344,falesti
 618356,durlesti
@@ -4921,12 +4945,14 @@ geonameid,id
 618453,camenca
 618454,calarasi
 618456,cahul
+618501,bubuieci
 618510,briceni-md
 618512,briceni
 618556,blijnii-hutor
 618577,bender
 618594,basarabeasca
 618605,balti
+618627,bacioi
 618631,otaci
 618800,horad-zhodzina
 618806,zhlobin
@@ -7686,6 +7712,7 @@ geonameid,id
 784733,valandovo
 784759,ferizaj
 784764,umka
+784779,ugrinovci
 784873,trstenik
 785058,veles
 785062,titel
@@ -9039,6 +9066,7 @@ geonameid,id
 1142330,istalif
 1142404,eslam-qaleh
 1142545,imam-sahib
+1143814,dasht-e-qalah
 1143838,dasht-e-archi
 1143874,darzab
 1143901,markaz-e-hukumat-e-darweshan
@@ -9549,6 +9577,7 @@ geonameid,id
 1180379,daultala
 1180397,daulatpur
 1180419,daud-khel
+1180436,daska
 1180453,darya-khan-marri
 1180454,darya-khan
 1180491,daromehar
@@ -9681,6 +9710,7 @@ geonameid,id
 1185293,narail
 1185920,tungipara
 1185999,tola-nurpur
+1186692,tajpur-bd
 1187530,sonargaon
 1187805,singarbil
 1188204,shahbazpur-town
@@ -9688,6 +9718,9 @@ geonameid,id
 1188852,samonta-bazar
 1189056,sakhipur
 1189638,raojan
+1190121,ramdasdi
+1190284,rajasan
+1190723,purba-narsinghapur
 1191139,phultala
 1191152,phuljhuri
 1191368,palang
@@ -9699,19 +9732,28 @@ geonameid,id
 1194041,mohammadpur
 1194575,matuail
 1195434,maijdi
+1196287,lakshmipur-bd
 1196292,lakshmipur
 1197895,kesabpur
+1198237,kasipur
 1198268,kashimpur
+1198385,karnapara
 1199503,kafrul
+1199862,jiraba
 1200109,gazipur
+1200292,jamsing
 1200303,jamirdia
+1200398,jaleshwar-bd
+1200782,imandipur
 1201753,hajiganj
 1201792,habirbari
 1202120,gopalganj-bd
+1202702,genda
 1203344,faridpur
 1203762,dukuria
 1203878,dohazari
 1203891,dinajpur
+1204453,dhanaid
 1205481,uttar-char-fasson
 1205733,chattogram
 1207047,char-bhadrasan
@@ -9722,10 +9764,13 @@ geonameid,id
 1209562,bera
 1210038,barun
 1210324,nachnapara
+1210519,baraibhog
 1210565,burhanuddin
 1211115,banar-haola
 1212221,ayla-patakata
 1212405,ashuganj-city
+1212746,anandapur
+1213161,aich-noadda-shahibag
 1213442,tongging
 1213443,tomok-bolon
 1213493,teluk-nibung
@@ -12308,6 +12353,7 @@ geonameid,id
 1268616,kaimganj
 1268622,kailashahar
 1268624,kailaras
+1268626,kaikaram
 1268627,kaikalur
 1268628,kaij
 1268651,kagal
@@ -12807,6 +12853,7 @@ geonameid,id
 1271910,fatehpur-in
 1271911,fatehpur-1271911
 1271912,fatehpur
+1271913,fatehpur-1271913
 1271923,fatehgarh-churian
 1271925,fatehgarh
 1271929,fatehganj-west
@@ -14225,6 +14272,7 @@ geonameid,id
 1332363,ratannagar
 1333526,dalli-rajhara
 1333553,bhanupratappur
+1335232,talagang-pk
 1336133,satkania
 1336134,coxs-bazar
 1336135,khulna
@@ -14303,6 +14351,7 @@ geonameid,id
 1356491,ahmadpur-sial
 1357699,new-badah
 1359673,kurkali-sindh-pakistan
+1383465,kotlai
 1385128,musa-banda-musa-khan-kallay
 1386114,khai-gala
 1386292,charhoi
@@ -14748,6 +14797,7 @@ geonameid,id
 1521370,ridder
 1521379,lenger
 1522203,kokshetau
+1522738,karabulak-kz
 1522751,kentau
 1523741,esik
 1524245,kalbatau
@@ -22998,6 +23048,7 @@ geonameid,id
 2301464,duayaw-nkwanta
 2301529,domaa-ahenkro
 2301639,dome
+2301715,dixcove
 2302002,damongo
 2302357,cape-coast
 2302541,buduburam
@@ -26125,6 +26176,7 @@ geonameid,id
 2620425,herning
 2620473,helsingor
 2620476,helsinge
+2620516,hellerup
 2620528,hellebaek
 2620583,hedensted
 2620587,hedehusene
@@ -28625,6 +28677,7 @@ geonameid,id
 2745634,venray
 2745641,venlo
 2745673,velsen-zuid
+2745674,velsen-noord
 2745677,velp
 2745702,veldhuizen
 2745706,veldhoven
@@ -28691,6 +28744,7 @@ geonameid,id
 2747720,schagen
 2747751,sassenheim
 2747758,sappemeer
+2747760,santpoort-noord
 2747792,ruurlo
 2747870,rozenburg
 2747891,rotterdam
@@ -28759,6 +28813,7 @@ geonameid,id
 2750366,nieuw-bergen
 2750460,neede
 2750467,nederweert
+2750476,nederhorst-den-berg
 2750521,naarden
 2750523,naaldwijk
 2750527,musselkanaal
@@ -28868,6 +28923,7 @@ geonameid,id
 2754841,haren-nl
 2754848,harderwijk
 2754861,hardenberg
+2754864,hurdegaryp
 2754922,halsteren
 2754975,haelen
 2755003,haarlem
@@ -28898,6 +28954,7 @@ geonameid,id
 2755669,geertruidenberg
 2755794,gaanderen
 2755845,franeker
+2755996,etten-leur
 2756039,ermelo-nl
 2756059,epe-nl
 2756065,enter
@@ -28918,6 +28975,7 @@ geonameid,id
 2756429,ede-nl
 2756431,edam
 2756444,echt
+2756504,duivendrecht
 2756507,duiven
 2756539,druten
 2756543,drunen
@@ -28977,6 +29035,7 @@ geonameid,id
 2758686,bolnes
 2758759,boekel
 2758765,bodegraven
+2758804,bloemendaal
 2758831,blerick
 2758838,bleiswijk
 2758868,blaricum
@@ -29084,15 +29143,21 @@ geonameid,id
 2767974,rankweil
 2768232,purkersdorf
 2768348,pressbaum
+2768472,pottendorf
 2768582,poellau
 2768811,pinkafeld
 2769105,perg
 2769110,perchtoldsdorf
+2769242,parndorf
 2769623,oberwart
+2769625,oberwaltersdorf
 2769874,oberndorf-bei-salzburg
+2770391,nueziders
+2770651,neustift-im-stubaital
 2770684,neusiedl-am-see
 2770711,neunkirchen-at
 2770750,neuhofen-an-der-krems
+2770803,neudoerfl
 2770993,muerzzuschlag
 2771133,muehlau
 2771335,moedling
@@ -29109,6 +29174,7 @@ geonameid,id
 2772505,lienz
 2772537,lichtenegg
 2772620,leopoldsdorf
+2772645,leobersdorf
 2772649,leoben
 2772753,leibnitz
 2772827,lauterach
@@ -29121,10 +29187,12 @@ geonameid,id
 2773549,krems-an-der-donau
 2773653,kottingbrunn
 2773698,korneuburg
+2773863,koblach
 2773887,knittelfeld
 2773913,klosterneuburg
 2774326,klagenfurt-am-woerthersee
 2774347,kitzbuehel
+2774390,kirchdorf-an-der-krems
 2774399,kirchberg-in-tirol
 2774437,kindberg
 2774894,kalsdorf-bei-graz
@@ -29139,35 +29207,42 @@ geonameid,id
 2775742,hohenems
 2775950,hoechst
 2776401,himberg
+2776513,henndorf-am-wallersee
 2776815,hart
 2776874,hard
 2776951,hallein
 2776988,hainburg-an-der-donau
 2777038,haid
 2777158,haag
+2777164,haag-at
 2777250,guntramsdorf
 2777836,gross-enzersdorf
 2778067,graz
 2778085,gratkorn
 2778218,goetzis
 2778436,gmunden
+2778455,gloggnitz
 2778478,gleisdorf
 2778601,gfangen
 2778690,gerasdorf-bei-wien
 2778877,gaenserndorf
 2778966,gallneukirchen
+2779061,gablitz
 2779115,fuerstenfeld
 2779275,freistadt
 2779549,fischamend
 2779674,feldkirch
+2779883,eugendorf
 2780048,enns
 2780180,eisenzicken
 2780190,eisenstadt
 2780501,ebreichsdorf
 2780544,ebenthal
 2780741,dornbirn
+2781017,deutsch-wagram
 2781023,deutschlandsberg
 2781046,deuchendorf
+2781162,buermoos
 2781321,brunn-am-gebirge
 2781371,bruck-an-der-mur
 2781373,bruck-an-der-leitha
@@ -30398,6 +30473,7 @@ geonameid,id
 2834978,schwarzenberg
 2835013,schwarzenbek
 2835018,schwarzenbach-an-der-saale
+2835194,schwarza
 2835220,schwarmstedt
 2835260,schwanewede
 2835297,schwandorf-in-bayern
@@ -30705,6 +30781,7 @@ geonameid,id
 2854655,petershagen
 2854737,petersaurach
 2854848,perleberg
+2854859,perl
 2854923,penzberg
 2854928,pentling
 2854967,penig
@@ -30783,6 +30860,7 @@ geonameid,id
 2858326,ochsenhausen
 2858333,ochsenfurt
 2858417,obrigheim
+2858596,oberweimar
 2858729,oberviechtach
 2858738,oberursel
 2858763,obertshausen
@@ -31043,8 +31121,10 @@ geonameid,id
 2872003,memmelsdorf
 2872028,melsungen
 2872047,mellrichstadt
+2872065,am-mellensee
 2872079,melle
 2872100,meldorf
+2872111,melchendorf
 2872126,meitingen
 2872155,meissen
 2872225,meiningen
@@ -31337,6 +31417,7 @@ geonameid,id
 2890422,kirchlinde
 2890425,kirchlengern
 2890442,kirchhundem
+2890472,kirchhellen
 2890473,kirchheim-unter-teck
 2890478,kirchheimbolanden
 2890482,kirchheim-am-neckar
@@ -31705,6 +31786,7 @@ geonameid,id
 2918632,goettingen
 2918752,gotha
 2918840,goslar
+2918969,gorndorf
 2918987,goerlitz
 2919039,gorbitz
 2919054,goeppingen
@@ -31966,6 +32048,7 @@ geonameid,id
 2932738,eibenstock
 2932756,eibau
 2932788,ehringshausen
+2932791,ehringsdorf
 2932828,ehrenfriedersdorf
 2932871,ehrang
 2932882,ehningen
@@ -31977,6 +32060,7 @@ geonameid,id
 2933115,eggenfelden
 2933188,egestorf
 2933246,egelsbach
+2933272,eft
 2933274,efringen-kirchen
 2933345,edingen-neckarhausen
 2933364,edewecht
@@ -32164,6 +32248,7 @@ geonameid,id
 2943560,bruchsal
 2943573,bruchkoebel
 2943587,bruchhausen-vilsen
+2943818,brombach
 2943855,broitzem
 2944079,brilon
 2944126,brieselang
@@ -32188,6 +32273,7 @@ geonameid,id
 2945165,brannenburg
 2945270,brandis
 2945341,brand-erbisdorf
+2945353,brandenburger-vorstadt
 2945358,brandenburg-an-der-havel
 2945474,bramsche
 2945542,brakel
@@ -32509,6 +32595,7 @@ geonameid,id
 2958831,ainring
 2958904,aidlingen
 2958975,aichach
+2959072,ahrensfelde
 2959083,ahrensburg
 2959084,ahrensbok
 2959205,ahlerstedt
@@ -36306,6 +36393,7 @@ geonameid,id
 3149813,klofta
 3150742,jorpeland
 3150851,jessheim
+3150915,jar
 3151770,horten
 3151917,honefoss
 3151942,hommelvik
@@ -46196,6 +46284,7 @@ geonameid,id
 3845330,machagai
 3845344,macachin
 3845365,luque
+3845393,lujan-de-cuyo
 3846175,los-frentones
 3846414,los-berros
 3846514,los-altos-ar
@@ -48286,6 +48375,7 @@ geonameid,id
 4205885,lithia-springs
 4206502,locust-grove
 4206547,loganville
+4206830,lost-mountain
 4206905,lovejoy
 4207226,mableton
 4207400,macon
@@ -52716,6 +52806,7 @@ geonameid,id
 5216514,tyrone-us
 5216895,upper-saint-clair
 5217103,vandergrift
+5217246,villanova-us
 5218023,warren-5218023
 5218069,washington-5218069
 5218270,wayne-us
@@ -52723,6 +52814,7 @@ geonameid,id
 5218802,west-mifflin
 5218827,west-norriton
 5218918,west-view
+5219062,wexford-us
 5219216,white-oak-5219216
 5219271,whitehall-us
 5219287,whitehall-township
@@ -54747,6 +54839,7 @@ geonameid,id
 6093347,olds
 6093514,oliver
 6094201,orangeville
+6094289,orford
 6094325,orillia
 6094407,oromocto
 6094578,oshawa
@@ -55761,6 +55854,7 @@ geonameid,id
 6619277,knjazevac
 6619512,panoor
 6619659,val-de-reuil
+6619861,hart-bei-graz
 6619864,tamarindo
 6620088,roques
 6620245,thal-ch
@@ -55845,6 +55939,7 @@ geonameid,id
 6691113,the-palm-jumeirah
 6691219,failsworth
 6691227,radcliffe
+6691492,cologny
 6691573,tai-yuen-estate
 6691609,ikatagoshi
 6691616,kihoku-cho
@@ -56307,6 +56402,8 @@ geonameid,id
 7258965,setauket-east-setauket
 7258973,shanor-northvue
 7259013,south-park-township
+7259028,springfield-7259028
+7259029,springfield-7259029
 7259034,st-charles
 7259061,suitland-silver-hill
 7259124,village-green-green-ridge
@@ -56316,6 +56413,7 @@ geonameid,id
 7259295,grissom-air-force-base
 7259396,minot-air-force-base
 7259400,montrose-ghent
+7259466,redford-duplicate-of-https-www-geonames-org-5006917-redford-html
 7259480,saginaw-township-north
 7259582,champion-heights
 7259593,comstock-northwest
@@ -56733,6 +56831,7 @@ geonameid,id
 7476237,natona
 7483743,puthia
 7483813,natore
+7488270,biral
 7492424,manzariyeh
 7496732,krasnaya-glinka
 7499201,port-perry
@@ -57061,6 +57160,7 @@ geonameid,id
 8199111,cargados-carajos
 8199378,modiin-ilit
 8199386,givat-zeev
+8199392,talmon
 8199394,ariel
 8199408,panaikulam
 8199420,oranit
@@ -57827,6 +57927,7 @@ geonameid,id
 8553308,thi-tran-binh-minh
 8554483,goi
 8555643,cergy-pontoise
+8555890,schlaatz
 8555959,klapmuts
 8555963,con-gjao
 8555994,shalateen
@@ -57881,6 +57982,7 @@ geonameid,id
 8601548,tokuwase
 8603565,varjao
 8603580,fercal
+8604535,ca-di-david
 8604543,rhiwbina
 8604581,misasa
 8604596,retreat
@@ -58852,6 +58954,10 @@ geonameid,id
 10766938,pudupattanam
 10767340,sanivarapupeta
 10767998,dwaraka-tirumala
+10768055,chebrolu
+10768069,nallamadu
+10768113,badampudi
+10768114,unguturu
 10769689,sarapaka
 10769741,sadpalli
 10770306,peddaboddepalle
@@ -59176,6 +59282,8 @@ geonameid,id
 11010427,tiakur
 11011454,nohsa
 11011476,kurthaur
+11011602,mirchi
+11011771,mahuli
 11012571,kobakma
 11012573,kenyam
 11012851,miyoshidai
@@ -59186,6 +59294,8 @@ geonameid,id
 11024543,bouderbala
 11025160,lemhaya
 11025266,sabaa-aiyoun
+11027750,sabalpur
+11027766,punadih
 11028127,dojo
 11029762,buzo
 11031613,kandari
@@ -59797,6 +59907,7 @@ geonameid,id
 11583642,neykkarappatti-in
 11583672,balasamudram
 11591267,ou-smach
+11591766,eggendorf
 11592111,blantyre-gb
 11592219,tullibody
 11592272,vale-of-leven
@@ -59827,6 +59938,7 @@ geonameid,id
 11607796,nanjikkottai
 11607797,vilar-in
 11608781,muehlenberg
+11609486,herrenberg-de
 11609634,singair
 11611008,mappano
 11611204,heidberg
@@ -59834,6 +59946,8 @@ geonameid,id
 11611221,himi
 11611224,takizawa
 11611297,gruiten
+11611304,johannesvorstadt
+11611316,potsdam-west
 11611370,suelldorf
 11611382,nordstadt
 11611396,kurl-husen
@@ -60260,6 +60374,7 @@ geonameid,id
 11808241,azeitao
 11808941,sekondi
 11811570,cortlandt-manor
+11813787,mazari-al-uqdah
 11814212,masirah
 11817987,tarasivtsi
 11829674,al-mulayda
@@ -60295,6 +60410,7 @@ geonameid,id
 11919781,bradwell
 11919949,amlapura-city
 11947989,villa-mercedes
+11950485,anjarti
 11951298,sachsenheim
 11962662,tarimbaro
 11964378,katito
@@ -60729,6 +60845,7 @@ geonameid,id
 12494177,nilandhoo
 12494569,flexeiras
 12495083,chirmiri
+12495315,kraempfervorstadt
 12495557,three-rivers
 12495683,weixinghu
 12495684,zhuhai-cn
@@ -62563,6 +62680,7 @@ geonameid,id
 13527317,se
 13527318,sao-lourenco
 13535606,nga-nam
+13535689,khreshchatyi-yar
 13535707,yen-hoa
 13535802,yumen
 13535832,kampong-ayer
@@ -62728,3 +62846,13 @@ geonameid,id
 13715585,anantabati
 13715595,japan
 13715696,sejong-kr
+13731792,lasjan
+13731844,coopers-camp
+13731884,al-muwaffaqiyah
+13731988,bank-colony
+13731989,bank-town
+13732115,kabal
+13732269,shefford-ca
+13732471,notre-dame-du-mont-carmel
+13732532,temiscouata-sur-le-lac
+13732932,baeiapur
